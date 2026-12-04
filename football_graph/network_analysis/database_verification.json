@@ -1,0 +1,21 @@
+{
+  "status": "verified",
+  "uri": "bolt://127.0.0.1:7687",
+  "database": "neo4j",
+  "dataset": "vn_football_original_csv",
+  "nodes": 746,
+  "edges": 9603,
+  "all_node_properties_match": true,
+  "all_edge_ids_endpoints_types_match": true,
+  "pagerank_values_match": true,
+  "algorithm_engine": "NetworkX (scores imported; not GDS execution)",
+  "server": [
+    {
+      "name": "Neo4j Kernel",
+      "versions": [
+        "5.26.0"
+      ],
+      "edition": "community"
+    }
+  ]
+}

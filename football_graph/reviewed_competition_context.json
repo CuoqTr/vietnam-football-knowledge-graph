@@ -1,0 +1,36 @@
+[
+  {
+    "player_id": "wp_en_38435449",
+    "relation": "LOANED_TO",
+    "event_year": "2020",
+    "season": "2020",
+    "from_club_id": "wp_en_38644368",
+    "to_club_id": "wp_en_34003898",
+    "from_club_name_at_event": "Than Quảng Ninh",
+    "to_club_name_at_event": "Hải Phòng",
+    "source_url": "https://en.wikipedia.org/wiki/2020_V.League_1",
+    "permanent_link_advertised_by_page": "https://en.wikipedia.org/w/index.php?oldid=1375654211&title=2020_V.League_1",
+    "section": "Teams / Locations of the 2020 V.League 1 teams",
+    "evidence_summary": "Bảng các đội dự mùa 2020 liệt kê cả Than Quảng Ninh và Hải Phòng.",
+    "reviewed_on": "2026-11-07",
+    "reviewer": "assistant_web_source_review",
+    "qualification": "Membership verified for the event season; source club reconstructed from the separately reviewed parent-club spell."
+  },
+  {
+    "player_id": "wp_en_46517094",
+    "relation": "TRANSFERRED_TO",
+    "event_year": "2024",
+    "season": "2024–25",
+    "from_club_id": "wp_en_7337671",
+    "to_club_id": "wp_en_7886154",
+    "from_club_name_at_event": "Becamex Bình Dương",
+    "to_club_name_at_event": "SHB Đà Nẵng",
+    "source_url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_V.League_1",
+    "permanent_link_advertised_by_page": "https://en.wikipedia.org/w/index.php?oldid=1373841372&title=2024%E2%80%9325_V.League_1",
+    "section": "Teams / Stadiums and locations",
+    "evidence_summary": "Bảng các đội mùa 2024–25 liệt kê Becamex Bình Dương và SHB Đà Nẵng. Đà Nẵng vừa lên hạng từ mùa 2023–24.",
+    "reviewed_on": "2026-11-07",
+    "reviewer": "assistant_web_source_review",
+    "qualification": "Preseason move for 2024–25, not a claim that Da Nang played V.League 1 during the preceding 2023–24 season. Source club reconstructed from the reviewed career spell."
+  }
+]

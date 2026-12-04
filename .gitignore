@@ -1,0 +1,55 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+credentials.json
+.aws/
+.codex/
+.agents/
+.vscode/
+.idea/
+
+# Installed libraries, runtimes and local database files
+vendor/
+analysis_vendor/
+runtime/
+neo4j_home/
+.restore_check/
+.restore_content_check/
+.transfer/
+.library_clean_26nov09/
+
+# Wikipedia source snapshots and request caches: hand over separately
+/football_graph/pipeline_data/cache/
+/football_graph/pipeline_data/pages/
+/football_graph/survey/cache/
+
+# Alternative assignment snapshots kept locally, outside the GitHub handoff
+/football_graph/assignment_network/
+/football_graph/assignment_network_v2/
+
+# Generated archives, runtime logs and scratch files
+*.zip
+*.dump
+*.log
+*.tmp
+*.class
+.DS_Store
+Thumbs.db
+
+# Local export; publish its contents, never nest it in the source repository
+/github-ready/

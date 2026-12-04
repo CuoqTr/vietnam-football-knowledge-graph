@@ -1,0 +1,50 @@
+{
+  "input_nodes": 746,
+  "input_edges": 9603,
+  "normalized_nodes": 716,
+  "normalized_edges": 9477,
+  "active_nodes": 689,
+  "isolated_nodes": 27,
+  "merged_node_rows": 27,
+  "excluded_node_rows": 3,
+  "quarantined_edge_rows": 15,
+  "supported_nodes": 644,
+  "supported_edges": 2766,
+  "statuses": {
+    "infobox_source_supported": 2766,
+    "needs_evidence": 6607,
+    "needs_identity_review": 67,
+    "source_evidence_needs_review": 24,
+    "nlp_evidence_needs_review": 13
+  },
+  "relations": {
+    "YOUTH_TRAINED_AT": 364,
+    "PLAYED_FOR": 1467,
+    "TRANSFER_BETWEEN_CLUBS": 535,
+    "REPRESENTED_NATIONAL_TEAM": 782,
+    "HEAD_COACH_OF": 220,
+    "LOANED_TO": 256,
+    "LOAN_BETWEEN_CLUBS": 159,
+    "ASSISTANT_COACH_OF": 48,
+    "TRANSFERRED_TO": 195,
+    "CALLED_UP_PLAYER": 678,
+    "FAVORED_IN_NATIONAL_TEAM": 955,
+    "FAVORED_AT_CLUB": 2,
+    "PROMOTED_PLAYER": 184,
+    "COACHED_PLAYER": 2603,
+    "TEAMMATE_AT_CLUB": 1029
+  },
+  "supported_relations": {
+    "YOUTH_TRAINED_AT": 330,
+    "PLAYED_FOR": 1311,
+    "REPRESENTED_NATIONAL_TEAM": 719,
+    "HEAD_COACH_OF": 156,
+    "LOANED_TO": 207,
+    "ASSISTANT_COACH_OF": 43
+  },
+  "unresolved_node_sources": 21,
+  "node_type_review": 10,
+  "node_target_met": false,
+  "precision": null,
+  "note": "Source support is an automated exact-entity match to Wikipedia Infobox, not an independent >90% accuracy evaluation. Normalized edges include review-only records."
+}

@@ -1,0 +1,16 @@
+﻿original_edge_id,reason,source,target,relation
+E000576,self_edge_after_entity_merge,CLB00007,CLB00007,TRANSFER_BETWEEN_CLUBS
+E001026,self_edge_after_entity_merge,CLB00006,CLB00006,TRANSFER_BETWEEN_CLUBS
+E001114,self_edge_after_entity_merge,CLB00007,CLB00007,LOAN_BETWEEN_CLUBS
+E001445,excluded_or_missing_endpoint,P00165,CLB00044,Đào tạo trẻ tại CLB
+E001704,self_edge_after_entity_merge,CLB00018,CLB00018,TRANSFER_BETWEEN_CLUBS
+E001914,self_edge_after_entity_merge,CLB00007,CLB00007,TRANSFER_BETWEEN_CLUBS
+E001917,excluded_or_missing_endpoint,P00227,CLB00044,Đào tạo trẻ tại CLB
+E001922,self_edge_after_entity_merge,CLB00073,CLB00073,TRANSFER_BETWEEN_CLUBS
+E001927,self_edge_after_entity_merge,CLB00028,CLB00028,TRANSFER_BETWEEN_CLUBS
+E002774,excluded_or_missing_endpoint,PHLV00069,CLB00043,Đào tạo trẻ tại CLB
+E002797,self_edge_after_entity_merge,CLB00020,CLB00020,TRANSFER_BETWEEN_CLUBS
+E002897,excluded_or_missing_endpoint,P00356,CLB00052,Thi đấu tại CLB
+E002898,excluded_or_missing_endpoint,P00356,CLB00033,Thi đấu tại CLB
+E003168,self_edge_after_entity_merge,CLB00023,CLB00023,TRANSFER_BETWEEN_CLUBS
+E004637,excluded_or_missing_endpoint,HLV00007,P00356,Chịu sự chỉ đạo của HLV

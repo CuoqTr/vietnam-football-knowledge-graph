@@ -1,0 +1,114 @@
+{
+  "PLAYED_FOR": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Club"
+    ],
+    "definition": "Thi đấu/thuộc đội một trong lịch sử sự nghiệp; không lấy tên đối thủ."
+  },
+  "YOUTH_TRAINED_AT": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Club",
+      "Academy"
+    ],
+    "definition": "Đào tạo trẻ tại đơn vị; tách khỏi đội một."
+  },
+  "LOANED_TO": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Club"
+    ],
+    "definition": "Nguồn ghi rõ cho mượn; không suy từ hai CLB liên tiếp."
+  },
+  "REPRESENTED_NATIONAL_TEAM": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "NationalTeam"
+    ],
+    "definition": "Thi đấu cho đội tuyển; phân biệt U19, U23 và đội tuyển quốc gia."
+  },
+  "HEAD_COACH_OF": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Club",
+      "NationalTeam"
+    ],
+    "definition": "Làm HLV trưởng; không dùng cho trợ lý."
+  },
+  "ASSISTANT_COACH_OF": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Club",
+      "NationalTeam"
+    ],
+    "definition": "Làm trợ lý HLV."
+  },
+  "DISCOVERED_PLAYER": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Person"
+    ],
+    "definition": "Văn bản nêu rõ người phát hiện tài năng."
+  },
+  "TRAINED_PLAYER": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Person"
+    ],
+    "definition": "Văn bản xác nhận trực tiếp đào tạo cầu thủ."
+  },
+  "PROMOTED_PLAYER": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Person"
+    ],
+    "definition": "Chỉ rõ HLV đôn cầu thủ lên đội một; phải có thuộc tính đội và thời điểm nếu biết."
+  },
+  "CALLED_UP_PLAYER": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Person"
+    ],
+    "definition": "Chỉ rõ HLV triệu tập cầu thủ; phải xác định đội tuyển trong bằng chứng."
+  },
+  "CAPTAIN_OF": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Club",
+      "NationalTeam"
+    ],
+    "definition": "Chỉ rõ vai trò đội trưởng và phạm vi thời gian."
+  },
+  "TRANSFERRED_TO": {
+    "source_types": [
+      "Person"
+    ],
+    "target_types": [
+      "Club"
+    ],
+    "definition": "Chuyển đến theo văn bản; CLB nguồn và mã sự kiện cần bổ sung nếu xác định được; không gộp với cho mượn."
+  }
+}

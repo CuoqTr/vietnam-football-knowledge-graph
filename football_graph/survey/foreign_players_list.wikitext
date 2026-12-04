@@ -1,0 +1,1472 @@
+{{Short description|none}}
+{{More citations needed|date=January 2020}}
+{{inc-sport|date=October 2021}}
+This is a '''list of foreign football players in Vietnam'''.
+
+The List includes players from [[2000–01 V-League|2000–01]] to [[2026–27 V.League 1|2026–27]]. Players of the current season are also included. All following players have played at least one game in Vietnam.
+*As for dual citizen, nationality is listed under official registration.
+*Players in '''bold''' indicate players currently playing in the [[Vietnamese football league system]]. Flags represent the player's country of birth, in case it is different from his main nationality.
+* '''National flag before the name''': players who have represented their national football senior team in [[FIFA International Match Calendar|FIFA International Match]] and have at least one international appearance cap.
+
+==Naturalized Vietnamese players==
+{|  class="wikitable sortable" style="text-align;"
+!style="background-color:#DB2017; color:#FFFF00; width="180" align="left" valign="center" |Vietnamese name
+!style="background-color:#DB2017; color:#FFFF00; width="200" align="left" valign="center" |Original name
+!style="background-color:#DB2017; color:#FFFF00; width="120" align="left" valign="center" |Original nationality
+|-
+| [[Gastón Merlo|Đỗ Merlo]]
+|Gastón Merlo
+| {{flag|Argentina}}
+|-
+| [[Martin Lo (footballer)|Lò Martin]]
+|Martin Lo
+| {{flag|Australia}}
+|-
+| [[Khoa Ngo|Ngô Đăng Khoa]]
+|Khoa Ngo 
+| {{flag|Australia}}
+|-
+| [[Đinh Văn Ta]]
+|Rodrigo Mota Farias
+| {{flag|Brazil}}
+|-
+| [[Hêndrio|Đỗ Hoàng Hên]]
+|Hêndrio Araújo da Silva 
+| {{flag|Brazil}}
+|-
+| [[Gustavo (footballer, born 1995)|Đỗ Phi Long]]
+|Gustavo Sant'Ana Santos
+| {{flag|Brazil}}
+|-
+| [[Đoàn Marcelo]]
+|Marcelo Barbieri
+| {{flag|Brazil}}
+|-
+| [[Huỳnh Kesley Alves]]
+|Kesley Alves
+| {{flag|Brazil}}
+|-
+| [[Nguyễn Hoàng Hélio]]
+|Hélio da Silva Assis
+| {{flag|Brazil}}
+|-
+| [[Nguyễn Rogerio]]
+|Rogerio Machado Pereira
+| {{flag|Brazil}}
+|-
+| [[Geovane Magno|Nguyễn Tài Lộc]]
+|Geovane Magno 
+| {{flag|Brazil}}
+|-
+| [[Nguyễn Trung Sơn]]
+|Marcos Jefferson Farias Valentim
+| {{flag|Brazil}}
+|-
+|[[Rafaelson|Nguyễn Xuân Son]]
+|Rafaelson Bezerra Fernandes 
+|{{flag|Brazil}}
+|-
+| [[Phan Văn Santos]]
+| Fábio dos Santos
+| {{flag|Brazil}}
+|-
+|[[Thiago Papel|Trường An]]
+|Thiago Papel
+|{{flag|Brazil}}
+|-
+| Lê Hoàng Phát Thierry
+|Thierry Ngale Jiemon
+| {{flag|Cameroon}}
+|-
+| [[Nguyễn Hằng Tcheuko Minh]]
+|Benoît Tcheuko Elmakoua
+| {{flag|Cameroon}}
+|-
+| [[Nguyễn Filip]]
+|Filip Nguyen
+| {{flag|Czech Republic}}
+|-
+| [[Tshamala Kabanga|Lê Minh Tshamala]]
+|Tshamala Kabanga
+| {{flag|DR Congo}}
+|-
+| [[Lee Williams (footballer, born 2007)|Williams Minh Hoàng]]
+|Lee Williams
+| {{flag|England}}
+|-
+| [[Cao Pendant Quang Vinh]]
+|Jason Pendant
+| {{flag|France}}
+|-
+| [[Ludovic Casset|Casset Ludovic]]
+|Ludovic Casset 
+| {{flag|France}}
+|-
+| [[Leygley Adou|Nguyễn Adou Leygley Minh]]
+|Leygley Adou 
+| {{flag|France}}
+|-
+| [[Adriano Schmidt|Bùi Đức Duy]]
+|Adriano Schmidt 
+| {{flag|Germany}}
+|-
+| [[Lê Văn Phú]]
+|Issifu Ansah
+| {{flag|Ghana}}
+|-
+| [[Lê Văn Tân]]
+|Jonathan Quartey
+| {{flag|Ghana}}
+|-
+|[[Nguyễn van Bakel]]
+|Danny van Bakel
+|{{flag|Netherlands}}
+|-
+| [[Đặng Amaobi]]
+|Honest Uzowuru Amaobi
+| {{flag|Nigeria}}
+|-
+| [[Đinh Hoàng Max]]
+|Maxwell Eyerakpo
+| {{flag|Nigeria}}
+|-
+| [[Hoàng Vissai]]
+|Dio Preye
+| {{flag|Nigeria}}
+|-
+| [[Hoàng Vũ Samson]]
+|Samson Kayode Olaleye
+| {{flag|Nigeria}}
+|-
+| [[Nguyễn Quốc Thiện Esele]]
+|Theophilus Esele
+| {{flag|Nigeria}}
+|-
+| [[Nguyễn Trung Đại Dương]]
+|Suleiman Oladoja Abdullahi
+| {{flag|Nigeria}}
+|-
+| [[Michael Olaha|Olaha Mạnh Đức]]
+|Michael Olaha 
+| {{flag|Nigeria}}
+|-
+| [[Lê Khắc Viktor]]
+|Viktor Le
+| {{flag|Russia}}
+|-
+| [[Robert Đặng Văn|Đặng Văn Việt]]
+|Robert Dang Van 
+| {{flag|Slovakia}}
+|-
+| [[Lê Giang Patrik]]
+|Patrik Le Giang
+| {{flag|Slovakia}}
+|-
+| [[Đoàn Văn Nirut]]
+|Nirut Surasiang
+| {{flag|Thailand}}
+|-
+| [[Đoàn Văn Sakda]]
+|Sakda Joemdee
+| {{flag|Thailand}}
+|-
+| [[Issawa Singthong|Lý Lâm Wa]]
+|Issawa Singthong
+| {{flag|Thailand}}
+|-
+| [[Nguyễn Rodgers]]
+|Wandwasi Rodgers
+| {{flag|Uganda}}
+|-
+| [[Phan Lê Isaac]]
+|Isaac Kamu Mylyanga
+| {{flag|Uganda}}
+|-
+| [[Trần Lê Martin]]
+|Ronald Martin Katsigazi
+| {{flag|Uganda}}
+|-
+| [[Geoffrey Kizito|Trần Trung Hiếu Kizito]]
+|Geoffrey Kizito
+| {{flag|Uganda}}
+|-
+| [[Đinh Hoàng La]]
+|Mykola Lytovka
+| {{flag|Ukraine}}
+|-
+| [[Steven Dang|Đặng Thanh Hoàng]]
+|Steven Dang
+| {{flag|United States}}
+|-
+| [[Lê Trung Vinh]]
+|Vinh Le 
+| {{flag|United States}}
+|-
+| [[Kyle Colonna|Lương Chí Khải]]
+|Kyle Colonna 
+| {{flag|United States}}
+|-
+| [[Lee Nguyen|Nguyễn Thế Anh]]
+|Lee Nguyen
+| {{flag|United States}}
+|-
+| Nguyễn Văn Thắng
+|Danny Reid 
+| {{flag|United States}}
+|-
+| [[Lê Tostao]]
+|Fungai Tostao Kwashi
+| {{flag|Zimbabwe}}
+|}
+
+==Angola {{fbaicon|ANG}} ==
+* '''[[Aldaír Ferreira]]''' - [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] - 2026-
+* {{fbaicon|ANG}} [[Eldon Maquemba]] - [[Long An F.C.|Long An]] - 2010
+* Pilolas - [[Khatoco Khanh Hoa F.C.|Khatoco Khanh Hoa]] - 2012
+
+==Argentina {{fbaicon|ARG}}==
+* [[Damián Andermatten]] – [[Hà Nội FC (1956)|Hanoi ACB]] – 2005
+* Cristian Badaracco – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2010
+* [[Miguel Ángel Basualdo]] – [[Hue FC|Huda Hue]] – 2010 
+* Cristian Román Benítez – [[Hà Nội FC (1956)|Hanoi ACB]] – 2007
+* Alexis Blanco – [[Hue FC|Huda Hue]] – 2014 
+* [[Ezequiel Brítez]] – [[SHB Da Nang]] – 2014 
+* Alexandre D.S. Campos – [[Hà Nội FC (1956)|Hanoi ACB]] – 2009
+* [[Lucas Cantoro]] – [[Hà Nội FC (1956)|Hanoi FC]], [[Hanoi FC|Hanoi T&T]] – 2011–2012 
+* Angel Cerqueira – [[Long An FC|Dong Tam Long An]] – 2001–2002
+* Cesar Paolo Cocchi – [[SHB Da Nang]], [[Tien Giang FC|Tien Giang]] – 2009–2010
+* [[Leonel Felice]] – [[Saigon FC|Hanoi]] – 2012 
+* Alex Fernando – [[SHB Da Nang]] – 2005 
+* [[Mauricio Giganti]] – [[Hue FC|Hue]] – 2004 
+* [[Alejo Gelatini]] – [[Hà Nội FC (1956)|Hanoi ACB]] – 2009–2011
+* Rodrigo Nicolas Gómez – [[Tien Giang FC|Tien Giang]] – 2008 
+* [[Nicolás Hernández (Argentine footballer)|Nicolás Hernández]] – [[SHB Da Nang]], [[Quang Nam FC|Quang Nam]] – 2010–2013
+* Alejandro Insaurralde – [[Tien Giang FC|Tien Giang]], [[Can Tho FC|Can Tho]], [[Thanh Hoa FC|Thanh Hoa]], [[Hue FC|Hue]] – 2006–2011
+* Sergio Insaurralde- [[Tien Giang FC|Tien Giang]] – 2007–2008
+* Agustin Ricardo Machado – [[SHB Da Nang]] – 2007
+* [[Gonzalo Marronkle]] – [[Hanoi FC]], [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2010–2018
+* Diego Martin Mendez – [[Tay Ninh FC|Tay Ninh]] – 2010–2012
+* Diego Fabian Molares – [[Can Tho FC|Can Tho]], [[Becamex Binh Duong|Binh Duong]] – 2007–2008
+* [[Gaston Molina]] – [[SHB Da Nang]], [[Becamex Binh Duong|Binh Duong]] – 2008–2010
+* Gaston Raul Moyano – [[Thanh Hoa FC|Thanh Hoa]] – 2009
+* [[Víctor Ormazábal]] – [[Hanoi FC]], [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2015–2017
+* [[Marcos Pirchio]] – [[Khanh Hoa FC|Sanna Khanh Hoa]] – 2014
+* '''[[Joel López Pissano]]''' – [[SHB Da Nang]] – 2026–
+* [[Matías Recio]] – [[SHB Da Nang]], [[Hanoi FC|Hanoi T&T]] – 2010–2011 
+* Victor Reva – [[Haiphong FC|Haiphong]] – 2010
+* Fernando Daniel Rojas – [[Viettel FC|The Cong]] – 2007 
+* [[Mario Romero (footballer)|Mario Romero]] – [[Can Tho FC|Can Tho]] – 2011
+* Matias Gabriel Vicente – [[Ho Chi Minh City FC|Saigon Port]] – 2008
+* Matías Zbrun – [[SHB Da Nang]] – 2014
+
+==Australia {{fbaicon|AUS}}==
+* [[Robert Bajic]] – [[Song Lam Nghe An]] – 2009–2010 
+* Wade Baldwin – [[SHB Da Nang|Da Nang]] – 2000–2001
+* '''[[Lawrence Caruso]]''' – [[Thể Công–Viettel FC|The Cong-Viettel]] – 2026–
+* {{fbaicon|AUS}} '''[[Jason Cummings]]''' – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2026–
+* [[Sam Gallagher (footballer, born 1991)|Sam Gallagher]] – [[Hanoi FC|Hanoi T&T]] – 2014 
+* James Christopher Johnson – [[SHB Da Nang|Da Nang]] – 2000–2001
+* [[Josh Maguire]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2009 
+* [[Peter Makrillos]] – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2025–2026 
+* '''[[Stefan Mauk]]''' – [[Cong An Hanoi FC|Cong An Hanoi]] – 2025–
+* Rusell Miner – [[SHB Da Nang|Da Nang]] – 2000–2001
+* Nathan Moulds – [[Dong Thap FC|Dong Thap]] – 2007
+* [[Nicholas Olsen]] – [[Saigon FC|Saigon]], [[SHB Da Nang]], [[Becamex Binh Duong]] – 2022–2023
+* {{fbaicon|AUS}} '''[[Adam Taggart]]''' – [[Hanoi FC]] – 2026–
+* [[Benjamin Van Meurs]] – [[Haiphong FC|Haiphong]], [[Dong A Thanh Hoa]] – 2023–2024
+* [[David Vrankovic]] – [[Becamex Binh Duong]] – 2015
+
+==Austria {{fbaicon|AUT}}==
+* Van-Alessandro Nguyen Skyriotis – [[Thep Xanh Nam Dinh]] – 2026–
+
+==Belarus {{fbaicon|BLR}}==
+* Serguei Tchursine – [[Nam Dinh FC|Nam Dinh]] – 2000–2001
+
+==Belgium {{fbaicon|BEL}}==
+* {{fbaicon|BEL}} [[Marvin Ogunjimi]] - [[Saigon F.C.|Saigon]] - 2018
+* [[Elisha Sam]] – [[Becamex Ho Chi Minh City FC|Becamex Ho Chi Minh City]] – 2026 
+* [[Jordy Soladio]] - [[Song Lam Nghe An]] - 2023
+* '''[[Lenn-Minh Tran]]''' – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2026–
+* Ulilzwelimena Vedaste - [[Dong Nai F.C.|Dong Nai]] - 2006
+
+==Bosnia and Herzegovina {{fbaicon|BIH}}==
+* {{fbaicon|BIH}} [[Goran Brašnić]] – [[Song Lam Nghe An]] – 2010–2012
+* [[Amar Ćatić]] – [[Dong A Thanh Hoa]] – 2026 
+* [[Neven Laštro]] – [[Than Quang Ninh FC|Than Quang Ninh]] – 2019–2020
+* [[Rajko Vidović]] – [[Song Lam Nghe An]] – 2010–2012
+
+==Botswana {{fbaicon|BOT}}==
+* [[Brandon Wilson (footballer, born 1997)|Brandon Wilson]] – [[SHB Da Nang]], [[Hanoi FC]] – 2023–2024
+
+== Brazil {{fbaicon|BRA}}==
+* [[Wellington Adão]]
+* [[Adriano (footballer, born August 1994)|Adriano]]
+* '''[[Adriel (footballer, born 1997)|Adriel]]''' – [[Hanoi FC]] – 2025–
+* Agostinho – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Hanoi FC|T&T Hanoi]], [[Khanh Hoa FC (1976)|Khatoco Khanh Hoa]] – 2007–2012 
+* [[Aylton Alemão]]
+* [[Alex (footballer, born December 1988)|Alex]]
+* [[Jose Almeida (footballer)|Jose Almeida]] – [[SHB Da Nang]], [[Navibank Sài Gòn FC|Navibank Saigon]], [[Quang Nam FC|Quang Nam]] – 2006–2016 
+* '''[[Lucas Alves (footballer, born 1992)|Lucas Alves]]''' – [[Thep Xanh Nam Dinh]], [[The Cong-Viettel FC|The Cong-Viettel]] – 2024–
+* '''Romário Alves''' – [[Dong Thap FC|Dong Thap]], [[Long An FC|Long An]] – 2026–
+* [[Amarildo (footballer, born 1999)|Amarildo]] – [[The Cong-Viettel FC|The Cong-Viettel]], [[PVF-CAND FC|PVF-CAND]] – 2024–2025 
+* Ricardo Andrade – [[An Giang FC|An Giang]] – 2005 
+* '''[[Luiz Antônio (footballer, born 1991)|Luiz Antônio]]''' – [[Dong A Thanh Hoa]], [[Haiphong FC|Haiphong]], [[Hong Linh Ha Tinh]] – 2023–
+* [[Marco Antônio (footballer, born July 2000)|Marco Antônio]] – [[PVF-CAND FC|PVF-CAND]] – 2025
+* Fabiano de Araujo – [[Haiphong FC|Haiphong]] – 2007–2008 
+* '''[[Léo Artur]]''' – [[Quy Nhon Binh Dinh FC|Quy Nhon Binh Dinh]], [[Cong An Hanoi FC|Cong An Hanoi]] - 2023-
+* '''Luann Augusto''' – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2026–
+* [[Pedro Augusto]]
+* André Baracho – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]], [[Song Lam Nghe An]] – 2005–2007 
+* [[Neto Baiano]] – [[Becamex Binh Duong|Binh Duong]] – 2004 
+* [[Jefferson Baiano]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2022 
+* [[David Bala (footballer)|David Bala]] – [[Becamex Binh Duong]] – 2011 
+* Andre Luíz Baracho 
+* Mauricio Barbosa – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2021
+* [[Junior Barros]]
+* [[Júnior Batista]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2026
+* [[Cauê Benicio]] – [[Hanoi FC|Hanoi T&T]] – 2009–2011  
+* [[Jhonatan Bernardo]]
+* [[Patrick Boni]] – [[SHB Da Nang]] – 2019 
+* Rogério Braga – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2006 
+* '''[[Júnior Brandão]]''' – [[The Cong-Viettel FC|The Cong-Viettel]] – 2026–
+* Thoni Brandão – [[Long An FC|Long An]] – 2026
+* [[Washington Brandão]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2021–2023, 2025 
+* '''[[Lucão do Break]]''' – [[Hanoi FC]], [[SHB Da Nang]], [[Haiphong FC|Haiphong]], [[The Cong-Viettel FC|The Cong-Viettel]], [[Ninh Binh FC|Ninh Binh]] – 2022–
+* [[Werick Caetano]] – [[SHB Da Nang]] – 2024 
+* [[Caion (footballer)|Caion]] – [[Hanoi FC]] – 2023 
+* [[Caíque (footballer, born 1993)|Caíque]] – [[Viettel FC|Viettel]] – 2020–2022
+* Gilson Campos – [[Long An FC|Long An]] – 2013–2014 
+* [[Bruno Cantanhede]] – [[Viettel FC|Viettel]], [[Hanoi FC]], [[Dong A Thanh Hoa]], [[Bac Ninh FC|Bac Ninh]] – 2019–2021, 2023–2024, 2026
+* [[Jardel Capistrano]]
+* Antônio Carlos – [[Ho Chi Minh City FC|Saigon Port]], [[Long An FC|Long An]], [[Xuan Thanh Saigon Cement FC|Xuan Thanh Saigon]], [[Haiphong FC|Haiphong]] – 2003–2013
+* Mauro Carlos  – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2006 
+* Telmo Carmeiro – [[Long An FC|Long An]] – 2001–2002
+* Victor De Carvalho – [[Dong Thap FC|Dong Thap]] – 2006 
+* [[Cassiano (footballer, born 1975)|Cassiano]] – [[Hanoi FC|Hanoi T&T]] – 2007–2009 
+* [[Cassius (footballer)|Cassius]]
+* '''[[Caio César (footballer)|Caio César]]''' – [[Thep Xanh Nam Dinh]] – 2024–
+* '''[[Júlio César (footballer, born 1996)|Júlio César]]''' – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2026–
+* [[China (footballer, born 1996)|China]] – [[Thep Xanh Nam Dinh]], [[Cong An Hanoi FC|Cong An Hanoi]] – 2025–2026 
+* [[Claudecir (footballer, born 1989)|Claudecir]] – [[Quang Nam FC|Quang Nam]], [[Hai Phong F.C.|Haiphong]], [[Than Quang Ninh F.C.|Than Quang Ninh]], [[Hong Linh Ha Tinh]], [[SHB Da Nang]] – 2016–2021
+* [[Claudir]] – [[SHB Da Nang]] – 2022 
+* [[Clayton (footballer, born 1987)|Clayton]] – [[Ho Chi Minh City FC|Ho Chi Minh City]], [[Saigon FC|Hanoi FC]] – 2009, 2011
+* [[Jhon Cley]] – [[Cong An Hanoi FC|Cong An Hanoi]], [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Dong Thap FC|Dong Thap]] – 2023–2024, 2025–2026
+* Gabriel Conceição – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2025–2026 
+* [[Conrado (footballer, born 1991)|Conrado]] – [[Dong A Thanh Hoa]], [[Quang Nam FC|Quang Nam]] – 2023–2024
+* [[Maurício Cordeiro]] 
+* Rogerio Correira – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2005  
+* [[Bruno Cosendey]]
+* Gilberto Costa – [[Dong Thap FC|Dong Thap]] – 2000–2001 
+* [[Gustavo Santos Costa]]
+* [[Douglas Coutinho]]
+* Flavio Cruz – [[Hue FC|Hue]], [[Binh Dinh FC|Binh Dinh]], [[Navibank Sài Gòn FC|Navibank Saigon]] – 2004–2011
+* [[Leandro Cruz]] – [[Navibank Sài Gòn FC|Navibank Saigon]] – 2010–2011
+* [[Patrick Cruz]] – [[Saigon F.C.|Saigon]] – 2017 
+* '''[[Paulinho Curuá]]''' – [[The Cong-Viettel FC|The Cong-Viettel]] – 2025–
+* {{fbaicon|BRA}} [[Denílson de Oliveira Araújo|Denílson]] – [[Hai Phong F.C.|Haiphong]] – 2009
+* [[Denílson (footballer, born 1995)|Dení Jr]] – [[Hanoi FC]] – 2023–2024 
+* [[Kayo Dias]]
+* [[Rodrigo Dias (Brazilian footballer)|Rodrigo Dias]]
+* Anderson Doreis – [[Dong Thap FC|Dong Thap]] – 2000–2001 
+* '''[[Daniel dos Anjos]]''' – [[Ninh Binh FC|Ninh Binh]], [[Becamex Ho Chi Minh City FC|Becamex Ho Chi Minh City]] – 2025–
+* Gustavo Dourado – [[Long An FC|Long An]], [[Vissai Ninh Bình FC|Vissai Ninh Binh]] – 2007–2012 
+* [[João Pedro (footballer, born May 2000)|João Pedro Duarte]] – [[The Cong-Viettel FC|The Cong-Viettel]], [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2024, 2025 
+* Matheus Duarte
+* [[Jeferson Elias]] – [[The Cong-Viettel FC|The Cong-Viettel]], [[Cong An Hanoi FC|Cong An Hanoi]], [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2023–2025 
+* [[Eydison]]
+* '''[[Ezequiel (footballer, born 1998)|Ezequiel]]''' – [[Thep Xanh Nam Dinh]] – 2026–
+* [[Alisson Farias]] – [[Quy Nhon Binh Dinh FC|Quy Nhon Binh Dinh]] – 2024–2025 
+* [[Leonel Felice]]
+* [[Matheus Felipe]] – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2025–2026
+* [[Marcelo Fernandes (footballer, born 1991)|Marcelo Fernandes]]
+* [[Luiz Fernando (footballer, born 1997)|Luiz Fernando]] – [[Hanoi FC]] – 2025–2026
+* Gabriel Ferreira 
+* [[Patryck Ferreira]] – [[Ho Chi Minh City FC]] – 2025 
+* Wesley Gomes Ferreira – [[Haiphong FC|Cong An Haiphong]] – 2000–2001 
+* Júnior Fialho – [[Cong An Hanoi FC|Cong An Hanoi]] – 2023–2024 
+* [[Alex Flávio]] – [[Saigon FC]] – 2022  
+* [[Luciano Fonseca]] – [[Hanoi FC|T&T Hanoi]] – 2010 
+* [[Diogo Pereira (Brazilian footballer)|Diogo Pereira]] – [[Becamex Binh Duong]], [[SHB Da Nang]], [[Thep Xanh Nam Dinh F.C.|Nam Dinh]], [[Than Quang Ninh F.C.|Than Quang Ninh]] – 2017–2021
+* Paulo Foiani – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2008 
+* '''[[Gonzalo Fornari]]''' – [[Cong An Nhan Dan FC (2026)|Cong An Nhan Dan]] – 2026– 
+* [[Gilberto Fortunato]]
+* Khevin Fraga – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2025 
+* [[Osmar Francisco]]
+* [[Bernardo Frizoni]]
+* Eduardo Furrier – [[SHB Da Nang|Da Nang]], [[Than Quang Ninh FC|Than Quang Ninh]], [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]], [[Khanh Hoa FC (1976)|Khatoco Khanh Hoa]] – 2008–2012 
+* [[Diego Gama (Brazilian footballer)|Diego Gama]] – [[The Cong-Viettel FC|The Cong]] – 2009
+* [[Patrick Gama]] – [[The Cong-Viettel FC|The Cong-Viettel]] – 2025 
+* [[Lucas Gaúcho]]
+* [[Gerry (footballer)|Gerry]] – [[Long An FC|Long An]] – 2011–2012 
+* [[Márcio Giovanini]]
+* Claudio Gomes – [[Ho Chi Minh City FC|Saigon Port]] – 2006 
+* [[Hugo Gomes (footballer, born 1995)|Hugo Gomes]] – [[Cong An Hanoi FC|Cong An Hanoi]] – 2024–2026 
+* '''[[Léo Gomes (footballer, born 1997)|Léo Gomes]]''' – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2026– 
+* [[Evaldo Goncalves]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2009–2013
+* '''[[Alan Grafite]]''' – [[Quy Nhon Binh Dinh FC|Quy Nhon Binh Dinh]], [[Cong An Hanoi FC|Cong An Hanoi]] – 2023–
+* Carlos Granaro – [[Binh Dinh FC|Binh Dinh]] – 2004 
+* [[João Guilherme (footballer, born 1994)|João Guilherme]] – [[Becamex Binh Duong]] – 2023
+* [[Hêdipo]] – [[Becamex Binh Duong]], [[SHB Da Nang]] – 2019–2021 
+* '''[[Helerson]]''' – [[Hong Linh Ha Tinh]] – 2024–
+* [[Bruno Henrique (footballer, born 1992)|Bruno Henrique]]
+* [[Luiz Henrique (footballer, born 1985)|Luiz Henrique]] – [[Dong Nai FC|Dong Nai]], [[Can Tho FC|Can Tho]] – 2014, 2015
+* Paulo Henrique 
+* [[Pedro Henrique (footballer, born 1997)|Pedro Henrique]] – [[The Cong-Viettel FC|The Cong-Viettel]] – 2024–2026
+* [[Gustavo Henrique (footballer, born 1995)|Gustavo Henrique]] – [[Cong An Hanoi FC|Cong An Hanoi]], [[Ninh Binh FC|Ninh Binh]] – 2022–2023, 2025–2026 
+* [[William Henrique]] – [[Hanoi FC]] – 2023
+* [[Hyuri]] – [[Quang Nam FC|Quang Nam]] – 2024
+* [[Jacó (footballer)|Jacó]] – [[Quang Nam FC|Quang Nam]] – 2024 
+* William Jadot – [[Binh Dinh FC|Binh Dinh]] – 2003 
+* '''[[Jairo Rodrigues|Jairo]]''' – [[Khanh Hoa FC|Khanh Hoa]], [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Song Lam Nghe An]] – 2022–
+* [[Janclesio]] – [[Viettel FC|Viettel]], [[Hong Linh Ha Tinh]], [[SHB Da Nang]], [[Becamex Binh Duong]], [[Ninh Binh FC|Ninh Binh]] – 2019–2026 
+* [[Elenildo de Jesus]] – [[Ho Chi Minh City FC|Ho Chi Minh City]], [[Haiphong FC|Haiphong]], [[Becamex Binh Duong]] – 2006–2012 
+* Josivan – [[Long An FC|Long An]], [[SHB Da Nang|Da Nang]] – 2005–2006
+* Jucélio – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]], [[Can Tho FC|Can Tho]], [[Vissai Ninh Bình FC|Vissai Ninh Binh]] – 2005–2010 
+* [[Thiago Junio]]
+* Arthur Junior – [[Long An FC|Long An]] – 2001–2003 
+* [[Dário Júnior]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] 2021
+* [[Kainã (footballer)|Kainã]] – [[Bac Ninh FC|Bac Ninh]] – 2025–2026 
+* [[Cleiton Kanu]]
+* [[Lázaro (footballer, born 1977)|Lázaro]] – [[Navibank Sài Gòn FC|Quan Khu 4]], [[Haiphong FC|Haiphong]], [[Long An FC|Long An]] – 2007–2012
+* [[Laerte]] – [[Vissai Ninh Bình FC|Vissai Ninh Binh]] – 2010–2014  
+* [[Leandro (footballer, born 1983)|Leandro]] – [[Haiphong FC|Haiphong]], [[Becamex Binh Duong]] – 2007–2011
+* [[Patrick Leonardo]] 
+* Robson de Lima – [[Becamex Binh Duong]] – 2007–2009 
+* Vanderlei Lima – [[Viettel FC|The Cong]], [[Thanh Hoa FC|Thanh Hoa]] – 2009–2010 
+* Robson Lino – [[Long An FC|Long An]], [[Binh Dinh FC|Binh Dinh]], [[Quang Nam FC|Quang Nam]] – 2001–2003, 2005–2007 
+* [[Brendon Lucas]]
+* '''Matheus Lucas''' – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2026–
+* [[Luciano (footballer, born 1987)|Luciano]] – [[An Giang FC|An Giang]] – 2012–2013
+* [[Erick Luis]] – [[SHB Da Nang]] – 2022 
+* Jorge Luiz – [[Binh Dinh FC|Binh Dinh]] – 2008–2009 
+* '''André Luiz''' – [[Nam Dinh FC|Nam Dinh]], [[The Cong-Viettel FC|The Cong-Viettel]] – 2023, 2026– 
+* [[Wander Luiz (footballer, born 1992)|Wander Luiz]] – [[Long An FC|Long An]], [[Quang Nam FC|Quang Nam]], [[Can Tho FC|Can Tho]], [[Becamex Binh Duong]], [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2017–2019, 2024
+* '''[[Luizão (footballer, born 2003)|Luizão]]''' – [[Song Lam Nghe An]] – 2026–
+* [[Dionatan Machado]]
+* [[Paollo Madeira]] – [[Hong Linh Ha Tinh]], [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2022–2023
+* [[Walisson Maia]]
+* [[Yuri Mamute]]
+* [[Willian Maranhão]] – [[Hanoi FC]] – 2025 
+* [[Marcão (footballer, born 1991)|Marcão]] 
+* [[Patrick Marcelino]] – [[Ninh Binh FC|Ninh Binh]] – 2025–2026 
+* '''[[Marciel (footballer, born 1995)|Marciel]]''' – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Ninh Binh FC|Ninh Binh]] – 2024–
+* [[Marcio Alves dos Santos|Marcio]]
+* '''[[Brenner Marlos]]''' – [[Thep Xanh Nam Dinh]], [[Bac Ninh FC|Bac Ninh]] – 2024–
+* Márcio Marques – [[Nam Dinh FC|Nam Dinh]] – 2022 
+* [[Felipe Martins (footballer, born November 1990)|Felipe Martins]]
+* '''Matheus Martins''' – [[Thanh Hoa FC|Thanh Hoa]] – 2026–
+* Ivan Mathias – [[Becamex Binh Duong|Binh Duong]] – 2005 
+* [[Bruno Matos]] – [[Viettel FC|Viettel]] – 2021 
+* Michel Meirelles – [[Ho Chi Minh City FC|Saigon Port]] – 2006
+* [[Ramon Mesquita]] – [[Than Quang Ninh FC|Than Quang Ninh]] – 2017
+* [[Douglas Mineiro]]
+* [[Gabriel Morbeck]] – [[Binh Dinh FC|Quy Nhon Binh Dinh]] – 2024
+* [[Guilherme Rodrigues Moreira]]
+* [[Henrique Motta]] - [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] - 2017
+* Thiago Moura – [[Saigon FC|Saigon]] – 2019 
+* '''[[Wesley Natã (footballer, born 1995)|Wesley Natã]]''' – [[The Cong-Viettel FC|The Cong-Viettel]] – 2024–
+* {{fbaicon|BRA}} [[Wellington Nem]] – [[Becamex Binh Duong]] – 2024
+* [[Ruy Netto]]
+* Nildo – [[Binh Dinh FC|Binh Dinh]] – 2008–2009 
+* Jackson Nogueira – [[Ho Chi Minh City FC|Ho Chi Minh City]], [[Kien Giang FC|Kien Giang]] – 2009–2013 
+* Sandro Nogueira – [[Binh Dinh FC|Binh Dinh]] – 2003 
+* Denílson de Oliveira – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2006 
+* [[Rafael Oliveira]] – [[The Cong-Viettel FC|The Cong]], [[Navibank Sài Gòn FC|Navibank Saigon]], [[Than Quang Ninh FC|Than Quang Ninh]] – 2009–2013
+* [[Warley Oliveira]] – [[Quang Nam FC|Quang Nam]], [[Khanh Hoa FC|Sanna Khanh Hoa]] – 2018–2019 
+* Miranda Oyarce – [[Haiphong FC|Haiphong]] – 2004 
+* [[Eder Pacheco]] – [[Tien Giang FC|Tien Giang]] – 2006
+* Antonio Padinha – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2006–2007 
+* '''[[Bruno Paraíba]]''' – [[Song Lam Nghe An]] – 2026–
+* Junior Paraiba – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2016
+* '''[[Daniel Passira]]''' – [[Hanoi FC]], [[Hong Linh Ha Tinh]] – 2025–
+* Ernesto Paulo – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Long An FC|Long An]] – 2012–2013
+* [[João Paulo (footballer, born March 1988)|João Paulo]] – [[Viettel FC|Viettel]] – 2019
+* [[João Paulo (footballer, born 1996)|João Paulo]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2021–2022
+* [[Pedro Paulo (footballer, born 1994)|Pedro Paulo]] – [[Saigon FC|Saigon]], [[The Cong-Viettel FC|Viettel]] – 2019–2022
+* [[Zé Paulo (footballer, born 1994)|Zé Paulo]] – [[Quang Nam FC|Quang Nam]], [[Thanh Hoa FC|Thanh Hoa]], [[Hong Linh Ha Tinh]], [[Haiphong FC|Haiphong]], [[Quy Nhon Binh Dinh FC|Quy Nhon Binh Dinh]] – 2020–2023, 2024–2025
+* Sandro Pedrosa – [[Song Lam Nghe An]] – 2004 
+* [[Diogo Pereira (Brazilian footballer)|Diogo Pereira]]
+* [[Tufy Pina]] – [[Hong Linh Ha Tinh]] – 2020
+* Maurício Pinto
+* [[Alex Rafael]]
+* [[Bruno Ramires]] – [[Hong Linh Ha Tinh]] – 2023–2024
+* Yago Ramos – [[Khanh Hoa FC|Khanh Hoa]], [[Quang Nam FC|Quang Nam]], [[Dong A Thanh Hoa]], [[Xuan Thien Phu Tho]] – 2023–2026 
+* [[Marlon Rangel]] – [[Quy Nhon Binh Dinh FC|Quy Nhon Binh Dinh]], [[SHB Da Nang]] – 2023–2024
+* '''[[Robson Reis]]''' – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2026–
+* [[Ricardinho (footballer, born November 1982)|Ricardinho]] – [[Navibank Sài Gòn FC|Navibank Saigon]] – 2011–2012
+* '''[[Ribamar]]''' – [[Dong A Thanh Hoa]], [[SHB Da Nang]], [[The Cong-Viettel FC|The Cong-Viettel]] – 2024– 
+* [[Éder Richartz]]
+* Rincon – [[Ho Chi Minh City FC|Saigon Port]] – 2006 
+* Leandro Fernanche Rios – [[Haiphong FC|Cong An Haiphong]] – 2000–2001 
+* [[Lucas Rocha (footballer, born 1991)|Lucas Rocha]] – [[Quang Nam FC|Quang Nam]] – 2019–2020
+* Carlos Rodrigues – [[Long An FC|Long An]] – 2004–2006 
+* '''[[Hernandes Rodrigues]]''' – [[The Cong-Viettel FC|The Cong-Viettel]] – 2026– 
+
+* [[Cristiano Roland]] – [[Hanoi F.C.|Hanoi T&T]] – 2008, 2009–2013
+* '''Romeu''' – [[Ninh Binh FC|Ninh Binh]] – 2026–
+* '''[[Rômulo (footballer, born 1996)|Rômulo]]''' – [[Thep Xanh Nam Dinh]] – 2024–
+* Roberto Rosano – [[Hà Nội FC (1956)|Hanoi ACB]] – 2004 
+* Igor Salatiel – [[Dong A Thanh Hoa]] – 2024–2025 
+* Victor Sales – [[Ho Chi Minh City Youth FC|Ho Chi Minh City Youth]] – 2025–2026
+* [[Alex Sandro (footballer, born 1995)|Alex Sandro]] – [[Truong Tuoi Dong Nai]] – 2025–2026
+* [[Caíque (footballer, born 1997)|Caíque Santos]] – [[Thep Xanh Nam Dinh]] – 2025–2026
+* Douglas Santos – [[Hue FC|Hue]] – 2000–2001  
+* Francisco dos Santos – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2005–2006 
+* Kleber Santos – [[Khanh Hoa FC (1976)|Khatoco Khanh Hoa]], [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2007–2010  
+* [[Marclei Santos]]
+* '''[[Rafael Santos (footballer, born 2 February 1998)|Rafael Santos]]''' – [[Bac Ninh FC|Bac Ninh]] – 2026–
+* Sanya Santos – [[Song Lam Nghe An]] – 2006 
+* [[Tales dos Santos]]
+* Valdnei Dos Santos – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]], [[Song Lam Nghe An]], [[Hanoi FC|T&T Hanoi]] – 2005–2009  
+* William Santos – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]], [[Khanh Hoa FC (1976)|Khatoco Khanh Hoa]] – 2006–2009  
+* [[Cássio Scheid]] – [[SHB Da Nang]] – 2025 
+* Cledson Silva – [[SHB Da Nang|Da Nang]] – 2004  
+* [[Diego Silva (footballer, born 1990)|Diego Silva]] – [[Dong Thap FC|Dong Thap]], [[Haiphong FC|Haiphong]] – 2016, 2020–2021
+* Gibson Da Silva – [[Viettel FC|The Cong]], [[Thanh Hoa FC|Thanh Hoa]] – 2009–2012  
+* [[Lucas Silva (footballer, born 1998)|Lucas Silva]] – [[Thep Xanh Nam Dinh]] – 2024–2025
+* Luis Carlos Da Silva – [[SHB Da Nang|Da Nang]] – 2006 
+* Marcelo Da Silva 
+* [[Patrick (footballer, born 1985)|Patrick da Silva]] – [[Thanh Hoa FC|Thanh Hoa]] – 2015
+* Robson Siveira – [[Long An FC|Dong Tam Long An]] – 2003
+* Bruno de Souza – [[Long An FC|Dong Tam Long An]], [[Binh Dinh FC|Binh Dinh]] – 2004–2008
+* Emerson Souza – [[SHB Da Nang]] – 2025
+* Rafael de Souza – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2008
+* [[Rodrigo Souza]] – [[Can Tho FC|XSKT Can Tho]] – 2010 
+* [[Douglas Tardin]] – [[Quang Nam FC|Quang Nam]], [[Khanh Hoa FC|Khanh Hoa]] – 2018–2019, 2023 
+* [[Leandro Teófilo]] – [[SHB Da Nang|Da Nang]], [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2005, 2007
+* '''[[Tháileon]]''' – [[Cong An Hanoi FC|Cong An Hanoi]], [[Quy Nhon United FC|Quy Nhon United]], [[Cong An Nhan Dan FC (2026)|Cong An Nhan Dan]], [[Thep Can Tho FC|Thep Can Tho]] – 2025– 
+* Rodrigo Toledo – [[Becamex Binh Duong FC|Binh Duong]], [[Song Lam Nghe An]], [[An Giang FC|An Giang]], [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Binh Dinh FC|Binh Dinh]] – 2006–2007, 2008–2010
+* Martin Trindade – [[Tien Giang FC|Tien Giang]], [[Haiphong FC|Haiphong]], [[Ho Chi Minh City FC|Saigon Port]], [[Navibank Sài Gòn FC|Navibank Saigon]] – 2005–2010 
+* Jesus Trindade – [[Becamex Binh Duong]], [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2008–2009
+* '''[[Lucas Turci]]''' – [[PVF-CAND FC|PVF-CAND]], [[Ninh Binh FC|Ninh Binh]] – 2026–
+* [[Raphael Utzig]] – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2025–2026 
+* [[João Veras]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2024
+* [[Dominic Vinicius]]
+* [[Joel Vinícius]]
+* [[Marcão (footballer, born 1990)|Marcão Vinícius]] – [[Than Quang Ninh FC|Than Quang Ninh]] – 2017 
+* [[Marcus Vinícius (footballer, born 1984)|Marcus Vinicius]]
+* '''[[Vitão (footballer, born 1994)|Vitão]]''' – [[Cong An Hanoi FC|Cong An Hanoi]], [[Bac Ninh FC|Bac Ninh]] – 2024–
+* [[Wálber]] – [[Thep Xanh Nam Dinh]] – 2024–2026
+* [[Wesley (footballer, born 1992)|Wesley]]
+* Welder – [[Hong Linh Ha Tinh]] – 2026 
+* [[Wilker (footballer, born 1995)|Wilker]]
+* [[Willians (footballer, born 1973)|Willians]]
+
+==Burundi {{fbaicon|BDI}}==
+* {{fbaicon|BDI}} Alphonse Gatera
+* {{fbaicon|BDI}} [[Dugary Ndabashinze]] – [[Becamex Binh Duong]], [[Saigon FC|Saigon]] – 2017–2018
+* {{fbaicon|BDI}} Abdallah Nduwimana
+* {{fbaicon|BDI}} Hussein Mbanza Nzeyimana
+
+==Bulgaria {{fbaicon|BUL}} ==
+* Radostin Nguyen
+
+==Burkina Faso {{fbaicon|BUR}}==
+* {{fbaicon|BUR}} [[Abdoul Abass Guiro]] – [[Becamex Binh Duong]] – 2022
+* Elis Koulibaly
+* {{fbaicon|BUR}} [[Ali Rabo]] – [[Becamex Binh Duong]] – 2018–2021
+* {{fbaicon|BUR}} [[Valentin Zoungrana]]
+
+==Cambodia {{fbaicon|CAM}}==
+* {{fbaicon|CAM}} Ung Kanyanith – [[An Giang FC|An Giang]] – 2003
+* {{fbaicon|CAM}} Kao Nisai – [[An Giang FC|An Giang]] – 2004
+* {{fbaicon|CAM}} [[Tes Sean]] – [[Tay Ninh FC|Tay Ninh]] – 1975–1979
+
+==Cameroon {{fbaicon|CMR}}==
+* Din Akame
+* [[Christian Nsi Amougou]]
+* Guy Andela Atangana
+* Emmanuel Ayuk – [[Hue FC|Hue]] – 2001–2003 
+* {{fbaicon|CMR}} [[Gustave Bebbe]] – [[Song Lam Nghe An]] – 2011–2012
+* Didier Celestin Belibi
+* [[Paul Emile Biyaga]]
+* [[Hervé Din Din]]
+* {{fbaicon|CMR}} '''[[Félix Eboa Eboa]]''' – [[Thep Xanh Nam Dinh]] – 2026–
+* [[Alain Ekwe]]
+* [[Arsène Elogo]]
+* Francois Elokan
+* [[François Endene]]
+* [[Louis Epassi Ewonde]]
+* Alain Eyenga – [[Quang Nam FC|Quang Nam]], [[PVF-CAND FC|PVF-CAND]] – 2024–2026 
+* {{fbaicon|CMR}} [[Anicet Eyenga]] – [[Haiphong FC|Haiphong]] – 2010
+* Pascal Fofie
+* Aimé Djicka Gassissou
+* Mathias Malep – [[Becamex Binh Duong]] – 2025
+* Malcolin Nzouatchoum Mbiakop
+* [[Yves Mboussi]]
+* [[Alain Njoh Njoh Mpondo]]
+* [[Ulrich Munze]]
+* Souleyman Nchouwat 
+* [[Edouard Ndjodo]]
+* Thierry Ngaletiemon
+* Simon Zelateur Ngoumou
+* '''Richmond Nji''' – [[Xuan Thien Phu Tho FC|Xuan Thien Phu Tho]] – 2026–
+* Marcelin Nkemia
+* Albert Babou Noubi 
+* {{fbaicon|CMR}} [[Paul-Georges Ntep]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2023–2024
+* Aloys Nyom Nyom
+* {{fbaicon|CMR}} [[Mark O'Ojong]] – [[Song Lam Nghe An]] – 2022
+* Serge Okala
+* Mathias Penge
+* [[Ernest Emako-Siankam]]
+* {{fbaicon|CMR}} '''[[Joel Tagueu]]''' – [[Hanoi FC]], [[Haiphong FC|Haiphong]] – 2023–2024, 2025–
+* Ayukokata També
+* [[Joël Tchami]]
+* Yves Kalamen Tchaptset – [[Hue FC|Hue]] – 2001–2002 
+* Gaspard Yelleduor
+
+==Canada {{fbaicon|CAN}}==
+* '''[[Tyler Crawford]]''' – [[Thep Xanh Nam Dinh]] – 2026–
+* [[Abraham François]] – [[Tien Giang F.C.|Tien Giang]] – 2001
+* '''[[Pierre Lamothe]]''' – [[Quang Nam FC|Quang Nam]], [[Hanoi FC]], [[SHB Da Nang]], [[Bac Ninh FC|Bac Ninh]] – 2023, 2024–
+* [[Joevannie Peart]] – [[Becamex Binh Duong F.C.|Becamex Binh Duong]] – 2008
+* '''[[Camilo Vasconcelos]]''' – [[Haiphong FC|Haiphong]] – 2026–
+
+==Cape Verde {{fbaicon|CPV}}==
+* {{fbaicon|CPV}} [[Carlos Fortes (footballer, born 1994)|Carlos Fortes]] – [[Song Lam Nghe An]] – 2026 
+* {{fbaicon|CPV}} [[Fufuco]] – [[Hanoi FC|Hanoi T&T]] – 2011–2012
+
+==Central African Republic {{fbaicon|CTA}}==
+* {{fbaicon|CTA}} [[Franklin Clovis Anzité]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]], [[Long An F.C.|Long An]] – 2015–2016
+
+==Chile {{fbaicon|CHI}}==
+* Luis Alejandro – [[Haiphong FC|Haiphong]] – 2004
+* [[Alfredo Figueroa]] – [[Nam Dinh FC|Song Da Nam Dinh]] – 2005
+* [[Alberto González (Chilean footballer)|Alberto González]]<ref>{{cite web |title=Los osorninos que pasaron de jugar en la Bombonera a las canchas de los barrios |url=https://www.soychile.cl/Osorno/Deportes/2016/06/13/399414/Los-osorninos-que-pasaron-de-jugar-en-la-Bombonera-a-las-canchas-de-los-barrios.aspx |website=SoyChile |access-date=16 November 2022 |language=es |date=13 June 2016}}</ref> 
+* [[Edson Hoces]] – [[Tien Giang FC|Thep Pomina Tien Giang]] – 2005
+* Gonzalo <!--Javier--> Martínez (a.k.a. Gonzalo Javier) – [[Hà Nội FC (1956)|LG Hanoi ACB]] – 2004
+* [[Mauricio Neveu]] – [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]] – 2004
+* [[Pacho Rubio]] – [[Hue FC|Huda Hue]], [[Tien Giang FC|Thep Pomina Tien Giang]], [[Dong Nai FC|Starta Dong Nai]] – 2004–2006<ref>{{cite web|date=2006-01-25|publisher=Sài Gòn Giải Phóng|title=Francisco Rodrinues Rubio - "Chàng Mohican" chung thủy|url=https://www.sggp.org.vn/chang-mohican-chung-thuy-414983.html}}</ref>
+
+==China PR {{fbaicon|CHN}}==
+* He Zhiquiang
+* Niu Jing Long
+* Yu Xiang
+* Zhao Shuang
+
+==Colombia {{fbaicon|COL}}==
+* {{fbaicon|COL}} [[Orlando Berrío]] – [[PVF-CAND FC|PVF-CAND]] – 2025
+* Alex Fernando 
+* [[Edison Fonseca]] – [[Navibank Sài Gòn FC|Navibank Saigon]] – 2011–2013
+* '''[[Juanjo Narváez]]''' – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2026–
+* [[Santiago Patiño]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2024
+* '''[[Brayan Perea]]''' – [[Cong An Hanoi FC|Cong An Hanoi]] – 2026–
+* [[Carlos Rentería (footballer, born 1995)|Carlos Rentería]] – [[Song Lam Nghe An]] – 2025–2026 
+* [[Rodrigo Rivas]] – [[Binh Dinh FC|Quy Nhon Binh Dinh]] – 2024–2025
+* [[Luis Salazar (footballer)|Luis Salazar]] – [[Binh Dinh FC|Quy Nhon Binh Dinh]] – 2024–2025
+
+==Congo {{fbaicon|CGO}}==
+* Fudje Bosango 
+* {{fbaicon|CGO}} [[Herby Fortunat]]
+* {{fbaicon|CGO}} [[Prince Ibara]]
+* {{fbaicon|CGO}} [[Juvhel Tsoumou]]
+
+==Costa Rica {{fbaicon|CRC}}==
+* {{fbaicon|CRC}} [[José Guillermo Ortiz]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2020
+* {{fbaicon|CRC}} [[Ariel Francisco Rodríguez]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2020
+
+==Croatia {{fbaicon|CRO}}==
+* [[Josip Balić]]
+* [[Luka Bobičanec]] – [[Hanoi FC]] – 2025 
+* Ivica Čokolić – [[TDC Bình Dương FC|TDC Binh Duong]], [[Ho Chi Minh City F.C.|Ho Chi Minh City]] – 2010–2011
+* [[Mladen Čučić]]
+* [[Matko Djarmati]]
+* Goran Gajić – [[Hà Nội FC (1956)|Hanoi ACB]], [[Hue F.C.|Hue]] – 2009–2011
+* [[Goran Gruica]] - [[Hanoi FC|Hanoi T&T]] – 2014
+* [[Josip Ivančić]]
+* '''Di Mateo Lovrić''' – [[Thanh Hoa FC|Thanh Hoa]] – 2026–
+* [[Mario Mijatović]] - [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] - 2010
+* [[Tonći Mujan]]
+* [[Anto Pejić]] – [[SHB Da Nang]] – 2015
+* Arnel Petrović – [[The Cong-Viettel FC|The Cong-Viettel]] – 2007
+* [[Marko Šimić (footballer born 1988)|Marko Šimić]]
+* [[Adrian Valentić]]
+* [[Josip Zeba]]
+* [[Mario Zebić]] – [[Song Lam Nghe An]] – 2023–2024
+
+==Cuba {{fbaicon|CUB}}==
+* {{flagicon|CUB}} [[Yaikel Pérez]] - [[SHB Da Nang]] - 2015
+
+==Curaçao {{fbaicon|CUR}}==
+* {{fbaicon|CUR}} [[Dyron Daal]] – [[Kien Giang FC|Kien Giang]] – 2012
+* {{fbaicon|CUR}} '''[[Kevin Felida]]''' – [[Hanoi FC]] – 2026–
+
+==Czech Republic {{fbaicon|CZE}}==
+* Jan Hubka
+* Tomáš Jakus
+* Petr Sedlak 
+* [[Michal Šilhavý]]
+* [[Jan Žemlík]]
+
+==Denmark {{fbaicon|DEN}}== 
+*'''Ilias Namli''' – [[Van Hien University FC|Van Hien University]] – 2026–
+*'''[[Truong Quoc Minh|Quoc Minh Truong]]''' – [[Khatoco Khanh Hoa FC|Khatoco Khanh Hoa]], [[Quang Nam FC|Quang Nam]] – 2023–2024, 2026–
+
+==DR Congo {{fbaicon|DRC}}== 
+* {{fbaicon|DRC}} [[Chadrac Akolo]] – [[Thep Xanh Nam Dinh]] – 2025–2026
+* Cédric Bolima
+* Tuba Kisolokele 
+* {{fbaicon|DRC}} [[Arnaud Lusamba]] – [[Thep Xanh Nam Dinh]] – 2025–2026
+* Luc Mbungu
+* Lusenge Mumbere
+* {{fbaicon|DRC}} [[Liswa Nduti]]
+* {{fbaicon|DRC}} [[Marcel Nkueni]]
+* Franklin Mata Sukami
+* {{fbaicon|DRC}} [[Patiyo Tambwe]] – [[Thanh Hoa FC|Lam Son Thanh Hoa]], [[Vissai Ninh Bình FC|Vissai Ninh Binh]], [[An Giang FC|An Giang]], [[Quang Nam FC|QNK Quang Nam]], [[Can Tho FC|XSKT Can Tho]]. [[Than Quang Ninh FC|Than Quang Ninh]], [[Nam Dinh FC|Nam Dinh]], [[Khanh Hoa FC|Sanna Khanh Hoa]] – 2013–2019
+* [[Grace Tanda]]
+
+==Egypt {{fbaicon|EGY}}==
+*[[Mohamed Essam (Egyptian footballer)|Mohamed Essam]] – [[The Cong-Viettel FC|The Cong-Viettel]] – 2023–2024
+*{{flagicon|EGY}} '''[[Alexander Jakobsen]]''' – [[Quy Nhon United FC|Quy Nhon United]] – 2026–
+
+==England {{fbaicon|ENG}}==
+* [[Alex Bruce (footballer, born 1998)|Alex Bruce]] - [[Ho Chi Minh City F.C.|Ho Chi Minh City]] - 2023
+* '''[[David Fisher (footballer)|David Fisher]]''' – [[Hanoi FC]], [[Bac Ninh FC|Bac Ninh]] – 2026–
+* Barry Guildford - [[Than Quang Ninh FC|Than Quang Ninh]] - 2000
+* [[Kyle Hudlin]] – [[Thep Xanh Nam Dinh]] – 2025–2026
+* [[Noel Mbo]] – [[Hong Linh Ha Tinh]], [[Cong An Ho Chi Minh City FC|Cong Ho Chi Minh City]] – 2024–2025
+* [[Jamie Phoenix]] - [[Dong Thap F.C.|Dong Thap]] - 2007
+* Vitor S. Smith - [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] - 2001
+
+==Equatorial Guinea {{fbaicon|EQG}}==
+* {{fbaicon|EQG}} '''[[Esteban Obiang]]''' – [[Haiphong FC|Haiphong]] – 2026–
+
+==Estonia {{fbaicon|EST}}==
+* {{fbaicon|EST}} [[Erik Sorga]] – [[Ho Chi Minh City FC]] – 2024–2025
+
+==Ethiopia {{fbaicon|ETH}}==
+* {{fbaicon|ETH}} [[Fikru Teferra]] – [[Thanh Hoa FC|Thanh Hoa]] – 2012
+
+==France {{fbaicon|FRA}}==
+* Evan Abran – [[Ninh Binh FC|Ninh Binh]], [[Ho Chi Minh City Youth FC|Ho Chi Minh City Youth]] – 2025–2026 
+* [[Loris Arnaud]] - [[Hanoi F.C.|Hanoi T&T]] - 2016–2017
+* '''[[Aymeric Faurand-Tournaire]]''' – [[Hanoi FC]] – 2026–
+* [[Antoine Goulard]] - [[Hanoi F.C.|Hanoi T&T]] - 2015
+* [[Vincent Trọng Trí Guyenne|Vincent Guyenne]] - [[Phu Dong FC|Phu Dong]], [[Ho Chi Minh City FC|Ho Chi Minh City]] - 2022–2023
+* [[Ryan Ha]] – [[Khanh Hoa FC|Khanh Hoa]], [[Becamex Binh Duong F.C.|Becamex Binh Duong]], [[Hanoi FC]], [[PVF-CAND FC|PVF-CAND]], [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2023–2026 
+* '''[[Andrew Jung]]''' – [[Hanoi FC]] – 2026–
+* [[Papa Ibou Kébé]] 
+* [[Aboubakar Koné (footballer, born 1990)|Aboubakar Koné]]
+* [[Damien Le Tallec]] – [[Hanoi FC]] – 2023 
+* '''Kalvin Luong''' – [[Thep Xanh Nam Dinh]], [[SHB Da Nang]] – 2026–
+* [[Cédric Moukouri]]
+* Rodrigue Nanitelamo 
+* [[Johnny Nguyen (footballer)|Johnny Nguyen]]
+* [[Victor Nirennold]]
+* [[Philippe Nsiah]]
+* '''[[Kevin Pham Ba]]''' – [[Cong An Hanoi FC|Cong An Hanoi]], [[Thep Xanh Nam Dinh]] – 2025–
+* Frederic Rault
+* David Serene<ref>{{Cite web|url=https://vnexpress.net/david-serene-va-moi-tinh-voi-co-gai-viet-1123708.html|title=David Serene và mối tình với cô gái Việt|publisher=vnexpress.net}}</ref>
+* [[Youssouf Toure]] – [[Khanh Hoa FC|Khanh Hoa]], [[Becamex Binh Duong F.C.|Becamex Binh Duong]] – 2017–2020
+* '''[[Abdel-Amine Tran]]''' – [[Song Lam Nghe An]] – 2026–
+* '''[[Phi-Long Tran]]''' – [[Song Lam Nghe An]] – 2026–
+* '''[[Arthur Yamga]]''' – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2026–
+* [[Chaher Zarour]] - [[Khanh Hoa FC|Khanh Hoa]] - 2016–2019
+
+==Gambia {{fbaicon|GAM}}==
+* [[Dawda Ceesay]]
+* {{fbaicon|GAM}} [[Modou Jagne]]
+* {{fbaicon|GAM}} [[Alagie Sosseh]]
+
+==Georgia {{fbaicon|GEO}}==
+* Irakli Kokhreidze
+* {{fbaicon|GEO}} [[Mamuka Tsereteli]] – [[Long An FC|Dong Lam Long An]] – 2006–2007
+
+==Germany {{fbaicon|GER}}==
+* [[Marko Kück]] – [[The Cong-Viettel FC|The Cong-Viettel]] – 2008
+* [[Gramoz Kurtaj]] – [[SHB Da Nang]], [[Thanh Hoa FC|Thanh Hoa]], [[Nam Dinh FC|Nam Dinh]] – 2017–2019, 2021 
+* [[Joseph Laumann]] – [[Vissai Ninh Binh F.C.|Vissai Ninh Binh]] – 2011
+* '''Hong Lac Luong Thanh''' – [[Cong An Nhan Dan FC (2026)|Cong An Nhan Dan]] – 2026–
+* [[Nguyễn Như Đức Anh|Nhu Duc Anh Nguyen]] – [[Haiphong FC|Haiphong]], [[PVF-CAND FC|PVF-CAND]] – 2023–2026
+* [[Ali Parhizi]] – [[Haiphong FC|Haiphong]] – 2013 
+* [[Dominik Schmitt]] – [[SHB Da Nang]] – 2019
+* [[Giovanni Speranza]] - [[Vissai Ninh Binh F.C.|Vissai Ninh Binh]], [[Kien Giang F.C.|Kienlongbank Kien Giang]], [[Daklak FC|Daklak]] – 2011–2014
+* [[Alexandros Tanidis]] – [[Becamex Binh Duong F.C.|Becamex Binh Duong]] – 2018
+
+==Ghana {{fbaicon|GHA}}==
+* Felix Abayomy – [[Haiphong FC|Haiphong]] – 2004 
+* [[Shamo Abbey]]
+* {{fbaicon|GHA}} [[Felix Aboagye]]
+* Bernard Achaw
+* [[William Anane]]
+* David Annas
+* [[Kwame Attram]]
+* {{fbaicon|GHA}} [[Abdul Basit (footballer)|Abdul Basit]] – [[Song Lam Nghe An]], [[Hong Linh Ha Tinh]] – 2022
+* {{fbaicon|GHA}} [[Foster Bastios]] – [[Khanh Hoa FC (1976)|Khatoco Khanh Hoa]] – 2006 
+* [[Emanuel Bentil]]
+* Enock Bentil
+* Yaw Berko – [[Khanh Hoa FC (1976)|Khatoco Khanh Hoa]] – 2005 
+* {{fbaicon|GHA}} [[Bernard Dong Bortey]] – [[Song Lam Nghe An]] – 2011–2012 
+* Benjamin Mawusi Dzigba
+* Martin Dzilah – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2023 
+* {{fbaicon|GHA}} [[Mustapha Essuman]]
+* {{fbaicon|GHA}} [[Joseph Hendricks (footballer)|Joseph Hendricks]]
+* Anthony Kankam
+* Gerald Kofie 
+* [[Aboubakar Mahadi]]
+* [[Michael Mensah]]
+* [[Bawa Mumuni]] – [[Nam Dinh FC|Nam Dinh]] – 2010 
+* Daniel Obo
+* Emmanuel Okutu
+* {{fbaicon|GHA}} [[Edmund Owusu-Ansah]]
+* {{fbaicon|GHA}} [[Yaw Preko]]
+* {{fbaicon|GHA}} [[Ibrahim Abdul Razak]] – [[Vissai Ninh Bình FC|Vissai Ninh Binh]] – 2011–2012
+* Arnas Seidu Saleman – [[Song Lam Nghe An]] – 2000–2001 
+* Issifu Seidu 
+* Seidu Ninche Shafiwu
+* [[Zakaria Suraka]] – [[Hong Linh Ha Tinh]] – 2022
+* Kwasi Poku Yeboah
+
+==Guadeloupe {{fbaicon|GLP}}==
+* {{fbaicon|GLP}} [[Larry Clavier]] – [[Long An FC|Dong Tam Long An]] – 2012
+
+==Guam {{fbaicon|GUM}}==
+* {{fbaicon|GUM}} [[Brandon McDonald (soccer)|Brandon McDonald]] – [[Hanoi FC]] – 2019
+
+==Guinea {{fbaicon|GUI}}==
+* Mamadou Guirassy – [[Khanh Hoa FC|Khanh Hoa]] – 2023–2024
+* Foday Abass Sillah
+* Fodebangaly Sylla 
+* [[Sekou Sylla (footballer, born 1992)|Sekou Sylla]] – [[Haiphong FC|Haiphong]] – 2020
+
+==Guinea-Bissau {{fbaicon|GNB}}==
+* {{fbaicon|GNB}} [[Amido Baldé]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2020 
+* {{fbaicon|GNB}} [[João Mário (footballer, born October 1993)|João Mário]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Binh Dinh FC|Quy Nhon Binh Dinh]] – 2023–2024
+* {{fbaicon|GNB}} [[João Pedro (footballer, born 13 November 1996)|João Pedro]] – [[Hanoi FC]] – 2024–2025 
+* Malam Sano
+
+==Haiti {{fbaicon|HAI}}==
+* [[Ashkanov Apollon]] – [[Long An FC|Long An]] – 2017 
+* {{fbaicon|HAI}} '''[[Bicou Bissainthe]]''' – [[Haiphong FC|Haiphong]] – 2023–
+* Miche-Naider Chéry – [[Haiphong FC|Haiphong]] – 2025 
+* [[Watz-Landy Leazard]] – [[Khanh Hoa FC|Khanh Hoa]], [[Van Hien University FC|Van Hien University]] – 2023–2024, 2026 
+* {{fbaicon|HAI}} [[Jean-Eudes Maurice]] – [[Saigon FC]] – 2016
+
+==Hungary {{fbaicon|HUN}}==
+* [[Attila Katona]] – [[Viettel FC|Thể Công]] – 2008 
+* Károly Kovacsics
+* Takacs Lajos
+* Mátyás Lázár
+* [[József Ördög]]
+* {{fbaicon|HUN}} [[Krisztián Timár]] – [[SHB Da Nang]] – 2011–2012
+
+==Italy {{fbaicon|ITA}}==
+* Davide Nguyen – [[Becamex Binh Duong]] – 2018–2019
+* Manuel Vergori – [[XSKT Can Tho F.C.|Can Tho]] – 2010<ref>{{Cite web|url=https://www.sportal.it/calcio/calcio-manuel-vergori-la-storia-del-primo-calciatore-italiano-in-vietnam.html|title=Manuel Vergori: la storia del primo calciatore italiano in Vietnam|publisher=sportal.it}}</ref>
+
+==Iran {{fbaicon|IRN}}==
+* {{fbaicon|IRN}} [[Iman Alami]] – [[Cong An Hanoi FC|Cong An Hanoi]] – 2001
+* [[Mirshad Majedi]] - [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]], [[XSKT Can Tho F.C.|Can Tho]] – 2001–2004
+* [[Sajjad Moshkelpour]] – [[Hanoi FC]] – 2019
+
+==Iraq {{fbaicon|IRQ}}==
+* {{fbaicon|IRQ}} '''[[Frans Putros]]''' – [[Cong An Hanoi FC|Cong An Hanoi]] – 2026–
+
+==Israel {{fbaicon|ISR}}==
+* '''[[Yuval Sade]]''' – [[Hanoi FC]] – 2026–
+
+==Ivory Coast {{fbaicon|CIV}}==
+* Jean-Baptiste Agnimou
+* Musa Aliu - [[Ho Chi Minh City FC|Saigon Port]] - 2000-2001
+* Youssouf Cissé - [[Ho Chi Minh City FC|Saigon Port]] - 2000-2001
+* [[Kouassi Yao Hermann]]
+* Mohamed Idris
+* Kasim Bakary Koné
+* [[Mohamed Koné (footballer, born 1984)|Mohamed Koné]]
+* Moussa Saib Koné 
+* [[Oussou Konan Anicet]] – [[Nam Dinh FC|Nam Dinh]] – 2021
+* [[Baba Ouattara]]
+* [[Douhou Pierre]]
+* Duru Law Rotam
+* [[Moussa Sanogo]]
+* [[Cheick Timité]] – [[Ho Chi Minh City FC|Ho Chi Minh City]], [[Becamex Binh Duong]] – 2023–2025
+
+==Jamaica {{fbaicon|JAM}}==
+* {{fbaicon|JAM}} [[Nicholas Addlery]]
+* {{fbaicon|JAM}} [[Kavin Bryan]]
+* {{fbaicon|JAM}} [[Atapharoy Bygrave]]
+* {{fbaicon|JAM}} [[Andre Clennon]]
+* [[Andre Fagan]]
+* [[Jourdaine Fletcher]] – [[Haiphong FC|Haiphong]] – 2026 
+* {{fbaicon|JAM}} [[Sean Fraser (Jamaican footballer)|Sean Fraser]]
+* '''[[Rimario Gordon]]''' – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Thanh Hoa FC|Thanh Hoa]], [[Binh Dinh FC|Binh Dinh]], [[Hanoi FC]], [[Haiphong FC|Haiphong]], [[Becamex Binh Duong]], [[Thể Công–Viettel FC|The Cong-Viettel]] – 2018–
+* {{fbaicon|JAM}} [[Daniel Green (Jamaican footballer)|Daniel Green]]
+* {{fbaicon|JAM}} [[Devon Hodges]]
+* [[Horace James (football)|Horace James]]
+* {{fbaicon|JAM}} '''[[Jermie Lynch]]''' – [[Song Lam Nghe An]], [[Haiphong FC|Haiphong]], [[Than Quang Ninh FC|Than Quang Ninh]], [[Binh Dinh FC|Binh Dinh]], [[Van Hien University]], [[Ho Chi Minh City FC (2025)|Ho Chi Minh City FC]] – 2018–2022, 2025–
+* {{fbaicon|JAM}} [[Errol Stevens]]
+* [[Chevaughn Walsh]]
+
+==Japan {{fbaicon|JAP}}==
+* Nii Hidemoto
+* [[Masaaki Ideguchi]]
+* [[Dan Ito]]
+* [[Ryutaro Karube]] – [[Saigon FC]] – 2021
+* {{fbaicon|JAP}} [[Daisuke Matsui]] – [[Saigon FC]] – 2021
+* [[Hiroyuki Takasaki]] – [[Saigon FC]] – 2021
+
+==Kazakhstan {{fbaicon|KAZ}}==
+* Denis Imailov
+* {{fbaicon|KAZ}} [[Naken Kyrykbaev]] – [[Cong An Hanoi FC|Cong An Hanoi]] – 2001–2002
+
+==Kenya {{fbaicon|KEN}}==
+* [[Harrison Muranda]]
+* {{fbaicon|KEN}} [[James Omondi]]
+* {{fbaicon|KEN}} [[Duncan Ochieng]]
+* {{fbaicon|KEN}} [[Maurice Sunguti]]
+* {{fbaicon|KEN}} [[Jerry Santos]]
+* {{fbaicon|KEN}} [[Allan Wanga]]
+
+==Kyrgyzstan {{fbaicon|KGZ}}==
+* {{fbaicon|KGZ}} '''[[Odilzhon Abdurakhmanov]]''' – [[Becamex Binh Duong]], [[Thanh Hoa FC|Thanh Hoa]] – 2024–
+* {{fbaicon|KGZ}} [[Mirlan Murzayev]] – [[Hanoi FC]] – 2023 
+* {{fbaicon|KGZ}} [[Veniamin Shumeyko]] – [[Becamex Binh Duong]] – 2019–2020
+
+==Laos {{fbaicon|LAO}}==
+* {{fbaicon|LAO}} '''[[Damoth Thongkhamsavath]]''' – [[Thanh Hoa FC|Thanh Hoa]] – 2025–
+
+==Liberia {{fbaicon|LBR}}==
+* {{fbaicon|LBR}} Buston Browne
+* {{fbaicon|LBR}} [[Samuel Chebli]]
+* Sam Garmojaly Dee
+* Vafin Dolley
+* {{fbaicon|LBR}} [[Alex Karmo]]
+* {{fbaicon|LBR}} [[Jonah Sarrweah]] 
+* Christopher Udensi
+
+==Lithuania {{fbaicon|LTU}}==
+* {{fbaicon|LTU}} [[Vytas Gašpuitis]] – [[Song Lam Nghe An]] – 2023
+
+==Luxembourg {{fbaicon|LUX}}==
+* {{fbaicon|LUX}} [[Tim Hall (footballer)|Tim Hall]] – [[Hanoi FC]] – 2024
+
+==Malawi {{fbaicon|MWI}}==
+* {{fbaicon|MWI}} [[Victor Nyirenda]] – [[Dong Nai FC|Dong Nai]], [[Dong Thap FC|Dong Thap]] – 2013–2014
+
+==Malaysia {{fbaicon|MAS}}==
+* {{fbaicon|MAS}} [[Endrick (footballer, born 1995)|Endrick]] – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2024–2026
+
+==Mali {{fbaicon|MLI}}==
+* Souleymane Camara 
+* Kalifa Dembélé
+* [[Souleymane Diabate]] – [[Can Tho FC|XSKT Can Tho]], [[Long An FC|Long An]] – 2010–2015
+* {{fbaicon|MLI}} '''[[Saliou Guindo]]''' – [[Thanh Hoa FC|Thanh Hoa]] – 2026–
+
+==Mauritania {{fbaicon|MTN}}==
+* {{fbaicon|MTN}} [[Dominique Da Sylva]] – [[Ho Chi Minh City FC|Ho Chi Minh City]], [[Saigon FC]] – 2017–2019
+
+==Mexico {{fbaicon|MEX}}==
+* Givaldo de Abreu – [[Tien Giang FC|Tien Giang]] – 2006
+* [[Arturo Cisneros]] – [[Tien Giang FC|Tien Giang]], [[Ho Chi Minh City FC|Saigon Port]] – 2003–2004
+
+==Moldova {{fbaicon|MDA}}==
+* {{fbaicon|MDA}} [[Vladimir Cosse]] – [[Hà Nội FC (1956)|Vietnam Airlines]] – 2003
+
+==Montenegro {{fbaicon|MNE}}==
+* [[Zdravko Dragićević]]
+* [[Danko Kovačević]]
+
+==Morocco {{fbaicon|MAR}}==
+* Mohammed Regragui – [[Ho Chi Minh City FC|Saigon Port]] – 2005
+
+==Mozambique {{fbaicon|MOZ}}==
+* {{fbaicon|MOZ}} [[Nuro Tualibudane]] – [[SHB Da Nang|Da Nang]] – 2003–2005 
+* {{fbaicon|MOZ}} [[Tomás Inguana]] – [[Nam Dinh FC|Nam Dinh]] – 2004
+
+==Namibia {{fbaicon|NAM}}==
+* {{fbaicon|NAM}} [[Sydney Plaatjies]] – [[Dong Thap FC|Dong Thap]] – 2012
+
+==Netherlands {{fbaicon|NED}}==
+* '''[[Dirk Abels]]''' – [[Cong An Ho Chi Minh City FC|Cong An Ho Chi Minh City]] – 2026–
+* [[Koen Bosma]] – [[Song Lam Nghe An]] – 2015
+* [[Mitchell Dijks]] – [[Thep Xanh Nam Dinh]] – 2025–2026 
+* [[Frank van Eijs]] – [[Hà Nội FC (1956)|Hanoi ACB]] – 2005
+* [[Romario Kortzorg]] – [[Nam Dinh FC|Nam Dinh]], [[Becamex Binh Duong]] – 2017–2018
+* [[Alexander Prent]] – [[SHB Da Nang]] – 2011–2012
+* Mark Rutgers – [[Binh Dinh FC|SQC Binh Dinh]] – 2012 
+* [[Robbie Servais]] – [[Song Lam Nghe An]] – 2006–2007
+* [[Wieger Sietsma]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2019
+* [[Keziah Veendorp]] – [[Hanoi FC]] – 2024
+
+==Nicaragua {{fbaicon|NIC}}==
+* {{flagicon|NIC}} [[Matías Moldskred Belli]] – [[Dong A Thanh Hoa]] – 2026
+
+==Nigeria {{fbaicon|NGA}}==
+* Haruna Abdul – [[Song Lam Nghe An]] – 2015
+* Clement Achilefu 
+* [[Emeka Achilefu]] – [[Hà Nội FC (1956)|Hanoi ACB]], [[Nam Dinh FC|Nam Dinh]], [[SHB Da Nang|Da Nang]] – 2002–2005
+* Achinike – [[Song Lam Nghe An]] – 2005–2006 
+* [[Yahaya Adamu]]
+* Anthony Adedeji 
+* {{fbaicon|NGA}} [[Mutiu Adegoke]] – [[Viettel FC|The Cong]] – 2008
+* [[Abraham Adelaja]]
+* Hammed Adesope – [[Dong Thap FC|Dong Thap]], [[Kien Giang FC|	Kienlongbank Kien Giang]] – 2010–2013 
+* Bakare Ganiyu Adewunmi 
+* Ochai Agbaji 
+* [[Olumuyiwa Aganun]]
+* [[Emmanuel Tony Agbaji]] 
+* Felix Gbenga Ajala – [[Dong Thap FC|Dong Thap]] – 2015
+* {{fbaicon|NGA}} [[Muisi Ajao]] – [[SHB Da Nang|Da Nang]] – 2003–2004 
+* Golden Ajeboh 
+* [[Ismahil Akinade]] – [[Ho Chi Minh City FC|Ho Chi Minh City]], [[SHB Da Nang]], [[Hong Linh Ha Tinh]] – 2020–2021 
+* {{fbaicon|NGA}} [[Bassey Akpan]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2012–2014
+* Ebimo West Anderson
+* [[Timothy Anjembe]] – [[Vissai Ninh Bình FC|Vissai Ninh Bình]], [[Dong Thap FC|Dong Thap]], [[Hòa Phát Hà Nội FC|Hoa Phat Hanoi]], [[Hà Nội FC (1956)|Hanoi ACB]], [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[Thanh Hoa FC|FLC Thanh Hoa]] – 2009–2016 
+* Ativie Guy Ijiebor Ativie
+* {{fbaicon|NGA}} '''[[Charles Atshimene]]''' – [[Becamex Binh Duong]], [[Quang Nam FC|Quang Nam]], [[Hong Linh Ha Tinh]] – 2024–
+* {{fbaicon|NGA}} [[Sam Ayorinde]] – [[SHB Da Nang|Da Nang]] – 2005–2006 
+* [[George Bisan]] – [[Than Quang Ninh F.C.|Than Quang Ninh]] – 2016
+* {{fbaicon|NGA}} [[Sunday Chibuike]]
+* [[Augustine Chidi Kwem]] – [[Hanoi FC]] – 2024–2025
+* [[Prince Eboagwu]]
+* Chidi Edeh
+* Emmanuel Ejike
+* Igwe Ejke
+* [[Aniekan Ekpe]]
+* [[Abdulrazak Ekpoki]]
+* Egware Emmanuel Eloh
+* [[Francis Emeka]]
+* Declan Emeribe 
+* {{fbaicon|NGA}} [[Sunday Emmanuel (footballer)|Sunday Emmanuel]] - [[FLC Thanh Hoa F.C.|FLC Thanh Hoa]], [[Becamex Binh Duong]], [[Than Quang Ninh FC|Than Quang Ninh]], [[XSKT Can Tho F.C.|XSKT Can Tho]] – 2011–2014, 2016–2018 
+* [[Alfred Emuejeraye]] – [[Binh Dinh FC|Boss Binh Dinh]] – 2006 
+* [[Okon Flo Essien]]
+* [[Anthony Eviparker]]
+* {{fbaicon|NGA}} [[Stephen Eze]] – [[Quang Nam FC|Quang Nam]] – 2023–2024
+* {{fbaicon|NGA}} [[Teslim Fatusi]]
+* [[Udo Fortune]]
+* '''[[Fred Friday]]''' – [[Haiphong FC|Haiphong]], [[Ninh Binh FC|Ninh Binh]] – 2025–
+* [[Alhaji Gero]] – [[Hong Linh Ha Tinh]] – 2025
+* [[Stephen Gopey]] – [[Hong Linh Ha Tinh]] – 2023 
+* Emeka Christian Ibe – [[Nam Dinh FC|Song Da Nam Dinh]] – 2005 
+* [[Endurance Idahor]] – [[Long An FC|Đồng Tâm Long An]] – 2004
+* {{fbaicon|NGA}} [[Osas Idehen]]
+* [[Uche Iheruome]]
+* Sunday Ilevbare 
+* Andrew Amakuro Inerepamo 
+* [[Origbaajo Ismaila]] – [[Becamex HCMC FC|Becamex Ho Chi Minh City]] – 2025 
+* {{fbaicon|NGA}} Emmanuel Izuagha – [[Long An FC|Đồng Tâm Long An]] – 2004–2005
+* Ibe Johnson – [[Haiphong FC|Haiphong]], [[Tay Ninh FC|Tay Ninh]] – 2005–2007 
+* Iliya Buba Johnson 
+* Kelly Kester
+* Abia Kobedi – [[Song Lam Nghe An]] – 2006 
+* [[Samson Kpenosen]]
+* [[Benjamin Kuku]] – [[Song Lam Nghe An]] – 2024–2025
+* [[Odah Marshall]] – [[Song Lam Nghe An]] – 2016
+* [[Samuel Nnamani]] – [[Thep Xanh Nam Dinh]] – 2023 
+* Paul Nwachukwu
+* [[Joseph Nwafor]]
+* [[Dickson Nwakaeme]]
+* [[Michael Odibe]] 
+* [[Ajoku Obinna]]
+* [[Moses Tochukwu Odo]] – [[Thep Xanh Nam Dinh]] – 2024 
+* [[Ugochukwu Oduenyi]] – [[Quang Nam FC|Quang Nam]], [[Becamex HCMC FC|Becamex Ho Chi Minh City]] – 2025–2026 
+* [[Edward Ofere]]
+* [[Jerome Ogbuefi]]
+* [[Felix Ogbuke]]
+* [[Adebowale Ogungbure]]
+* Emeka Oguwike
+* Henry Okoro
+* Philip Okoro
+* [[Peter Omoduemuke]]
+* '''[[Joseph Onoja]]''' – [[Becamex Binh Duong]], [[Hong Linh Ha Tinh]], [[Song Lam Nghe An]] – 2024, 2025–
+* Abiodun Folorunso Oyebola 
+* [[Daniel Onyekachi]]
+* Peter Onyekachi
+* [[Ifeanyi Frederick Onuigbo]]
+* Andrew Opara 
+* {{fbaicon|NGA}} [[Christian Osaguona]] – [[SHB Da Nang]] – 2022
+* [[Ganiyu Oseni]] - [[Kien Giang F.C.|Kienlongbank Kien Giang]], [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]], [[Long An F.C.|Long An]], [[Becamex Binh Duong F.C.|Becamex Binh Duong]], [[XSKT Can Tho F.C.|XSKT Can Tho]], [[Hanoi FC]], [[Song Lam Nghe An]], [[Quy Nhon Binh Dinh FC|Topenland Binh Dinh]] – 2011–2013, 2014–2019, 2022–2023 
+* Egbo Osita
+* Ejife Ozotite 
+* Tonka Primus – [[Long An|Dong Tam Long An]] – 2003 
+* Abdula Wasiu Saliu 
+* [[Monday Samuel]]
+* Abdul Latif Seriki 
+* [[Onome Sodje]] – [[Dong Nai FC|Dong Nai]] – 
+* [[Raphael Success]] – [[Cong An Hanoi FC|Cong An Hanoi]], [[Song Lam Nghe An]] – 2023–2024
+* Christopher Ikechukwu Udensi – [[Nam Dinh FC|Song Da Nam Dinh]], [[SHB Da Nang|Da Nang]] – 2006 
+* Blessing Ughojo 
+* Basden Uzoehere 
+* [[Chinedu Udoka]]
+* Ifeanyi Uwanaka 
+* [[Akanni-Sunday Wasiu]]
+* Amadi Wenenda - [[Ho Chi Minh City FC|Saigon Port]] - 2000-2001
+* [[Anderson West]] – [[Long An FC|Long An]] – 2013–2014
+* [[Olajide Williams]] – [[Thanh Hóa FC (1962)|Thanh Hoa]] – 2009
+
+==North Macedonia {{fbaicon|MKD}}==
+* Dragan Jakovlevski
+* [[Nikolce Klečkarovski]]
+* {{fbaicon|MKD}} [[Filip Madžovski]]
+
+==Norway {{fbaicon|NOR}}==
+* [[Kristoffer Normann Hansen]] – [[Thep Xanh Nam Dinh]] – 2025–2026
+
+==Palestine {{fbaicon|PLE}}==
+* {{fbaicon|PLE}} [[Mahmoud Eid]] – [[Thep Xanh Nam Dinh]], [[PVF-CAND FC|PVF-CAND]] – 2025–2026
+* {{fbaicon|PLE}} [[Matias Jadue]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2018–2019
+
+==Paraguay {{fbaicon|PAR}}==
+* Inreneo Collante – [[Nam Dinh FC|Megastar Nam Dinh]] – 2010 
+* [[Anggello Machuca]] – [[Hanoi FC|T&T Hanoi]] – 2011
+* Ronald Obregon Ojeda – [[Thanh Hoa FC|Halida Thanh Hoa]] – 2006
+* Sebastián Zaracho – [[Song Lam Nghe An]] – 2024–2025
+
+==Philippines {{fbaicon|PHI}}==
+* {{fbaicon|PHI}} [[Alfredo Razon Gonzalez]] – [[Vissai Ninh Bình FC|Dong A Bank]] – 2003 
+* {{fbaicon|PHI}} [[Álvaro Silva (footballer)|Álvaro Silva]] – [[Hanoi FC]] – 2017
+
+==Poland {{fbaicon|POL}}==
+* {{fbaicon|POL}} [[Tomasz Cebula]] – [[SHB Da Nang|Da Nang]], [[An Giang FC|An Giang]] – 2001–2004
+* Makholaz Makhharvekrick – [[Tien Giang FC|Tien Giang]] – 2003
+* '''[[Damian Vu Thanh]]''' – [[Viettel FC|The Cong-Viettel]] – 2025–
+* [[Mariusz Wysocki]] – [[SHB Da Nang|Da Nang]] – 2001–2003
+
+==Portugal {{fbaicon|POR}}==
+* Hugo Alves – [[Becamex Ho Chi Minh City FC|Becamex Ho Chi Minh City]] – 2025–2026
+* [[Carlos Fangueiro]]
+* Claudio Gomes
+* [[Jucie Lupeta]] – [[Haiphong FC|Haiphong]] – 2026 
+* [[Elton Monteiro]] – [[Cong An Hanoi FC|Cong An Hanoi]] – 2023 
+* Muacir – [[Khanh Hoa FC|Khanh Hoa]] – 2022
+* [[Paulo Tavares]]
+* [[André Vieira]]
+
+==Puerto Rico {{fbaicon|PUR}}==
+* {{fbaicon|PUR}} [[John Krause]] – [[Hòa Phát Hà Nội FC|Hòa Phát Hà Nội]] – 2010
+* {{fbaicon|PUR}} [[Sidney Rivera]] – [[Than Quang Ninh FC|Than Quang Ninh]] – 2019
+
+==Republic of Ireland {{fbaicon|IRL}}==
+* {{fbaicon|IRL}} '''[[Cyrus Christie]]''' – [[Hanoi FC]] – 2026–
+* '''[[Brandon Ly]]''' – [[Cong An Hanoi FC|Cong An Hanoi]], [[Xuan Thien Phu Tho FC|Xuan Thien Phu Tho]] – 2025–
+* '''Bryan Ly''' – [[SHB Da Nang]] – 2026–
+
+==Romania {{fbaicon|ROM}}==
+* [[Cosmin Goia]]
+* {{fbaicon|ROM}} '''[[Andrei Ivan]]''' – [[Dong Nai City FC|Dong Nai City]] – 2026–
+* [[Robert Niță]] – [[Viettel FC|Viettel]] – 2008–2010
+* István Teger
+* [[Petrisor Voinea]]
+
+==Russia {{fbaicon|RUS}}==
+* Andrey Bulanov – A Chau Bank – 2000–2001 
+* Oleg Davy Penko 
+* [[Rod Dyachenko]] – [[Than Quang Ninh FC|Than Quang Ninh]], [[Ho Chi Minh City F.C.|Ho Chi Minh City]], [[Can Tho FC|Can Tho]] – 2016–2019 
+* Aleksei Iline 
+* Sergiy Ivane
+* [[Ivan Khleborodov]] – [[Long An FC|Long An]] – 2025–2026 
+* Aleksandr Khomyakov 
+* Sergey Komyagin
+* Sergei Kondratev
+* Sergei Kozlov – [[Binh Dinh FC|Binh Dinh]] – 2001–2002 
+* Pavel Kurnosov
+* Konstantin Lasoryb
+* Serguey Litvinov 
+* Mikhail Matveev – [[Binh Dinh FC|Binh Dinh]] – 2001–2002 
+* [[Vyacheslav Melnikov (footballer, born 1975)|Vyacheslav Melnikov]] – [[Dong Thap F.C.|Dong Thap]] – 2007
+* Khairulin Mikhailovich
+* Alexei Mozalevski 
+* Alexei Orlov 
+* Oleg Ostudin 
+* Leonid Panteleimonov
+* Oleg Reshetov
+* Ruslan Reshetov 
+* Yaroslav Rymachuk 
+* Aleksei Sagcheneko
+* [[Eduard Sakhnevich]] – [[Ho Chi Minh City FC|Saigon Port]], [[Becamex Binh Duong]] – 2003, 2010 
+* Sergey Smokin 
+* Igor Sukhovey – [[Binh Dinh FC|Binh Dinh]] – 2001–2002
+* Nikolay Tkachenko – [[Thep Xanh Nam Dinh F.C.|Nam Dinh]] - 2004–2005
+* Viktor Trenev
+* Igor Trifonov 
+* Vladimir Yvedenski – [[Khanh Hoa FC (1976)|Khanh Hoa]] – 2001–2002
+
+==Rwanda {{fbaicon|RWA}}==
+* {{fbaicon|RWA}} [[Karim Kamanzi]]
+* {{fbaicon|RWA}} [[Jimmy Mulisa]] – [[Haiphong FC|Haiphong]] – 2005
+* {{fbaicon|RWA}} Julien Nsengiyumva
+* {{fbaicon|RWA}} Roger Tchouassi
+
+==Scotland {{fbaicon|SCO}}==
+* [[Alastair Reynolds (footballer)|Alastair Reynolds]] – [[PVF-CAND FC|PVF-CAND]] – 2026
+* [[David Winters (footballer)|David Winters]] – [[XSKT Can Tho F.C.|Can Tho]] – 2010
+
+==Senegal {{fbaicon|SEN}}==
+* [[Papé Diakité]]
+* [[Abdoulaye Diallo (footballer, born 1996)|Abdoulaye Diallo]]
+* [[Abass Cheikh Dieng]]
+* [[Pape Omar Faye]]
+* [[Mamadou Mbodj]] – [[Dong A Thanh Hoa]] – 2025–2026
+* [[Mohamed Moustapha N'diaye]]
+* [[Diao Sadio]]
+
+==Serbia {{fbaicon|SRB}}==
+* [[Obren Čučković]]
+* [[Slobodan Dinčić]]
+* [[Milorad Janjuš]]
+* [[Igor Jelić]]
+* [[Milan Jevtović]] – [[Hanoi FC]] – 2023–2024 
+* '''[[Filip Jović (footballer, born 2000)|Filip Jović]]''' – [[Dong Nai City FC|Dong Nai City]] – 2026–
+* '''[[Andrija Majdevac]]''' – [[Dong Nai City FC|Dong Nai City]] – 2026–
+* [[Bojan Mamić]]
+* [[Ivan Marić (footballer, born 1994)|Ivan Marić]] – [[SHB Da Nang]] – 2022 
+* {{fbaicon|SRB}} '''[[Milan Makarić]]''' – [[SHB Da Nang]], [[Haiphong FC|Haiphong]] – 2025–
+* [[Damir Memović]]
+* [[Dalibor Mitrović]]
+* '''[[Ivan Šaponjić]]''' – [[SHB Da Nang]] – 2026–
+* [[Vladimir Silađi]] – [[Hanoi FC]] – 2022
+* [[Nenad Stojaković]]
+* {{fbaicon|SRB}} '''[[Miloš Vulić]]''' – [[Dong Nai City FC|Dong Nai City]] – 2026–
+* [[Đuro Zec]] – [[Hanoi FC]] – 2022
+* [[Miloš Zlatković]] – [[Becamex Ho Chi Minh City FC|Becamex Ho Chi Minh City]] – 2025–2026
+
+==Seychelles {{fbaicon|SEY}}==
+* {{fbaicon|SEY}} [[Yelvanny Rose]] – [[Long An FC|Đồng Tâm Long An]], [[Quang Nam FC|Quang Nam]] – 2005
+
+==Sierra Leone {{fbaicon|SLE}}==
+* {{fbaicon|SLE}} [[Aluspah Brewah]]
+* [[Abu Desmond Mansaray]]
+* {{fbaicon|SLE}} Lamin Massaquoi
+* [[Brima Pepito]]
+* {{fbaicon|SLE}} [[Umaru Rahman]]
+* {{fbaicon|SLE}} [[Mustapha Sama]]
+* {{fbaicon|SLE}} [[Kabba Samura]]
+* {{fbaicon|SLE}} [[Alie Sesay]]
+* {{fbaicon|SLE}} [[Hassan Koeman Sesay]]
+
+==Slovakia {{fbaicon|SVK}}==
+* [[Roman Golian]]
+* Marek Matkobis
+* [[Phạm Thanh Tiệp|Thanh Tiep Pham]]
+* Vladimir Zlacky
+
+==Slovenia {{fbaicon|SLO}}==
+* {{fbaicon|SLO}} [[Nastja Ceh]] – [[Thanh Hoa FC|Thanh Hoa]] – 2013–2014
+* {{fbaicon|SLO}} [[Ivan Firer]] – [[Thanh Hoa FC|Thanh Hoa]], [[Becamex Binh Duong]] – 2016 
+* [[Tomislav Mišura]] – [[Tien Giang FC|Tien Giang]] – 2011–2012
+* {{fbaicon|SLO}} [[Mitja Mörec]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2014
+
+==South Africa {{fbaicon|RSA}}==
+* {{fbaicon|RSA}} [[Njabulo Blom]] – [[Thep Xanh Nam Dinh]] – 2025–2026
+* Kenny Damas – [[Long An F.C.|Dong Tam Long An]] – 2004
+* {{fbaicon|RSA}} [[Jabulani Mnguni]] – [[Song Lam Nghe An]] – 2005
+* {{fbaicon|RSA}} Joseph Ngake – [[Hà Nội FC (1956)|Hanoi ACB]] – 2008
+* {{fbaicon|RSA}} [[Dumisa Ngobe]] – [[An Giang F.C.|An Giang]] – 2006
+* [[Philani]] – [[Becamex Binh Duong F.C.|Becamex Binh Duong]] – 2006–2013
+* [[Diyo Sibisi]] – [[Tay Ninh F.C.|Tay Ninh]] – 2014
+* {{fbaicon|RSA}} [[Percy Tau]] – [[Thep Xanh Nam Dinh]] – 2025–2026
+
+==South Korea {{fbaicon|KOR}}==
+* [[Ahn Byung-keon]] – [[Saigon FC]], [[Binh Dinh FC|Binh Dinh]] – 2020–2022
+* [[An Sae-hee]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2022–2023
+* Cha Myung-phi
+* Chun Dae-hwan
+* [[Han Seung-yeop]] – [[Becamex Binh Duong]] – 2016
+* Hwang Jung-man
+* Hwang Jung-min
+* [[Kim Bong-jin]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2019 
+* Kim Dae-chul
+* [[Kim Dong-su (footballer)|Kim Dong-su]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]], [[SHB Da Nang]] – 2021–2022, 2025
+* Kim Gwan-hoi
+* [[Kim Jin-seo (footballer)|Kim Jin-seo]] – [[Hoang Anh Gia Lai FC|Hoang Anh Gia Lai]] – 2018
+* [[Kim Won-sik]] – [[Dong A Thanh Hoa]] – 2023
+* Lee Yoo-sung
+* Nam Chul-choi
+* Park Sung-kwang
+* [[Seo Yong-duk]] – [[Ho Chi Minh City FC|Ho Chi Minh City]] – 2020
+* [[Sim Woon-sub]]  – [[Long An FC|Long An]] – 2014, 2017
+* Suh Youn-jae
+* Sul Ik-chan
+* [[Woo Sang-ho (footballer)|Woo Sang-ho]] – [[Saigon FC]] – 2021 
+* {{fbaicon|KOR}} [[Yang Hyun-jung]] – [[Ho Chi Minh City FC|Saigon Port]] – 2006
+
+==South Sudan {{fbaicon|SSD}}==
+* {{fbaicon|SSD}} '''[[Dor Jok]]''' – [[Aurora Saigon United FC|Aurora Saigon United]] – 2026– 
+
+==Spain {{fbaicon|ESP}}==
+* [[Mario Arqués]] – [[Song Lam Nghe An]] – 2022 
+* Melquiades Candelario – [[Xuan Thanh Saigon Cement FC|Xuan Thanh Saigon]], [[Dong Nai FC|Dong Nai]], [[SHB Da Nang]], [[Than Quang Ninh FC|Than Quang Ninh]] – 2013–2015
+* [[Pablo Couñago]] – [[Long An FC|Dong Tam Long An]] – 2012 
+* Carlos Fernández – [[Haiphong FC|Haiphong]] – 2023
+* '''[[Damià Sabater]]''' – [[Cong An Hanoi FC|Cong An Hanoi]] – 2026–
+
+==Sweden {{fbaicon|SWE}}==
+* [[Darko Lukanović]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2015
+* {{fbaicon|SWE}} [[Viktor Prodell]] – [[Ho Chi Minh City F.C.|Ho Chi Minh City]] – 2020
+* [[Eddie Tran]] – [[Bac Ninh FC|Bac Ninh]] – 2025–2026
+
+==Tajikistan {{fbaicon|TJK}}==
+* {{fbaicon|TJK}} [[Umed Khabibulloyev]] – [[Hà Nội FC (1956)|Vietnam Airlines]], [[The Cong-Viettel FC|The Cong]] – 2003–2004
+* {{fbaicon|TJK}} [[Alisher Tukhtaev]] – [[The Cong-Viettel FC|The Cong]] – 2003
+
+==Tanzania {{fbaicon|TAN}}==
+* {{fbaicon|TAN}} [[Abdi Kassim]] – [[Long An FC|Dong Tam Long An]] – 2011
+* {{fbaicon|TAN}} [[Danny Mrwanda]] – [[Long An FC|Dong Tam Long An]], [[SHB Da Nang|Da Nang]] – 2010–2012, 2013–2014
+
+==Thailand {{fbaicon|THA}}==
+* Yuttadong Bunamporn – Da My Nghe Saigon – 2005–2006
+* {{fbaicon|THA}} [[Sarayoot Chaikamdee]] – [[Quy Nhon Binh Dinh FC|Pisico Binh Dinh]] – 2005–2007
+* {{fbaicon|THA}} [[Therdsak Chaiman]] – [[Vissai Ninh Bình FC|Dong A Bank]] – 2004
+* {{fbaicon|THA}} [[Dusit Chalermsan]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2003–2007
+* Preecha Chaokla
+* {{fbaicon|THA}} [[Thawatchai Damrong-Ongtrakul]] – [[Dong Nai FC|Dong Nai]] – 2006 
+* [[Ekaphan Inthasen]]
+* {{fbaicon|THA}} [[Vimol Jankam]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2006
+* {{fbaicon|THA}} [[Yuttajak Kornchan]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]], [[An Giang F.C.|An Giang]] – 2003–2006
+* {{fbaicon|THA}} [[Pitipong Kuldilok]] – [[Vissai Ninh Bình FC|Dong A Bank]] – 2005 
+* {{fbaicon|THA}} [[Chukiat Noosarung]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2002–2004  
+* {{fbaicon|THA}} [[Manit Noywech]] – [[Quy Nhon Binh Dinh FC|Boss Binh Dinh]] – 2004–2005
+* Somsit Orusomchit
+* Wirot Pashrdon
+* {{fbaicon|THA}} [[Pattara Piyapatrakitti]] – [[Tien Giang FC|Thep Pomina Tien Giang]] – 2006
+* {{fbaicon|THA}} [[Choketawee Promrut]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2005
+* {{fbaicon|THA}} [[Kittisak Rawangpa]] – Da My Nghe Saigon – 2005–2006
+* {{fbaicon|THA}} [[Kiatisuk Senamuang]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2002–2006
+* {{fbaicon|THA}} [[Issawa Singthong]] – [[Quy Nhon Binh Dinh FC|Pisico Binh Dinh]], [[An Giang FC|An Giang]], [[Dong Thap FC|Dong Thap]] – 2003–2008, 2009
+* {{fbaicon|THA}} [[Niweat Siriwong]] – [[Vissai Ninh Bình FC|Dong A Bank]], [[Tien Giang FC|Tien Giang]] – 2004–2007
+* {{fbaicon|THA}} [[Worrawoot Srimaka]] – [[Quy Nhon Binh Dinh FC|Boss Binh Dinh]] – 2004–2005
+* {{fbaicon|THA}} [[Tawan Sripan]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2004–2006
+* {{fbaicon|THA}} [[Datsakorn Thonglao]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2007–2009
+* {{fbaicon|THA}} [[Pipat Thonkanya]] – [[Quy Nhon Binh Dinh FC|Boss Binh Dinh]], [[Dong Thap F.C.|Dong Thap]] –2002–2006
+* {{fbaicon|THA}} [[Ekkaluck Thonghkit]] – [[Hoang Anh Gia Lai F.C.|Hoang Anh Gia Lai]] – 2009
+* {{fbaicon|THA}} [[Narongchai Vachiraban]] – [[Quy Nhon Binh Dinh FC|Boss Binh Dinh]] – 2005 
+* Kriangsak Praphakorn Wanitchak – [[Tien Giang FC|Thep Pomina Tien Giang]] – 2006
+
+==Togo {{fbaicon|TGO}}==
+* {{fbaicon|TGO}} [[Vincent Bossou]]
+* Yacoubou Fousseni Cherif
+* {{fbaicon|TGO}} '''[[David Henen]]''' – [[SHB Da Nang]], [[Cong An Hanoi FC|Cong An Hanoi]] – 2025–
+* {{fbaicon|TGO}} Nouhoum Moutawakil – [[Khanh Hoa FC (1976)|Khanh Hoa]] – 2006–2007 
+* {{fbaicon|TGO}} [[Raphaël Patron Akakpo]] – [[Khanh Hoa FC (1976)|Khanh Hoa]] – 2005–2006
+* {{fbaicon|TGO}} [[Alfa Potowabawi]]
+
+==Trinidad and Tobago {{fbaicon|TRI}}==
+* {{fbaicon|TRI}} [[Neil Benjamin]] – [[Thep Xanh Nam Dinh F.C.|Nam Dinh]] – 2018
+* {{fbaicon|TRI}} [[Daneil Cyrus]] – [[Hanoi F.C.|Hanoi T&T]] – 2014
+* {{fbaicon|TRI}} [[Justin Garcia]] – [[Song Lam Nghe An]] – 2025–2026
+* {{fbaicon|TRI}} [[Hughtun Hector]] – [[Song Lam Nghe An]], [[Hanoi F.C.|Hanoi T&T]] – 2012–2015
+* [[Shackeil Henry]] – [[Song Lam Nghe An]], [[Thep Xanh Nam Dinh F.C.|Nam Dinh]] – 2017–2018
+*  '''Shaqkeem Joseph''' – [[Hung Yen FC|Hung Yen]] – 2025–
+* {{fbaicon|TRI}} [[Reon Moore]] – [[Song Lam Nghe An]] – 2025–2026
+* {{fbaicon|TRI}} [[Willis Plaza]] – [[Navibank Sài Gòn FC|Navibank Saigon]], [[Song Lam Nghe An]] – 2012–2013
+
+==Tunisia {{fbaicon|TUN}}==
+* {{fbaicon|TUN}} [[Belhassen Aloui]] – [[Becamex Binh Duong|Binh Duong]], [[Nam Dinh FC|Mikado Nam Dinh]], [[SHB Da Nang|Da Nang]] – 2004–2006
+* Makram Kridene
+
+==Turks and Caicos Islands {{fbaicon|TCA}}==
+* {{fbaicon|TCA}} [[Gavin Glinton]] – [[Nam Dinh FC|Nam Dinh]] – 2010–2011
+
+==Uganda {{fbaicon|UGA}}==
+* {{fbaicon|UGA}} [[Iddi Batambuje]] – [[Song Lam Nghe An]], [[SHB Da Nang|Da Nang]] – 2000–2003
+* Asman Bogere
+* Lawrence Rotam Duru 
+* {{fbaicon|UGA}} [[Ibrahim Juma (footballer)|Ibrahim Juma]]
+* Henry Kakooza
+* {{fbaicon|UGA}} [[Edward Kalungi]] – [[Hue FC|Hue]] – 2004 
+* {{fbaicon|UGA}} Sam Kawalya
+* {{fbaicon|UGA}} Charles Kayemba 
+* {{fbaicon|UGA}} Yusuf Kinene
+* {{fbaicon|UGA}} [[Henry Kisekka]]
+* {{fbaicon|UGA}} Ibrahim Kizito
+* Lawrence Kizito
+* {{fbaicon|UGA}} Ibrahim Kongo
+* {{fbaicon|UGA}} Jamil Kyambadde
+* Willy Kyambadde 
+* {{fbaicon|UGA}} Enock Kyembe
+* {{fbaicon|UGA}} Lulenti Kyeyune
+* {{fbaicon|UGA}} Livingstone Kyobe 
+* {{fbaicon|UGA}} Andrew Lutaya Lule
+* {{fbaicon|UGA}} [[Charles Livingstone Mbabazi]] – [[Hà Nội FC (1956)|Hanoi ACB]], [[Becamex Binh Duong|Binh Duong]] – 2006–2010
+* {{fbaicon|UGA}} '''[[Joseph Mpande]]''' – [[Haiphong FC|Haiphong]], [[Thep Xanh Nam Dinh]], [[PVF-CAND FC|PVF-CAND]] – 2019–
+* {{fbaicon|UGA}} [[Majid Musisi]] – [[SHB Da Nang|Da Nang]] – 2002–2004
+* [[Joseph Harold Mutyaba]] – [[Quang Nam FC|Quang Nam]] – 2006 
+* {{fbaicon|UGA}}  [[Andrew Mwesigwa]] – [[Saigon FC]] – 2016 
+* Kisekka Daniel Ntale
+* {{fbaicon|UGA}} [[Joseph Ochaya]]
+* {{fbaicon|UGA}} James Odoch
+* {{fbaicon|UGA}} [[Caesar Okhuti]] – [[Vissai Ninh Bình FC|Vissai Ninh Binh]] – 2011 
+* {{fbaicon|UGA}} [[Moses Oloya]] – [[Xuan Thanh Saigon Cement FC|Xuan Thanh Saigon]], [[Becamex Binh Duong]], [[Hanoi FC]], [[Haiphong FC|Haiphong]] – 2011–2016, 2017–2023, 2026 
+* Francis Onyango
+* {{fbaicon|UGA}} [[Kasule Owen]]
+* Isa Sawanyana 
+* {{fbaicon|UGA}} Fred Tamale
+* {{fbaicon|UGA}} [[Brian Umony]]
+* Roy Lukungu Waiwa
+* {{fbaicon|UGA}} [[Hassan Wasswa]]
+
+==Ukraine {{fbaicon|UKR}}==
+* Andrei Afnasiev
+* Anatony Tolik Balatskyi 
+* Aleksandr Balenko
+* [[Yevhen Bokhashvili]] – [[Nam Dinh FC|Nam Dinh]] – 2022 
+* Ivan Carbina 
+* Chekhovskyy 
+* Yevgen Diachenko
+* Oleksandr Gnatenko
+* Vladimir Ivanovich
+* Ivan Karpina 
+* Yuri Klimenko 
+* '''Oleksandr Kurakin''' – [[Khatoco Khanh Hoa FC|Khatoco Khanh Hoa]] – 2026– 
+* Vyacheslav Lepyavko
+* [[Stanislav Loban]] – [[Dong Thap FC|Dong Thap]] – 2001–2002 
+* Yuriy Markin 
+* Yorkin Nazarov
+* Yevgen Nemodruk
+* [[Dmytro Pronevych]]
+* Raltrenko
+* Oleg Samchenko 
+* [[Yevhen Serdyuk]] – [[Hong Linh Ha Tinh]] – 2025
+* Boric Shevelyuk
+* Oleksandr Sydorenko
+* Yevgen Tsepkalo 
+* {{fbaicon|UKR}} [[Artem Yashkin]] – [[Dong Thap FC|Dong Thap]] – 2005
+
+==United States {{fbaicon|USA}}==
+* [[Jonny Campbell (soccer)|Jonny Campbell]]
+* Kenny Phi Hoang Chandler – [[Hong Linh Ha Tinh]], [[Mekong Can Tho FC|Mekong Can Tho]] – 2022, 2026 
+* [[Steven Dang]] 
+* [[Mobi Fehr]]
+* '''Reece Gaylor''' – [[Thep Xanh Nam Dinh]], [[Bac Ninh FC|Bac Ninh]] – 2026– 
+* [[Mark Huynh]] – [[Haiphong FC|Haiphong]], [[PVF-CAND FC|PVF-CAND]] – 2024–2026
+* [[Lê Trung Vinh|Vinh Le]] – [[Ho Chi Minh City FC|Ho Chi Minh City]], [[Ba Ria-Vung Tau FC|Ba Ria-Vung Tau]], [[Dong Thap FC|Dong Thap]] – 2023–2025
+* '''[[Ian Mai]]''' – [[Hong Linh Ha Tinh]] – 2026– 
+* '''[[Victor Mansaray]]''' – [[Becamex Binh Duong]], [[Ho Chi Minh City FC|Ho Chi Minh City]], [[Hong Linh Ha Tinh]], [[Nam Dinh FC|Nam Dinh]], [[Thai Nguyen FC|Thai Nguyen]] – 2019–2023, 2026–
+* Franklin Mata Sukam
+* [[Justin Myers]]
+* Kevin Nguyen – [[Haiphong FC|Haiphong]] – 2016 
+* {{fbaicon|USA}} [[Lee Nguyen]]
+* '''[[Zan Nguyen]]''' – [[Ho Chi Minh City FC|Ho Chi Minh City FC (2016)]], [[Ho Chi Minh City FC (2025)]] – 2024–
+* Danny Reid – [[PVF-CAND FC|PVF-CAND]] – 2024 
+* [[Cyrus Tran]] – [[Becamex Binh Duong]] – 2024 
+* [[Christopher Williams (soccer)|Christopher Williams]] – [[SHB Da Nang]] – 2010
+
+==Uruguay {{fbaicon|URU}}==
+* '''[[Yvo Calleros]]''' – [[SHB Da Nang]] – 2026–
+* '''[[Matías Fracchia]]''' – [[SHB Da Nang]] – 2026–
+* Diego Nogues – [[Khanh Hoa FC (1976)|Khatoco Khanh Hoa]] – 2010
+
+==Uzbekistan {{fbaicon|UZB}}==
+* {{fbaicon|UZB}} [[Jahongir Abdumominov]]
+* {{fbaicon|UZB}} [[Yorqin Nazarov]]
+* Gayrat Odilov
+
+==Zambia {{fbaicon|ZAM}}==
+* {{fbaicon|ZAM}} [[Signs Chibambo]]
+* Joseph Mwansa
+
+==Zimbabwe {{fbaicon|ZIM}}==
+* {{fbaicon|ZIM}} [[Victor Kamhuka]]
+* {{fbaicon|ZIM}} [[Justice Majabvi]]
+* Samuel K. Mujabi
+* Kelvin Mushangazhike
+* {{fbaicon|ZIM}} Morgan Nkathazo
+
+==References==
+{{Reflist}}
+
+==Notes==
+{{notelist}}
+
+[[Category:Lists of expatriate association football players|V. League 1]]
+[[Category:Association football player non-biographical articles]]

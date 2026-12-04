@@ -1,0 +1,26 @@
+{
+  "vietnamese_people": 623,
+  "related_coaches": 3,
+  "total_nodes": 778,
+  "career_and_personal_edges": 3226,
+  "direct_personal_edges": 18,
+  "direct_relation_counts": {
+    "CALLED_UP_PLAYER": 12,
+    "PROMOTED_PLAYER": 3,
+    "DISCOVERED_PLAYER": 1,
+    "FAVORED_PLAYER": 2
+  },
+  "movement_events": 393,
+  "movements_with_reviewed_source_club": 3,
+  "movements_with_vleague1_season_verified": 2,
+  "scope": "Explicit Vietnamese source descriptions plus directly related coaches; career teams are context",
+  "time_scope": "Inherited 2000–2025 release plus paragraph facts with explicitly unknown dates",
+  "precision": null,
+  "independent_review": false,
+  "limitations": [
+    "Core classification is source-statement matching, not a citizenship registry; unmatched people need review.",
+    "FAVORED_PLAYER is qualitative source wording, not minutes/starts under a coach.",
+    "Competition membership verified for two event seasons; remaining movements need season review.",
+    "TRAINED_PLAYER has no confirmed examples; do not equate academy membership with a named coach."
+  ]
+}

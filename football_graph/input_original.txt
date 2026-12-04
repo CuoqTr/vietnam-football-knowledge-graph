@@ -1,0 +1,311 @@
+Cao: 193 nodes, 109 edges
+Loại quan hệ: 10 loại
+================================================================================
+DANH SÁCH NÚT (Nodes):
+================================================================================
+player: Lê Quốc Vượng
+player: Vũ Mạnh Hải
+player: Trần Minh Chiến
+player: Trần Công Minh
+player: Nguyễn Văn Sỹ
+player: Phạm Văn Quyến
+player: Lê Huỳnh Đức
+player: Nguyễn Quốc Trung
+player: Lê Công Vinh
+player: Bùi Tiến Dũng
+player: Nguyễn Công Phượng
+player: Trương Tiến Anh
+player: Đoàn Văn Hậu
+player: Nguyễn Quang Hải
+player: Phạm Xuân Mạnh
+player: Nguyễn Văn Việt
+player: Lê Ngọc Bảo
+player: Phan Tuấn Tài
+player: Nguyễn Thành Chung
+player: Khuất Văn Khang
+player: Võ Hoàng Minh Khoa
+player: Nguyễn Hoàng Đức
+player: Nguyễn Đức Chiến
+player: Nhâm Mạnh Dũng
+player: Dương Tiến Thành
+player: Phạm Minh Phúc
+player: Nguyễn Thái Quốc Cường
+player: Nguyễn Quang Vinh
+player: Nguyễn Đình Bắc
+player: Nguyễn Trần Việt Cường
+player: Nguyễn Văn Tùng
+player: Nguyễn Thanh Nhàn
+player: Olaha Mạnh Đức
+player: Nguyễn Đăng Dương
+player: Nguyễn Lê Phát
+player: Triệu Quang Hà
+player: Lê Văn Sĩ
+player: Phùng Thanh Phương
+player: Nguyễn Hoài Bắc
+player: Hà Vô
+player: Mã FIFA
+player: Từ SEA
+player: Hà Tĩ
+player: Mỹ S
+player: Lê Sỹ
+player: Lê P
+player: Cờ H
+player: Tú Số
+player: Sư Tử
+player: Nữ Bộ
+player: Hà Nộ
+player: Cổ độ
+player: Hồ C
+player: Lê N
+player: Võ H
+player: Hà Á
+player: Đinh Văn Dũng
+player: Nguyễn Hải Dương
+player: Trần Văn Khánh
+player: Nguyễn Hữu Thắng
+player: Hoàng Thanh Tùng
+player: Lê Đức Tuấn
+player: Lê Văn Sĩ
+player: Trần Minh Chiến
+player: Nguyễn Quốc Trung
+player: Mỹ S
+player: Tú Số
+player: Nữ Bộ
+player: Hà Nộ
+player: Cổ độ
+player: Lê Ngọc Bảo
+player: Phan Tuấn Tài
+club: Hà Nội
+club: Thể Công
+club: Viettel
+club: Sông Lam Nghệ An
+club: Bình Dương
+club: SHB Đà Nẵng
+club: Thanh Hóa
+club: Thép Xanh Nam Định
+club: Hồng Lĩnh Hà Tĩnh
+club: Công an Hà Nội
+club: Công an Nhân dân
+club: Quảng Nam
+club: Sanna Khánh Hòa
+club: FLC Thanh Hóa
+club: Long An
+club: Xuân Thành Hà Tĩnh
+club: Xi măng The Vissai Ninh Bình
+club: The Vissai Ninh Bình
+club: XSKT Cần Thơ
+club: Kết nối Đà Nẵng
+club: Gia Định
+club: Bắc Ninh
+club: Song Lam Nghe An
+club: Hải Phòng
+club: Hưng Yên
+club: Nghệ An
+club: Đồng Tháp
+club: An Giang
+club: Cần Thơ
+club: Becamex Thành phố Hồ Chí Minh
+club: PVF
+club: Đồng Tâm Long An
+club: Đông Á Thanh Hóa
+club: FLC
+club: Tây Ninh
+club: Phù Đổng
+club: Gama Vĩnh Phúc
+club: Đại học Văn Hiến
+club: Ninh Bình
+club: Hà Tĩnh
+club: Hòa Bình
+club: Bình Thuận
+club: Cà Mau
+club: Lâm Đồng
+club: Khánh Hòa
+club: Đà Nẵng
+club: Vĩnh Long
+club: Hậu Giang
+club: Tiền Giang
+club: Bến Tre
+club: Trà Vinh
+club: Sóc Trăng
+club: Bạc Liêu
+club: Nghệ An
+club: Bắc Ninh
+club: Thể Công
+club: Hòa Bình
+club: XSKT Cần Thơ
+club: Hạ Long
+club: Phú Thọ
+club: Hai Duong
+club: Nam Dinh
+club: Thai Binh
+club: Hung Yen
+club: Vinh
+club: Nha Trang
+coach: Kim Sang-sik
+coach: Park Hang-seo
+coach: Phan Thanh Hùng
+coach: Henrique Calisto
+coach: Alfred Riedl
+coach: Falko Götz
+coach: Nguyễn Hữu Thắng
+coach: Miura Toshiya
+coach: Hoàng Văn Phúc
+coach: Nguyễn Thành Vinh
+coach: Trần Văn Khánh
+coach: Edson Tavares
+coach: Nguyễn Đình Chung
+coach: Lê Đình Chính
+coach: Trần Duy Long
+coach: Karl-Heinz Weigang
+coach: Colin Murphy
+coach: Dido
+coach: Tan Wee Chon
+coach: Toshiya Miura
+coach: Mai Đức Chung
+coach: Lehto Sami
+coach: Vũ Quang Bảo
+coach: Mai Xuân Hợp
+coach: Vũ Hồng Việt
+coach: Phan Tiến Hoài
+coach: Lê Kỳ Phương
+coach: Nguyễn Huy Hoàng
+coach: Lê Văn Sĩ
+coach: Văn Toàn
+coach: Trần Văn Độ
+coach: Triệu Quang Hà
+coach: Nguyễn Văn Tiền
+coach: Nguyễn Xuân Quýnh
+coach: Lê Huỳnh Đức
+coach: Nguyễn Quang Hải
+coach: Đoàn Văn Hậu
+coach: Bùi Tiến Dũng
+coach: Nguyễn Trọng Đại
+coach: Trần Minh Chiến
+coach: Nguyễn Văn Sỹ
+coach: Trần Công Minh
+coach: Hoàng Văn Phúc
+coach: Lê Công Vinh
+coach: Phan Thanh Hùng
+coach: Henrique Calisto
+coach: Park Hang-seo
+coach: Kim Sang-sik
+coach: Alfred Riedl
+coach: Falko Götz
+coach: Nguyễn Hữu Thắng
+coach: Hoàng Văn Phúc
+coach: Nguyễn Thành Vinh
+coach: Trần Văn Khánh
+coach: Edson Tavares
+
+================================================================================
+DANH SÁCH CẠNH (EDGES):
+================================================================================
+Lê Quốc Vượng --[PLAYS_FOR]--> Sông Lam Nghệ An
+Lê Quốc Vượng --[PLAYS_FOR]--> Thể Công
+Lê Quốc Vượng --[PLAYS_FOR]--> Xuân Thành Hà Tĩnh
+Lê Quốc Vượng --[PLAYS_FOR]--> Thanh Hóa
+Vũ Mạnh Hải --[PLAYS_FOR]--> Thể Công
+Trần Minh Chiến --[PLAYS_FOR]--> Bình Dương
+Trần Minh Chiến --[PLAYS_FOR]--> Becamex Bình Dương
+Trần Minh Chiến --[PLAYS_FOR]--> PVF
+Trần Công Minh --[PLAYS_FOR]--> Đồng Tháp
+Nguyễn Văn Sỹ --[PLAYS_FOR]--> Nam Định
+Nguyễn Văn Sỹ --[PLAYS_FOR]--> The Vissai Ninh Bình
+Nguyễn Văn Sỹ --[PLAYS_FOR]--> Xuân Thành Hà Tĩnh
+Nguyễn Văn Sỹ --[PLAYS_FOR]--> XSKT Cần Thơ
+Phạm Văn Quyến --[PLAYS_FOR]--> Sông Lam Nghệ An
+Phạm Văn Quyến --[PLAYS_FOR]--> Xi măng The Vissai Ninh Bình
+Phạm Văn Quyến --[PLAYS_FOR]--> Xuân Thành Sài Gòn
+Lê Huỳnh Đức --[PLAYS_FOR]--> Sông Lam Nghệ An
+Lê Huỳnh Đức --[PLAYS_FOR]--> Đồng Tâm Long An
+Nguyễn Quốc Trung --[PLAYS_FOR]--> Sông Lam Nghệ An
+Nguyễn Quốc Trung --[PLAYS_FOR]--> Nam Định
+Lê Công Vinh --[PLAYS_FOR]--> Sông Lam Nghệ An
+Lê Công Vinh --[PLAYS_FOR]--> Hà Nội
+Bùi Tiến Dũng --[PLAYS_FOR]--> Hà Nội
+Bùi Tiến Dũng --[PLAYS_FOR]--> FLC Thanh Hóa
+Nguyễn Công Phượng --[PLAYS_FOR]--> Hà Nội
+Nguyễn Công Phượng --[PLAYS_FOR]--> Becamex Bình Dương
+Trương Tiến Anh --[PLAYS_FOR]--> Bình Dương
+Trương Tiến Anh --[PLAYS_FOR]--> Phú Thọ
+Đoàn Văn Hậu --[PLAYS_FOR]--> Bình Dương
+Nguyễn Quang Hải --[PLAYS_FOR]--> Bình Dương
+Nguyễn Quang Hải --[PLAYS_FOR]--> Thể Công - Viettel
+Phạm Xuân Mạnh --[PLAYS_FOR]--> Hà Nội
+Nguyễn Văn Việt --[PLAYS_FOR]--> Thể Công - Viettel
+Lê Ngọc Bảo --[PLAYS_FOR]--> Ninh Bình
+Phan Tuấn Tài --[PLAYS_FOR]--> Thể Công - Viettel
+Nguyễn Thành Chung --[PLAYS_FOR]--> Hà Nội
+Khuất Văn Khang --[PLAYS_FOR]--> Thể Công - Viettel
+Võ Hoàng Minh Khoa --[PLAYS_FOR]--> Becamex Thành phố Hồ Chí Minh
+Nguyễn Hoàng Đức --[PLAYS_FOR]--> PVF
+Nguyễn Đức Chiến --[PLAYS_FOR]--> PVF
+Nhâm Mạnh Dũng --[PLAYS_FOR]--> Thể Công - Viettel
+Dương Tiến Thành --[PLAYS_FOR]--> Bình Dương
+Dương Hồng Sơn --[PLAYS_FOR]--> Sông Lam Nghệ An
+Nguyễn Minh Phương --[PLAYS_FOR]--> Sông Lam Nghệ An
+Huỳnh Quốc Anh --[PLAYS_FOR]--> Bình Dương
+Đinh Thanh Trung --[PLAYS_FOR]--> Bình Dương
+Vũ Tiến Thành --[PLAYS_FOR]--> Hà Nội
+Nguyễn Hồng Sơn --[PLAYS_FOR]--> Sông Lam Nghệ An
+Phan Như Thuật --[PLAYS_FOR]--> Sông Lam Nghệ An
+Lê Sỹ Phương --[PLAYS_FOR]--> Hà Nội
+Nguyễn Đại Đồng --[PLAYS_FOR]--> Hà Nội
+Cristiano Roland --[PLAYS_FOR]--> PVF
+Vũ Đức Mạnh --[PLAYS_FOR]--> Công an Hà Nội
+Trần Trung Kiên --[PLAYS_FOR]--> Hoàng Anh Gia Lai
+Nguyễn Hoàng Đức --[PLAYS_FOR]--> PVF
+Nguyễn Đức Chiến --[PLAYS_FOR]--> PVF
+Nguyễn Hải Dương --[PLAYS_FOR]--> Sông Lam Nghệ An
+Nguyễn Hải Dương --[PLAYS_FOR]--> Bình Dương
+Lê Quốc Vượng --[PLAYS_FOR]--> Sông Lam Nghệ An
+Lê Quốc Vượng --[PLAYS_FOR]--> Hoàng Anh Gia Lai
+Lê Quốc Vượng --[PLAYS_FOR]--> Thể Công
+Lê Quốc Vượng --[TRANSFERRED_TO]--> Hoàng Anh Gia Lai
+Lê Quốc Vượng --[TRANSFERRED_TO]--> Thể Công
+Phạm Văn Quyến --[TRANSFERRED_TO]--> Xi măng The Vissai Ninh Bình
+Nguyễn Văn Sỹ --[TRANSFERRED_TO]--> The Vissai Ninh Bình
+Trần Minh Chiến --[TRANSFERRED_TO]--> Becamex Bình Dương
+Lê Quốc Vượng --[TRANSFERRED_TO]--> Thể Công
+Lê Quốc Vượng --[TRANSFERRED_FROM]--> Sông Lam Nghệ An
+Lê Quốc Vượng --[TRANSFERRED_FROM]--> Hoàng Anh Gia Lai
+Lê Quốc Vượng --[TRANSFERRED_FROM]--> Sông Lam Nghệ An
+Phạm Văn Quyến --[TRANSFERRED_FROM]--> Sông Lam Nghệ An
+Nguyễn Văn Sỹ --[TRANSFERRED_FROM]--> Nam Định
+Trần Minh Chiến --[TRANSFERRED_FROM]--> Bình Dương
+Lê Quốc Vượng --[TRANSFERRED_FROM]--> Sông Lam Nghệ An
+Phạm Văn Quyến --[COACH_TRAINED]--> Sông Lam Nghệ An
+Lê Quốc Vượng --[COACH_TRAINED]--> Sông Lam Nghệ An
+Lê Quốc Vượng --[COACH_TRAINED]--> Hà Nội
+Trần Công Minh --[COACH_TRAINED]--> Đồng Tháp
+Nguyễn Văn Sỹ --[COACH_TRAINED]--> Nam Định
+Kim Sang-sik --[COACH_TRAINED]--> Việt Nam
+Park Hang-seo --[COACH_TRAINED]--> Việt Nam
+Henrique Calisto --[COACH_TRAINED]--> Việt Nam
+Lê Đức Tuấn --[COACH_TRAINED]--> SHB Đà Nẵng
+Hoàng Thanh Tùng --[COACH_TRAINED]--> Thanh Hóa
+Kim Sang-sik --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Park Hang-seo --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Phan Thanh Hùng --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Henrique Calisto --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Alfred Riedl --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Falko Götz --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Nguyễn Hữu Thắng --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Miura Toshiya --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Hoàng Văn Phúc --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Nguyễn Thành Vinh --[COACH_MANAGED]--> Đội tuyển quốc gia Việt Nam
+Lê Huỳnh Đức --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Nguyễn Văn Syla --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Nguyễn Quốc Trung --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Lê Công Vinh --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Bùi Tiến Dũng --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Nguyễn Công Phượng --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Trương Tiến Anh --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Đoàn Văn Hậu --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Nguyễn Quang Hải --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Phạm Xuân Mạnh --[PLAYED_FOR_TEAM]--> Đội tuyển quốc gia Việt Nam
+Lê Huỳnh Đức --[CAPTAIN]--> Đội tuyển quốc gia Việt Nam
+Lê Quốc Vượng --[CAPTAIN]--> Sông Lam Nghệ An
+Nguyễn Văn Sỹ --[CAPTAIN]--> Nam Định
+Trần Minh Chiến --[CAPTAIN]--> Bình Dương
+Vũ Mạnh Hải --[CAPTAIN]--> Thể Công

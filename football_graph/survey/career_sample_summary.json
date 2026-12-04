@@ -1,0 +1,10 @@
+{
+  "sample_size": 30,
+  "selection_seed": 20261106,
+  "pages_with_recognized_career_rows": 25,
+  "pages_without_recognized_career_rows": 5,
+  "senior_career_rows": 235,
+  "unique_raw_club_link_targets": 189,
+  "mean_career_rows": 7.833333333333333,
+  "caveat": "Includes worldwide career clubs, NOT restricted to Vietnam. Club redirects/renamings not resolved. No projection to population; no precision claim."
+}

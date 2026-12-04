@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+# Preserve existing data bytes and recorded checksums.
+*.csv -text
+*.json -text
+*.graphml -text
+*.png binary
+*.pdf binary

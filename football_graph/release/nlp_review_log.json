@@ -1,0 +1,321 @@
+[
+  {
+    "candidate_id": "c_6601c799eabb64af9e37",
+    "decision": "accept",
+    "event_year": "2017",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In December 2017, Minh Vương was called up to the Vietnam U-23 squad by coach Park Hang-seo.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382931531",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_cad7de3345936510252a",
+    "decision": "accept",
+    "event_year": "2012",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In 2012, Hùng Dũng was called up by coach Hoàng Văn Phúc to join the Vietnam U-19 team to participate in the 2012 AFC U-19 Championship.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382888136",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_bcaecc72d38479b3c650",
+    "decision": "accept",
+    "event_year": "2017",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In December 2017, Thành Chung was called up for the first time by coach Park Hang-seo to join the Vietnam national under-23 football team.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383079566",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_320894d7ae3d21ecd0d6",
+    "decision": "accept",
+    "event_year": "2013",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In September 2013, Văn Đại was called up by coach Hoàng Văn Phúc to the Vietnam U-23 team.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383314351",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_febca7493c90b5da72f9",
+    "decision": "accept",
+    "event_year": "2017",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In September 2017, Văn Đại was called up to the Vietnam national team for the first time by coach Mai Đức Chung.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383314351",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_2a8c1fecb53079e9724f",
+    "decision": "accept",
+    "event_year": "2019",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "He was called up to participate in the 2019 AFC Asian Cup by coach Park Hang-seo.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383314351",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_eabaaf7e4e92590c5d99",
+    "decision": "accept",
+    "event_year": "2020",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "Việt Anh was called up by head coach Park Hang-seo to the Vietnam national U-23 team for the 2020 AFC U-23 Championship.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383608728",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_5587163dee4504525737",
+    "decision": "accept",
+    "event_year": "2022",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "After his impressive performances at the 2022 AFF U-23 Championship, Quang Thịnh was called up again to the Vietnam U23 team by coach Park Hang-seo to prepare for 31st SEA Games.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382820595",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_9f7861635eff85d55762",
+    "decision": "accept",
+    "event_year": "2018",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In 2018, after a great season in V.League 1, Minh Tuấn was called up for the Vietnam U23 by Park Hang-seo.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382951036",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_668b205755777eb79022",
+    "decision": "accept",
+    "event_year": "2010",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In 2010, Thế Sơn was called up by coach Triệu Quang Hà to play for Vietnam's under-19 national team for the U-21 Thanh Niên Newspaper Cup.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383162002",
+    "original_relation": "CALLED_UP_PLAYER"
+  },
+  {
+    "candidate_id": "c_c0b606a40cb4722eed3e",
+    "decision": "accept",
+    "event_year": "2023",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In 2023, Đức Anh was promoted to the Hanoi FC's senior team by coach Božidar Bandović.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382455350",
+    "original_relation": "PROMOTED_PLAYER"
+  },
+  {
+    "candidate_id": "c_8cdf15b7c8e907e71d8b",
+    "decision": "accept",
+    "event_year": "2023",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "Following his several achievements with Hà Nội youth teams, Văn Sơn was promoted to the first team of Hà Nội by coach Božidar Bandović for the 2023 V.League 1 season.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382590109",
+    "original_relation": "PROMOTED_PLAYER"
+  },
+  {
+    "candidate_id": "c_b8ad215cc855d6903dba",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "Ahead of the 2024–25 season, Minh Phúc was promoted to Công An Hà Nội's first team by head coach Alexandré Pölking.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383664975",
+    "original_relation": "PROMOTED_PLAYER"
+  },
+  {
+    "candidate_id": "c_f3d0f59b2a020b869e50",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In August 2024, Quang Hùng was transferred to SHB Đà Nẵng.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382727337",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_d8244f5dd1bdcb7a773a",
+    "decision": "accept",
+    "event_year": "2021",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In October 2021, Xuân Tú was officially transferred to Bình Định.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382246609",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_e6fc00a1a6b7a3e727f6",
+    "decision": "accept",
+    "event_year": "2025",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "On 20 July 2025, Adriel was transferred to Hanoi FC in the V.League 1.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384021784",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_46359be08b09f259c2a9",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In October 2024, Minh Bình was transferred to Phù Đổng Ninh Bình.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382817845",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_58a4765e519fcbcd0f52",
+    "decision": "accept",
+    "event_year": "2016",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "After several successes at Hanoi youth teams, Hữu Sơn was transferred to Saigon for the 2016 V.League 1 season.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383157621",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_2fdbb3a01b4a86eb4f2e",
+    "decision": "accept",
+    "event_year": "2005",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "He was called up to the senior team of Nam Ðinh FC at the age of 19, and later transferred to Hoàng Anh Gia Lai in 2005.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382676906",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_bfed86f8ce14e8bacc36",
+    "decision": "accept",
+    "event_year": "2023",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "In 2023, Thanh Phong remained in the V.League 2, being transferred to Long An.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383062096",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_c425abedd7956ce0b0b1",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "Ngày 16 tháng 8 năm 2024, Caio César chuyển đến câu lạc bộ Thép Xanh Nam Định tại V.League 1.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75219647",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_34870305d9b39797beaf",
+    "decision": "accept",
+    "event_year": "2021",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation.",
+    "evidence": "Anh chuyển đến câu lạc bộ Hải Phòng vào cuối năm 2021.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75684568",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_79b8a5a9b568459836e6",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Opponent coach",
+    "evidence": "On May 14, 2009, he scored another late goal in a 1-0 friendly win against Olympiacos F.C., then coached by Ernesto Valverde, but it wasn't an official FIFA international match.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382730758",
+    "original_relation": "TRAINED_PLAYER"
+  },
+  {
+    "candidate_id": "c_03d2ef5552cb91a44d60",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Coach replacement",
+    "evidence": "He coached the Davao Aguilas during the 2017 season until he was replaced midseason in September 2017 by Marlon Maro.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382843254",
+    "original_relation": "TRAINED_PLAYER"
+  },
+  {
+    "candidate_id": "c_ae40b7630e146bacef55",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Coach replacement",
+    "evidence": "Năm 2001, Alfred Riedl là huấn luyện viên trưởng của câu lạc bộ bóng đá Khánh Hòa trong 4 tháng (từ 1 tháng 2 đến 31 tháng 5); chức vụ huấn luyện viên trưởng đội tuyển Việt Nam của ông được thay thế bởi Edson Silva Dido.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=74742702",
+    "original_relation": "TRAINED_PLAYER"
+  },
+  {
+    "candidate_id": "c_d50a1409a60e8c98c180",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Loan, not permanent transfer",
+    "evidence": "Giữa mùa giải, anh chuyển đến Câu lạc bộ Thành phố Hồ Chí Minh dưới dạng cho mượn vì Nguyễn Filip đồng ý gia nhập Công an Hà Nội nhưng cũng chưa có quốc tịch Việt Nam (mỗi đội bóng tại V.League khi đó chỉ được đăng kí duy nhất một cầu thủ Việt kiều chưa có quốc tịch Việt Nam).",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75645173",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_c7cc181ac8a1547b6bde",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Historical club mismatch",
+    "evidence": "Năm 2023, anh chuyển sang đội bóng Công an Hà Nội nhưng chỉ ra sân 3 trận đấu vì phải cạnh tranh suất bắt chính với Patrik Lê Giang và sau đó là Nguyễn Filip và Đỗ Sỹ Huy.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75645174",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_1d3bccd1b517a6854f0a",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Reserve team mismatch",
+    "evidence": "Mùa giải 2025–26, anh chuyển đến PVF-CAND B và có màn ra mắt chuyên nghiệp với đội bóng này.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75680446",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_93665421dd2a85699697",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Youth academy move",
+    "evidence": "Năm 11 tuổi, anh chuyển đến KV Mechelen.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75571455",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_d367d0868cc542d53a52",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Youth academy move",
+    "evidence": "Anh gia nhập học viện của Sporting CP khi mới 10 tuổi và trải qua 5 năm tập luyện tại câu lạc bộ này trước khi chuyển sang Gil Vicente ở tuổi 15.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75412745",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_796572854046a1c3a750",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Youth academy move",
+    "evidence": "Đặng Văn Lâm trưởng thành từ câu lạc bộ trẻ Spartak Moscow vào năm 2005 sau 5 năm, cuối năm đó anh chuyển đến câu lạc bộ Dinamo Moscow học hỏi thêm 4 năm.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75597987",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_e8c2c95eaddfb10fa828",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Wrong event year",
+    "evidence": "Vào tháng 7 năm 2024, Văn Lắm ký hợp đồng với câu lạc bộ Quảng Nam tại V.League 1 theo dạng chuyển nhượng tự do.Sau một năm ở câu lạc bộ, anh chuyển đến câu lạc bộ Công an Thành phố Hồ Chí Minh.",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75665543",
+    "original_relation": "TRANSFERRED_TO"
+  },
+  {
+    "candidate_id": "c_86c547d4cb615ce4bf87",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "2026 outside scope",
+    "evidence": "In March 2026, Đình Trọng was called up by head coach Kim Sang-Sik to the Vietnam national team for the first time in after 4 years, for the 2027 AFC Asian Cup qualification game against Malaysia on 31 March 2026.",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382556320",
+    "original_relation": "CALLED_UP_PLAYER"
+  }
+]

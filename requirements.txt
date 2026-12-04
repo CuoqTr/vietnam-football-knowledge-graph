@@ -1,0 +1,2 @@
+# Core collection and extraction dependencies
+-r football_graph/requirements.txt

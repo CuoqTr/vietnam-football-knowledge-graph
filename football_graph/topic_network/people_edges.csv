@@ -1,0 +1,19 @@
+﻿id,source_id,relation,target_id,periods,methods,source_record_ids,source_urls
+F2ef806ae9b117371a2,wp_en_42552290,CALLED_UP_PLAYER,wp_en_45439091,"[[""2017"", """"]]",nlp_rule_then_assistant_source_review,c_6601c799eabb64af9e37,https://en.wikipedia.org/w/index.php?oldid=1382931531
+F9bb73d25c5a29ffe30,wp_en_38426370,CALLED_UP_PLAYER,wp_en_49060069,"[[""2012"", """"]]",nlp_rule_then_assistant_source_review,c_cad7de3345936510252a,https://en.wikipedia.org/w/index.php?oldid=1382888136
+F9ccd2a63b90a855515,wp_en_42552290,CALLED_UP_PLAYER,wp_en_51664133,"[[""2017"", """"]]",nlp_rule_then_assistant_source_review,c_bcaecc72d38479b3c650,https://en.wikipedia.org/w/index.php?oldid=1383079566
+F30fce517621d458682,wp_en_38426370,CALLED_UP_PLAYER,wp_en_53531720,"[[""2013"", """"]]",nlp_rule_then_assistant_source_review,c_320894d7ae3d21ecd0d6,https://en.wikipedia.org/w/index.php?oldid=1383314351
+F4ea35c8cb622d243bc,wp_en_70618133,CALLED_UP_PLAYER,wp_en_53531720,"[[""2017"", """"]]",nlp_rule_then_assistant_source_review,c_febca7493c90b5da72f9,https://en.wikipedia.org/w/index.php?oldid=1383314351
+Fc3b2e04539f4619f61,wp_en_42552290,CALLED_UP_PLAYER,wp_en_53531720,"[[""2019"", """"]]",nlp_rule_then_assistant_source_review,c_2a8c1fecb53079e9724f,https://en.wikipedia.org/w/index.php?oldid=1383314351
+F88b51902874043ac96,wp_en_42552290,CALLED_UP_PLAYER,wp_en_67714322,"[[""2020"", """"]]",nlp_rule_then_assistant_source_review,c_eabaaf7e4e92590c5d99,https://en.wikipedia.org/w/index.php?oldid=1383608728
+Fb64856031be6997070,wp_en_42552290,CALLED_UP_PLAYER,wp_en_73503477,"[[""2022"", """"]]",nlp_rule_then_assistant_source_review,c_5587163dee4504525737,https://en.wikipedia.org/w/index.php?oldid=1382820595
+F733389c6d9d9f6c916,wp_en_42552290,CALLED_UP_PLAYER,wp_en_79500147,"[[""2018"", """"]]",nlp_rule_then_assistant_source_review,c_9f7861635eff85d55762,https://en.wikipedia.org/w/index.php?oldid=1382951036
+F27c73e2aefbae723f6,wp_en_74002659,CALLED_UP_PLAYER,wp_en_80422493,"[[""2010"", """"]]",nlp_rule_then_assistant_source_review,c_668b205755777eb79022,https://en.wikipedia.org/w/index.php?oldid=1383162002
+Fe2cf1b0835fa5df892,wp_en_24353162,PROMOTED_PLAYER,wp_en_74574242,"[[""2023"", """"]]",nlp_rule_then_assistant_source_review,c_c0b606a40cb4722eed3e,https://en.wikipedia.org/w/index.php?oldid=1382455350
+F1a4e6992548084deba,wp_en_24353162,PROMOTED_PLAYER,wp_en_74656096,"[[""2023"", """"]]",nlp_rule_then_assistant_source_review,c_8cdf15b7c8e907e71d8b,https://en.wikipedia.org/w/index.php?oldid=1382590109
+F10d0912ec48f0fdd67,wp_en_13049099,PROMOTED_PLAYER,wp_en_81724947,"[[""2024"", """"]]",nlp_rule_then_assistant_source_review,c_b8ad215cc855d6903dba,https://en.wikipedia.org/w/index.php?oldid=1383664975
+Tc080254a20ab2619774f,wp_en_70618133,DISCOVERED_PLAYER,wp_en_38435449,"[[""2012"", ""2012""]]",assistant_paragraph_source_review,vi:1739595,https://vi.wikipedia.org/w/index.php?oldid=75624365
+Ta204d627e66e93dcd310,wp_en_36856200,CALLED_UP_PLAYER,wp_en_36861373,"[["""", """"]]",assistant_paragraph_source_review,vi:1469868,https://vi.wikipedia.org/w/index.php?oldid=75693732
+T06b13f9b36dc9e5d547c,wp_en_38426370,CALLED_UP_PLAYER,wp_en_36861373,"[["""", """"]]",assistant_paragraph_source_review,vi:1469868,https://vi.wikipedia.org/w/index.php?oldid=75693732
+T6b4949d74c97008b0d5a,wp_en_38426370,FAVORED_PLAYER,wp_en_36861373,"[["""", """"]]",assistant_paragraph_source_review,vi:1469868,https://vi.wikipedia.org/w/index.php?oldid=75693732
+T88b6f262a073f3a8bbb3,wp_en_38426370,FAVORED_PLAYER,wp_en_39547958,"[["""", """"]]",assistant_paragraph_source_review,vi:1469868,https://vi.wikipedia.org/w/index.php?oldid=75693732

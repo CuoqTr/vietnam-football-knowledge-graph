@@ -1,0 +1,3 @@
+# Optional network analysis and Neo4j dependencies
+-r requirements.txt
+-r football_graph/network_analysis/requirements.txt

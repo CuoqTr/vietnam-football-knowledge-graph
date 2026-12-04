@@ -1,0 +1,9 @@
+{
+  "list_revision": 1383614106,
+  "player_bullet_rows": 616,
+  "unique_raw_player_identifiers": 616,
+  "unique_unlinked_names": 171,
+  "unique_linked_titles_not_matched_to_inventory": 53,
+  "matched_inventory_entities": 392,
+  "note": "Do not add these counts to category totals. Plain names need identity checks; unmatched titles may be redirects, red links or aliases. Naturalized-player table excluded to avoid double counting. This is a list-row survey, not validated graph data."
+}

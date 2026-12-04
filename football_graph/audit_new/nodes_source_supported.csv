@@ -1,0 +1,645 @@
+﻿id,name,type,original_types,original_ids,entity_key,wikipedia_url,source_status
+CLB00001,An Giang,Club,Câu lạc bộ,CLB00001,wp:en:36771304,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_An_Giang,article_resolved_not_fact_checked
+CLB00002,Bà Rịa Vũng Tàu,Club,Câu lạc bộ,CLB00002,wp:en:73402071,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%A0_R%E1%BB%8Ba_V%C5%A9ng_T%C3%A0u,article_resolved_not_fact_checked
+CLB00003,Bắc Ninh,Club,Câu lạc bộ,CLB00003,wp:en:76933994,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%E1%BA%AFc_Ninh,article_resolved_not_fact_checked
+CLB00006,Bình Định,Club,Câu lạc bộ;Câu lạc bộ;Câu lạc bộ;Câu lạc bộ,CLB00006;CLB00096;CLB00115;CLB00126,wp:en:75469110,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_%C4%90%E1%BB%8Bnh,article_resolved_not_fact_checked
+CLB00007,Bình Dương,Club,Câu lạc bộ;Câu lạc bộ,CLB00007;CLB00120,wp:en:7337671,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+CLB00008,Bình Minh Sài Gòn,Club,Câu lạc bộ;Câu lạc bộ,CLB00008;CLB00034,wp:en:37518489,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_Minh_S%C3%A0i_G%C3%B2n,article_resolved_not_fact_checked
+CLB00009,Bình Phước,Club,Câu lạc bộ,CLB00009,wp:en:47029839,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_Ph%C6%B0%E1%BB%9Bc,article_resolved_not_fact_checked
+CLB00010,Bình Thuận,Club,Câu lạc bộ,CLB00010,wp:en:73045119,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_Thu%E1%BA%ADn,article_resolved_not_fact_checked
+CLB00011,Bình Trị Thiên,Club,Câu lạc bộ;Câu lạc bộ,CLB00011;CLB00055,wp:en:29831414,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_Tr%E1%BB%8B_Thi%C3%AAn,article_resolved_not_fact_checked
+CLB00012,Buriram United,Club,Câu lạc bộ,CLB00012,wp:en:7432183,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Buriram_United,article_resolved_not_fact_checked
+CLB00015,Cà Mau,Club,Câu lạc bộ,CLB00015,wp:en:50099314,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%A0_Mau,article_resolved_not_fact_checked
+CLB00016,Cần Thơ,Club,Câu lạc bộ;Câu lạc bộ,CLB00016;CLB00116,wp:en:38643265,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%E1%BA%A7n_Th%C6%A1,article_resolved_not_fact_checked
+CLB00018,Cảng Sài Gòn,Club,Câu lạc bộ;Câu lạc bộ,CLB00018;CLB00025,wp:en:7337784,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_C%E1%BA%A3ng_S%C3%A0i_G%C3%B2n,article_resolved_not_fact_checked
+CLB00020,Công an Hà Nội,Club,Câu lạc bộ;Câu lạc bộ,CLB00020;CLB00048,wp:en:47183992,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_H%C3%A0_N%E1%BB%99i,article_resolved_not_fact_checked
+CLB00021,Công an Hà Nội B,Club,Câu lạc bộ,CLB00021,wp:en:80329905,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_H%C3%A0_N%E1%BB%99i_B,article_resolved_not_fact_checked
+CLB00022,Công an Hải Phòng,Club,Câu lạc bộ;Câu lạc bộ;Câu lạc bộ,CLB00022;CLB00046;CLB00131,wp:en:34003898,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_H%E1%BA%A3i_Ph%C3%B2ng,article_resolved_not_fact_checked
+CLB00023,Công an nhân dân,Club,Câu lạc bộ;Câu lạc bộ;Câu lạc bộ;Câu lạc bộ,CLB00023;CLB00078;CLB00085;CLB00086,wp:en:74109211,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_nh%C3%A2n_d%C3%A2n_%282018%29,article_resolved_not_fact_checked
+CLB00026,Công nghiệp Hà Nam Ninh,Club,Câu lạc bộ;Câu lạc bộ,CLB00026;CLB00071,wp:en:23108249,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_nghi%E1%BB%87p_H%C3%A0_Nam_Ninh,article_resolved_not_fact_checked
+CLB00028,Công nhân Quảng Nam – Đà Nẵng,Club,Câu lạc bộ;Câu lạc bộ;Câu lạc bộ,CLB00028;CLB00029;CLB00100,wp:en:7886154,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_nh%C3%A2n_Qu%E1%BA%A3ng_Nam_%E2%80%93_%C4%90%C3%A0_N%E1%BA%B5ng,article_resolved_not_fact_checked
+CLB00030,Đại học Văn Hiến,Club,Câu lạc bộ,CLB00030,wp:en:81380437,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%C4%83n_Hi%E1%BA%BFn,article_resolved_not_fact_checked
+CLB00031,Đắk Lắk,Club,Câu lạc bộ,CLB00031,wp:en:40172919,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_%C4%90%E1%BA%AFk_L%E1%BA%AFk,article_resolved_not_fact_checked
+CLB00032,Định Hướng Phú Nhuận,Club,Câu lạc bộ,CLB00032,wp:en:77064921,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_%C4%90%E1%BB%8Bnh_H%C6%B0%E1%BB%9Bng_Ph%C3%BA_Nhu%E1%BA%ADn,article_resolved_not_fact_checked
+CLB00033,Thành phố Đồng Nai,Club,Câu lạc bộ,CLB00033,wp:en:36771339,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_%C4%90%E1%BB%93ng_Nai,article_resolved_not_fact_checked
+CLB00037,Gia Lai – Kon Tum,Club,Câu lạc bộ;Câu lạc bộ;Câu lạc bộ,CLB00037;CLB00052;CLB00067,wp:en:70596420,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_Gia_Lai_%E2%80%93_Kon_Tum,article_resolved_not_fact_checked
+CLB00038,Hà Nội,Club,Câu lạc bộ;Câu lạc bộ,CLB00038;CLB00042,wp:en:23066892,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%C3%A0_N%E1%BB%99i_%282016%29,article_resolved_not_fact_checked
+CLB00039,Hà Nội ACB,Club,Câu lạc bộ,CLB00039,wp:en:8024824,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%C3%A0_N%E1%BB%99i_ACB,article_resolved_not_fact_checked
+CLB00040,Hà Nội B,Club,Câu lạc bộ,CLB00040,wp:vi:865845,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%C3%A0_N%E1%BB%99i_B,article_resolved_not_fact_checked
+CLB00045,Hải Nam Vĩnh Yên Vĩnh Phúc,Club,Câu lạc bộ;Câu lạc bộ,CLB00045;CLB00108,wp:vi:19589184,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%E1%BA%A3i_Nam_V%C4%A9nh_Y%C3%AAn_V%C4%A9nh_Ph%C3%BAc,article_resolved_not_fact_checked
+CLB00047,Hải Quan,Club,Câu lạc bộ,CLB00047,wp:en:31533633,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_H%E1%BA%A3i_Quan,article_resolved_not_fact_checked
+CLB00049,Hòa Bình,Club,Câu lạc bộ,CLB00049,wp:en:71946580,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%C3%B2a_B%C3%ACnh,article_resolved_not_fact_checked
+CLB00050,Hòa Phát Hà Nội,Club,Câu lạc bộ,CLB00050,wp:en:8024938,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%C3%B2a_Ph%C3%A1t_H%C3%A0_N%E1%BB%99i,article_resolved_not_fact_checked
+CLB00051,Hoàng Anh Attapeu,Club,Câu lạc bộ,CLB00051,wp:en:38269339,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ho%C3%A0ng_Anh_Attapeu,article_resolved_not_fact_checked
+CLB00054,Hồng Lĩnh Hà Tĩnh,Club,Câu lạc bộ,CLB00054,wp:en:60071244,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%E1%BB%93ng_L%C4%A9nh_H%C3%A0_T%C4%A9nh,article_resolved_not_fact_checked
+CLB00056,Hưng Yên,Club,Câu lạc bộ,CLB00056,wp:en:80618083,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%C6%B0ng_Y%C3%AAn,article_resolved_not_fact_checked
+CLB00057,IDSEA Champasak United,Club,Câu lạc bộ,CLB00057,wp:en:46241286,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_IDSEA_Champasak_United,article_resolved_not_fact_checked
+CLB00058,Kanchanaburi Power,Club,Câu lạc bộ,CLB00058,wp:en:65580016,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Kanchanaburi_Power,article_resolved_not_fact_checked
+CLB00060,Khatoco Khánh Hòa,Club,Câu lạc bộ,CLB00060,wp:en:40164186,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Kh%C3%A1nh_H%C3%B2a,article_resolved_not_fact_checked
+CLB00062,Kiên Giang,Club,Câu lạc bộ,CLB00062,wp:en:33501877,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ki%C3%AAn_Giang,article_resolved_not_fact_checked
+CLB00063,Kon Tum,Club,Câu lạc bộ,CLB00063,wp:en:77061129,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Kon_Tum,article_resolved_not_fact_checked
+CLB00064,Lâm Đồng,Club,Câu lạc bộ,CLB00064,wp:en:36771371,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_L%C3%A2m_%C4%90%E1%BB%93ng,article_resolved_not_fact_checked
+CLB00066,Long An,Club,Câu lạc bộ,CLB00066,wp:en:7340456,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Long_An,article_resolved_not_fact_checked
+CLB00070,Muangthong United,Club,Câu lạc bộ,CLB00070,wp:en:16655208,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Muangthong_United,article_resolved_not_fact_checked
+CLB00072,Ngân hàng Đông Á,Club,Câu lạc bộ,CLB00072,wp:vi:274363,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ng%C3%A2n_h%C3%A0ng_%C4%90%C3%B4ng_%C3%81,article_resolved_not_fact_checked
+CLB00073,Ninh Bình,Club,Câu lạc bộ;Câu lạc bộ,CLB00073;CLB00080,wp:en:57244210,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ninh_B%C3%ACnh_%282015%29,article_resolved_not_fact_checked
+CLB00074,Ninh Thuận,Club,Câu lạc bộ,CLB00074,wp:vi:15547488,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ninh_Thu%E1%BA%ADn,article_resolved_not_fact_checked
+CLB00076,nữ Thành phố Hồ Chí Minh,Club,Câu lạc bộ,CLB00076,wp:vi:11666794,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_n%E1%BB%AF_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh,article_resolved_not_fact_checked
+CLB00077,Perth Glory,Club,Câu lạc bộ,CLB00077,wp:en:1257162,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Perth_Glory,article_resolved_not_fact_checked
+CLB00082,Phú Thọ,Club,Câu lạc bộ,CLB00082,wp:en:73114976,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ph%C3%BA_Th%E1%BB%8D,article_resolved_not_fact_checked
+CLB00083,Phú Yên,Club,Câu lạc bộ,CLB00083,wp:en:47029862,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ph%C3%BA_Y%C3%AAn,article_resolved_not_fact_checked
+CLB00087,QNK Quảng Nam,Club,Câu lạc bộ;Câu lạc bộ,CLB00087;CLB00094,wp:en:25434298,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_QNK_Qu%E1%BA%A3ng_Nam,article_resolved_not_fact_checked
+CLB00089,Quân khu 4,Club,Câu lạc bộ,CLB00089,wp:vi:423841,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Qu%C3%A2n_khu_4,article_resolved_not_fact_checked
+CLB00090,Quân khu 5,Club,Câu lạc bộ;Câu lạc bộ,CLB00090;CLB00101,wp:vi:1377522,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Qu%C3%A2n_khu_5,article_resolved_not_fact_checked
+CLB00091,Quân khu 7,Club,Câu lạc bộ,CLB00091,wp:vi:3282932,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Qu%C3%A2n_khu_7,article_resolved_not_fact_checked
+CLB00093,Quân khu Thủ đô,Club,Câu lạc bộ,CLB00093,wp:vi:20003230,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_Qu%C3%A2n_khu_Th%E1%BB%A7_%C4%91%C3%B4,article_resolved_not_fact_checked
+CLB00095,Quảng Ngãi,Club,Câu lạc bộ,CLB00095,wp:en:25434597,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Qu%E1%BA%A3ng_Ng%C3%A3i_%282005%29,article_resolved_not_fact_checked
+CLB00098,Xi măng Xuân Thành Sài Gòn,Club,Câu lạc bộ,CLB00098,wp:en:41512211,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_S%C3%A0i_G%C3%B2n,article_resolved_not_fact_checked
+CLB00102,SHB Viêng Chăn,Club,Câu lạc bộ,CLB00102,wp:en:46241017,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_SHB_Vi%C3%AAng_Ch%C4%83n,article_resolved_not_fact_checked
+CLB00105,Sông Lam Nghệ Tĩnh,Club,Câu lạc bộ,CLB00105,wp:en:6695709,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_S%C3%B4ng_Lam_Ngh%E1%BB%87_An,article_resolved_not_fact_checked
+CLB00107,T&T Baoercheng,Club,Câu lạc bộ,CLB00107,wp:en:25480974,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_T%26T_Baoercheng,article_resolved_not_fact_checked
+CLB00109,Tây Ninh,Club,Câu lạc bộ,CLB00109,wp:en:40148415,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_T%C3%A2y_Ninh,article_resolved_not_fact_checked
+CLB00110,TDC Bình Dương,Club,Câu lạc bộ,CLB00110,wp:en:27815756,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_TDC_B%C3%ACnh_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+CLB00111,Thái Nguyên,Club,Câu lạc bộ,CLB00111,wp:en:83844382,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Th%C3%A1i_Nguy%C3%AAn,article_resolved_not_fact_checked
+CLB00113,Than Quảng Ninh,Club,Câu lạc bộ,CLB00113,wp:en:38644368,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh,article_resolved_not_fact_checked
+CLB00114,Lam Sơn Thanh Hóa,Club,Câu lạc bộ;Câu lạc bộ,CLB00114;CLB00118,wp:en:34182908,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Thanh_H%C3%B3a,article_resolved_not_fact_checked
+CLB00119,Thanh niên Thành phố Hồ Chí Minh,Club,Câu lạc bộ;Câu lạc bộ,CLB00119;CLB00127,wp:en:77169425,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Thanh_ni%C3%AAn_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh,article_resolved_not_fact_checked
+CLB00122,Thể Công – Viettel,Club,Câu lạc bộ,CLB00122,wp:en:20673413,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Th%E1%BB%83_C%C3%B4ng_%E2%80%93_Viettel,article_resolved_not_fact_checked
+CLB00124,Tiền Giang,Club,Câu lạc bộ,CLB00124,wp:en:34598536,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ti%E1%BB%81n_Giang,article_resolved_not_fact_checked
+CLB00125,Tổng cục Đường sắt,Club,Câu lạc bộ,CLB00125,wp:en:31533678,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_T%E1%BB%95ng_c%E1%BB%A5c_%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt,article_resolved_not_fact_checked
+CLB00130,Vĩnh Long,Club,Câu lạc bộ,CLB00130,wp:en:73097345,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_V%C4%A9nh_Long,article_resolved_not_fact_checked
+CLB00132,Xi măng The Vissai Ninh Bình,Club,Câu lạc bộ,CLB00132,wp:en:25437052,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Xi_m%C4%83ng_The_Vissai_Ninh_B%C3%ACnh,article_resolved_not_fact_checked
+DTQG00001,Đội tuyển bóng đá U-20 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00001,wp:en:29095870,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-20_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00002,Đội tuyển bóng đá quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00002,wp:en:1145542,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00004,Đội tuyển bóng đá U-19 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00004,wp:en:29095870,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-19_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00005,Đội tuyển bóng đá U-23 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00005,wp:en:20746384,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-23_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00006,Đội tuyển bóng đá U-17 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00006,wp:vi:3231314,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-17_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00007,Đội tuyển bóng đá U-22 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00007,wp:vi:3432599,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-22_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00008,Đội tuyển bóng đá U-21 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00008,wp:vi:3391550,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-21_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00009,Đội tuyển bóng đá U-16 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00009,wp:vi:3231314,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-16_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00010,Đội tuyển bóng đá U-18 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00010,wp:en:29095870,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-18_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+DTQG00011,Đội tuyển bóng đá quốc gia Việt Nam Dân chủ Cộng hòa,NationalTeam,Đội tuyển quốc gia,DTQG00011,wp:en:6715878,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam_D%C3%A2n_ch%E1%BB%A7_C%E1%BB%99ng_h%C3%B2a,article_resolved_not_fact_checked
+DTQG00012,Đội tuyển bóng đá U-15 quốc gia Việt Nam,NationalTeam,Đội tuyển quốc gia,DTQG00012,wp:vi:3231314,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-15_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked
+HLV00001,Edson Tavares,Person,Huấn luyện viên,HLV00001,wp:vi:126483,https://vi.wikipedia.org/wiki/Edson_Tavares,article_resolved_not_fact_checked
+HLV00002,Karl-Heinz Weigang,Person,Huấn luyện viên,HLV00002,wp:vi:2529840,https://vi.wikipedia.org/wiki/Karl-Heinz_Weigang,article_resolved_not_fact_checked
+HLV00006,Toshiya Miura,Person,Huấn luyện viên;Cầu thủ & Huấn luyện viên,HLV00006;PHLV00033,wp:vi:2459122,https://vi.wikipedia.org/wiki/Toshiya_Miura,article_resolved_not_fact_checked
+HLV00007,Vũ Tiến Thành,Person,Huấn luyện viên,HLV00007,wp:vi:19869001,https://vi.wikipedia.org/wiki/V%C5%A9_Ti%E1%BA%BFn_Th%C3%A0nh,article_resolved_not_fact_checked
+P00001,A Hoàng,Person,Cầu thủ,P00001,wp:vi:12024336,https://vi.wikipedia.org/wiki/A_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00002,A Mít,Person,Cầu thủ,P00002,wp:vi:3660644,https://vi.wikipedia.org/wiki/A_M%C3%ADt,article_resolved_not_fact_checked
+P00003,Bùi Đức Duy,Person,Cầu thủ,P00003,wp:vi:15407233,https://vi.wikipedia.org/wiki/Adriano_Schmidt,article_resolved_not_fact_checked
+P00004,Lê Duy Bảo,Person,Cầu thủ,P00004,wp:vi:19709652,https://vi.wikipedia.org/wiki/B%C3%B9i_Duy_B%E1%BA%A3o,article_resolved_not_fact_checked
+P00005,Bùi Duy Thường,Person,Cầu thủ,P00005,wp:vi:19820619,https://vi.wikipedia.org/wiki/B%C3%B9i_Duy_Th%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00006,Bùi Hoàng Việt Anh,Person,Cầu thủ,P00006,wp:vi:19429452,https://vi.wikipedia.org/wiki/B%C3%B9i_Ho%C3%A0ng_Vi%E1%BB%87t_Anh,article_resolved_not_fact_checked
+P00007,Bùi Ngọc Long,Person,Cầu thủ,P00007,wp:vi:19894048,https://vi.wikipedia.org/wiki/B%C3%B9i_Ng%E1%BB%8Dc_Long,article_resolved_not_fact_checked
+P00008,Bùi Quang Huy,Person,Cầu thủ,P00008,wp:vi:788724,https://vi.wikipedia.org/wiki/B%C3%B9i_Quang_Huy_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00010,Bùi Tiến Dũng,Person,Cầu thủ,P00010,wp:vi:3257041,https://vi.wikipedia.org/wiki/B%C3%B9i_Ti%E1%BA%BFn_D%C5%A9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1995%29,article_resolved_not_fact_checked
+P00011,Bùi Tiến Dũng,Person,Cầu thủ,P00011,wp:vi:3690264,https://vi.wikipedia.org/wiki/B%C3%B9i_Ti%E1%BA%BFn_D%C5%A9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1997%29,article_resolved_not_fact_checked
+P00012,Bùi Tiến Dụng,Person,Cầu thủ,P00012,wp:vi:3511807,https://vi.wikipedia.org/wiki/B%C3%B9i_Ti%E1%BA%BFn_D%E1%BB%A5ng,article_resolved_not_fact_checked
+P00013,Bùi Tiến Sinh,Person,Cầu thủ,P00013,wp:vi:19709667,https://vi.wikipedia.org/wiki/B%C3%B9i_Ti%E1%BA%BFn_Sinh,article_resolved_not_fact_checked
+P00014,Bùi Trần Tuấn Anh,Person,Cầu thủ,P00014,wp:vi:3705958,https://vi.wikipedia.org/wiki/B%C3%B9i_Tr%E1%BA%A7n_Tu%E1%BA%A5n_Anh,article_resolved_not_fact_checked
+P00015,Bùi Trần Vũ,Person,Cầu thủ,P00015,wp:vi:19707132,https://vi.wikipedia.org/wiki/B%C3%B9i_Tr%E1%BA%A7n_V%C5%A9,article_resolved_not_fact_checked
+P00016,Bùi Tấn Trường,Person,Cầu thủ,P00016,wp:vi:440232,https://vi.wikipedia.org/wiki/B%C3%B9i_T%E1%BA%A5n_Tr%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00017,Bùi Văn Bình,Person,Cầu thủ,P00017,wp:vi:20029612,https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%83n_B%C3%ACnh,article_resolved_not_fact_checked
+P00018,Bùi Văn Hiếu,Person,Cầu thủ,P00018,wp:vi:3403334,https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%83n_Hi%E1%BA%BFu,article_resolved_not_fact_checked
+P00019,Bùi Văn Long,Person,Cầu thủ,P00019,wp:vi:3387985,https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%83n_Long,article_resolved_not_fact_checked
+P00020,Bùi Văn Đức,Person,Cầu thủ,P00020,wp:vi:19957880,https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%83n_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+P00021,Bùi Vĩ Hào,Person,Cầu thủ,P00021,wp:vi:19822493,https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%A9_H%C3%A0o,article_resolved_not_fact_checked
+P00022,Bùi Xuân Lộc,Person,Cầu thủ,P00022,wp:vi:19709671,https://vi.wikipedia.org/wiki/B%C3%B9i_Xu%C3%A2n_L%E1%BB%99c,article_resolved_not_fact_checked
+P00023,Bùi Xuân Thịnh,Person,Cầu thủ,P00023,wp:vi:19799390,https://vi.wikipedia.org/wiki/B%C3%B9i_Xu%C3%A2n_Th%E1%BB%8Bnh,article_resolved_not_fact_checked
+P00024,Bùi Đình Châu,Person,Cầu thủ,P00024,wp:vi:19953395,https://vi.wikipedia.org/wiki/B%C3%B9i_%C4%90%C3%ACnh_Ch%C3%A2u,article_resolved_not_fact_checked
+P00025,Cao Pendant Quang Vinh,Person,Cầu thủ,P00025,wp:vi:14670790,https://vi.wikipedia.org/wiki/Cao_Pendant_Quang_Vinh,article_resolved_not_fact_checked
+P00026,Cao Sỹ Cường,Person,Cầu thủ,P00026,wp:vi:3214444,https://vi.wikipedia.org/wiki/Cao_S%E1%BB%B9_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00027,Cao Văn Bình,Person,Cầu thủ,P00027,wp:vi:19972940,https://vi.wikipedia.org/wiki/Cao_V%C4%83n_B%C3%ACnh,article_resolved_not_fact_checked
+P00028,Cao Văn Triền,Person,Cầu thủ,P00028,wp:vi:19578360,https://vi.wikipedia.org/wiki/Cao_V%C4%83n_Tri%E1%BB%81n,article_resolved_not_fact_checked
+P00030,Chu Ngọc Nguyễn Lực,Person,Cầu thủ,P00030,wp:vi:19997262,https://vi.wikipedia.org/wiki/Chu_Ng%E1%BB%8Dc_Nguy%E1%BB%85n_L%E1%BB%B1c,article_resolved_not_fact_checked
+P00031,Châu Lê Phước Vĩnh,Person,Cầu thủ,P00031,wp:vi:19957997,https://vi.wikipedia.org/wiki/Ch%C3%A2u_L%C3%AA_Ph%C6%B0%E1%BB%9Bc_V%C4%A9nh,article_resolved_not_fact_checked
+P00032,Châu Ngọc Quang,Person,Cầu thủ,P00032,wp:vi:12023497,https://vi.wikipedia.org/wiki/Ch%C3%A2u_Ng%E1%BB%8Dc_Quang,article_resolved_not_fact_checked
+P00033,Châu Phong Hòa,Person,Cầu thủ,P00033,wp:vi:79979,https://vi.wikipedia.org/wiki/Ch%C3%A2u_Phong_H%C3%B2a,article_resolved_not_fact_checked
+P00034,Doãn Ngọc Tân,Person,Cầu thủ,P00034,wp:vi:19431704,https://vi.wikipedia.org/wiki/Do%C3%A3n_Ng%E1%BB%8Dc_T%C3%A2n,article_resolved_not_fact_checked
+P00035,Dương Quang Tuấn,Person,Cầu thủ,P00035,wp:vi:19475823,https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_Quang_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00036,Dương Thanh Hào,Person,Cầu thủ,P00036,wp:vi:1699782,https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_Thanh_H%C3%A0o,article_resolved_not_fact_checked
+P00037,Dương Thanh Tùng,Person,Cầu thủ,P00037,wp:vi:20009981,https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_Thanh_T%C3%B9ng,article_resolved_not_fact_checked
+P00038,Dương Văn Khoa,Person,Cầu thủ,P00038,wp:vi:19478676,https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_V%C4%83n_Khoa,article_resolved_not_fact_checked
+P00039,Dương Văn Pho,Person,Cầu thủ,P00039,wp:vi:3387888,https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_V%C4%83n_Pho,article_resolved_not_fact_checked
+P00040,Dụng Quang Nho,Person,Cầu thủ,P00040,wp:vi:19478224,https://vi.wikipedia.org/wiki/D%E1%BB%A5ng_Quang_Nho,article_resolved_not_fact_checked
+P00041,Phan Văn Santos,Person,Cầu thủ,P00041,wp:vi:101689,https://vi.wikipedia.org/wiki/Fabio_dos_Santos,article_resolved_not_fact_checked
+P00042,Sebastián Gastón Merlo,Person,Cầu thủ,P00042,wp:vi:1740001,https://vi.wikipedia.org/wiki/Gast%C3%B3n_Merlo,article_resolved_not_fact_checked
+P00043,Geovane Magno,Person,Cầu thủ,P00043,wp:vi:19518084,https://vi.wikipedia.org/wiki/Geovane_Magno,article_resolved_not_fact_checked
+P00044,Giang Trần Quách Tân,Person,Cầu thủ,P00044,wp:vi:18569503,https://vi.wikipedia.org/wiki/Giang_Tr%E1%BA%A7n_Qu%C3%A1ch_T%C3%A2n,article_resolved_not_fact_checked
+P00045,Giáp Tuấn Dương,Person,Cầu thủ,P00045,wp:vi:19799470,https://vi.wikipedia.org/wiki/Gi%C3%A1p_Tu%E1%BA%A5n_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00046,Hoàng Danh Ngọc,Person,Cầu thủ,P00046,wp:vi:333753,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Danh_Ng%E1%BB%8Dc,article_resolved_not_fact_checked
+P00047,Hoàng Minh Tiến,Person,Cầu thủ,P00047,wp:vi:19879494,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Minh_Ti%E1%BA%BFn,article_resolved_not_fact_checked
+P00048,Hoàng Minh Tuấn,Person,Cầu thủ,P00048,wp:vi:18109456,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Minh_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00049,Hoàng Minh Tâm,Person,Cầu thủ,P00049,wp:vi:19132828,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Minh_T%C3%A2m,article_resolved_not_fact_checked
+P00050,Hoàng Ngọc Hào,Person,Cầu thủ,P00050,wp:vi:19475825,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Ng%E1%BB%8Dc_H%C3%A0o,article_resolved_not_fact_checked
+P00051,Hoàng Nhật Nam,Person,Cầu thủ,P00051,wp:vi:817240,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Nh%E1%BA%ADt_Nam,article_resolved_not_fact_checked
+P00052,Hoàng Quang Dũng,Person,Cầu thủ,P00052,wp:vi:20037201,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Quang_D%C5%A9ng,article_resolved_not_fact_checked
+P00053,Hoàng Thanh Tùng,Person,Cầu thủ,P00053,wp:vi:3214434,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Thanh_T%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1996%29,article_resolved_not_fact_checked
+P00055,Hoàng Trung Anh,Person,Cầu thủ,P00055,wp:vi:19980063,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Trung_Anh,article_resolved_not_fact_checked
+P00056,Dio Preye,Person,Cầu thủ,P00056,wp:vi:18048210,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Vissai,article_resolved_not_fact_checked
+P00057,Hoàng Văn Khánh,Person,Cầu thủ,P00057,wp:vi:3677434,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%83n_Kh%C3%A1nh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00058,Hoàng Văn Toản,Person,Cầu thủ,P00058,wp:vi:19798870,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%83n_To%E1%BA%A3n,article_resolved_not_fact_checked
+P00059,Hoàng Vĩnh Nguyên,Person,Cầu thủ,P00059,wp:vi:19829239,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%A9nh_Nguy%C3%AAn,article_resolved_not_fact_checked
+P00060,Hoàng Vũ Samson,Person,Cầu thủ,P00060,wp:vi:814341,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C5%A9_Samson,article_resolved_not_fact_checked
+P00061,Hoàng Xuân Tân,Person,Cầu thủ,P00061,wp:vi:19422567,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Xu%C3%A2n_T%C3%A2n,article_resolved_not_fact_checked
+P00062,Hoàng Đình Tùng,Person,Cầu thủ,P00062,wp:vi:292917,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_%C4%90%C3%ACnh_T%C3%B9ng,article_resolved_not_fact_checked
+P00063,Huỳnh Công Đến,Person,Cầu thủ,P00063,wp:vi:19725406,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_C%C3%B4ng_%C4%90%E1%BA%BFn,article_resolved_not_fact_checked
+P00064,Huỳnh Hiếu,Person,Cầu thủ,P00064,wp:vi:19709643,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Hi%E1%BA%BFu,article_resolved_not_fact_checked
+P00065,Huỳnh Hồng Sơn,Person,Cầu thủ,P00065,wp:vi:1568579,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_H%E1%BB%93ng_S%C6%A1n,article_resolved_not_fact_checked
+P00066,Huỳnh Phúc Hiệp,Person,Cầu thủ,P00066,wp:vi:1618184,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Ph%C3%BAc_Hi%E1%BB%87p,article_resolved_not_fact_checked
+P00067,Huỳnh Quang Thanh,Person,Cầu thủ,P00067,wp:vi:104312,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Quang_Thanh,article_resolved_not_fact_checked
+P00068,Huỳnh Quốc Cường,Person,Cầu thủ,P00068,wp:vi:101283,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Qu%E1%BB%91c_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00069,Huỳnh Thế Hiếu,Person,Cầu thủ,P00069,wp:vi:19709657,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Th%E1%BA%BF_Hi%E1%BA%BFu,article_resolved_not_fact_checked
+P00070,Huỳnh Tuấn Linh,Person,Cầu thủ,P00070,wp:vi:3403342,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Tu%E1%BA%A5n_Linh,article_resolved_not_fact_checked
+P00071,Huỳnh Tấn Sinh,Person,Cầu thủ,P00071,wp:vi:10735320,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_T%E1%BA%A5n_Sinh,article_resolved_not_fact_checked
+P00072,Huỳnh Tấn Tài,Person,Cầu thủ,P00072,wp:vi:3281908,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_T%E1%BA%A5n_T%C3%A0i,article_resolved_not_fact_checked
+P00073,Hà Minh Tuấn,Person,Cầu thủ,P00073,wp:vi:492247,https://vi.wikipedia.org/wiki/H%C3%A0_Minh_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00074,Hà Đức Chinh,Person,Cầu thủ,P00074,wp:vi:3510715,https://vi.wikipedia.org/wiki/H%C3%A0_%C4%90%E1%BB%A9c_Chinh,article_resolved_not_fact_checked
+P00075,Hồ Khắc Ngọc,Person,Cầu thủ,P00075,wp:vi:13485029,https://vi.wikipedia.org/wiki/H%E1%BB%93_Kh%E1%BA%AFc_Ng%E1%BB%8Dc,article_resolved_not_fact_checked
+P00076,Hồ Minh Dĩ,Person,Cầu thủ,P00076,wp:vi:14670149,https://vi.wikipedia.org/wiki/H%E1%BB%93_Minh_D%C4%A9,article_resolved_not_fact_checked
+P00077,Hồ Ngọc Thắng,Person,Cầu thủ,P00077,wp:vi:3281910,https://vi.wikipedia.org/wiki/H%E1%BB%93_Ng%E1%BB%8Dc_Th%E1%BA%AFng,article_resolved_not_fact_checked
+P00078,Hồ Sỹ Giáp,Person,Cầu thủ,P00078,wp:vi:14889302,https://vi.wikipedia.org/wiki/H%E1%BB%93_S%E1%BB%B9_Gi%C3%A1p,article_resolved_not_fact_checked
+P00079,Hồ Thanh Minh,Person,Cầu thủ,P00079,wp:vi:19661293,https://vi.wikipedia.org/wiki/H%E1%BB%93_Thanh_Minh,article_resolved_not_fact_checked
+P00080,Hồ Tuấn Tài,Person,Cầu thủ,P00080,wp:vi:3292846,https://vi.wikipedia.org/wiki/H%E1%BB%93_Tu%E1%BA%A5n_T%C3%A0i,article_resolved_not_fact_checked
+P00081,Hồ Tấn Tài,Person,Cầu thủ,P00081,wp:vi:14616012,https://vi.wikipedia.org/wiki/H%E1%BB%93_T%E1%BA%A5n_T%C3%A0i,article_resolved_not_fact_checked
+P00082,Hồ Văn Cường,Person,Cầu thủ,P00082,wp:vi:19802247,https://vi.wikipedia.org/wiki/H%E1%BB%93_V%C4%83n_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00083,Hổ,Person,Cầu thủ,P00083,wp:vi:15347044,https://vi.wikipedia.org/wiki/H%E1%BB%95_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00085,Khuất Văn Khang,Person,Cầu thủ,P00085,wp:vi:19731598,https://vi.wikipedia.org/wiki/Khu%E1%BA%A5t_V%C4%83n_Khang,article_resolved_not_fact_checked
+P00086,Khổng Minh Gia Bảo,Person,Cầu thủ,P00086,wp:vi:19948791,https://vi.wikipedia.org/wiki/Kh%E1%BB%95ng_Minh_Gia_B%E1%BA%A3o,article_resolved_not_fact_checked
+P00087,Liễu Quang Vinh,Person,Cầu thủ,P00087,wp:vi:19738346,https://vi.wikipedia.org/wiki/Li%E1%BB%85u_Quang_Vinh,article_resolved_not_fact_checked
+P00088,Lâm Anh Quang,Person,Cầu thủ,P00088,wp:vi:3664315,https://vi.wikipedia.org/wiki/L%C3%A2m_Anh_Quang,article_resolved_not_fact_checked
+P00089,Lâm Thuận,Person,Cầu thủ,P00089,wp:vi:19812106,https://vi.wikipedia.org/wiki/L%C3%A2m_Thu%E1%BA%ADn,article_resolved_not_fact_checked
+P00090,Lâm Ti Phông,Person,Cầu thủ,P00090,wp:vi:3287704,https://vi.wikipedia.org/wiki/L%C3%A2m_Ti_Ph%C3%B4ng,article_resolved_not_fact_checked
+P00091,Lâm Ấn Độ,Person,Cầu thủ,P00091,wp:vi:3239749,https://vi.wikipedia.org/wiki/L%C3%A2m_%E1%BA%A4n_%C4%90%E1%BB%99,article_resolved_not_fact_checked
+P00092,Lê Anh Đức,Person,Cầu thủ,P00092,wp:vi:19998444,https://vi.wikipedia.org/wiki/L%C3%AA_Anh_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+P00093,Lê Bật Hiếu,Person,Cầu thủ,P00093,wp:vi:3248656,https://vi.wikipedia.org/wiki/L%C3%AA_B%E1%BA%ADt_Hi%E1%BA%BFu,article_resolved_not_fact_checked
+P00094,Lê Cao Hoài An,Person,Cầu thủ,P00094,wp:vi:19822064,https://vi.wikipedia.org/wiki/L%C3%AA_Cao_Ho%C3%A0i_An,article_resolved_not_fact_checked
+P00095,Lê Công Vinh,Person,Cầu thủ,P00095,wp:vi:79957,https://vi.wikipedia.org/wiki/L%C3%AA_C%C3%B4ng_Vinh,article_resolved_not_fact_checked
+P00096,Lê Duy Thanh,Person,Cầu thủ,P00096,wp:vi:1407666,https://vi.wikipedia.org/wiki/L%C3%AA_Duy_Thanh,article_resolved_not_fact_checked
+P00097,Lê Giang Patrik,Person,Cầu thủ,P00097,wp:vi:2361483,https://vi.wikipedia.org/wiki/L%C3%AA_Giang_Patrik,article_resolved_not_fact_checked
+P00098,Lê Hoàng Thiên,Person,Cầu thủ,P00098,wp:vi:19426309,https://vi.wikipedia.org/wiki/L%C3%AA_Ho%C3%A0ng_Thi%C3%AAn,article_resolved_not_fact_checked
+P00099,Lê Minh Bình,Person,Cầu thủ,P00099,wp:vi:20014226,https://vi.wikipedia.org/wiki/L%C3%AA_Minh_B%C3%ACnh,article_resolved_not_fact_checked
+P00100,Lê Nguyên Hoàng,Person,Cầu thủ,P00100,wp:vi:19975850,https://vi.wikipedia.org/wiki/L%C3%AA_Nguy%C3%AAn_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00101,Lê Ngọc Bảo,Person,Cầu thủ,P00101,wp:vi:15984400,https://vi.wikipedia.org/wiki/L%C3%AA_Ng%E1%BB%8Dc_B%E1%BA%A3o,article_resolved_not_fact_checked
+P00102,Lê Ngọc Thiên Ân,Person,Cầu thủ,P00102,wp:vi:19709654,https://vi.wikipedia.org/wiki/L%C3%AA_Ng%E1%BB%8Dc_Thi%C3%AAn_%C3%82n,article_resolved_not_fact_checked
+P00103,Lê Phước Nhật Quang,Person,Cầu thủ,P00103,wp:vi:19709644,https://vi.wikipedia.org/wiki/L%C3%AA_Ph%C6%B0%E1%BB%9Bc_Nh%E1%BA%ADt_Quang,article_resolved_not_fact_checked
+P00104,Lê Phước Tứ,Person,Cầu thủ,P00104,wp:vi:315790,https://vi.wikipedia.org/wiki/L%C3%AA_Ph%C6%B0%E1%BB%9Bc_T%E1%BB%A9,article_resolved_not_fact_checked
+P00105,Lê Phạm Thành Long,Person,Cầu thủ,P00105,wp:vi:19816476,https://vi.wikipedia.org/wiki/L%C3%AA_Ph%E1%BA%A1m_Th%C3%A0nh_Long,article_resolved_not_fact_checked
+P00106,Lê Quang Cường,Person,Cầu thủ,P00106,wp:vi:19803133,https://vi.wikipedia.org/wiki/L%C3%AA_Quang_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00107,Lê Quang Hùng,Person,Cầu thủ,P00107,wp:vi:20011502,https://vi.wikipedia.org/wiki/L%C3%AA_Quang_H%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00108,Lê Quốc Hường,Person,Cầu thủ,P00108,wp:vi:18114180,https://vi.wikipedia.org/wiki/L%C3%AA_Qu%E1%BB%91c_H%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00109,Lê Quốc Nhật Nam,Person,Cầu thủ,P00109,wp:vi:19709684,https://vi.wikipedia.org/wiki/L%C3%AA_Qu%E1%BB%91c_Nh%E1%BA%ADt_Nam,article_resolved_not_fact_checked
+P00110,Lê Quốc Phương,Person,Cầu thủ,P00110,wp:vi:3214439,https://vi.wikipedia.org/wiki/L%C3%AA_Qu%E1%BB%91c_Ph%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00111,Lê Sỹ Minh,Person,Cầu thủ,P00111,wp:vi:15144719,https://vi.wikipedia.org/wiki/L%C3%AA_S%E1%BB%B9_Minh,article_resolved_not_fact_checked
+P00112,Lê Sỹ Mạnh,Person,Cầu thủ,P00112,wp:vi:19803135,https://vi.wikipedia.org/wiki/L%C3%AA_S%E1%BB%B9_M%E1%BA%A1nh,article_resolved_not_fact_checked
+P00113,Lê Thanh Bình,Person,Cầu thủ,P00113,wp:vi:3217433,https://vi.wikipedia.org/wiki/L%C3%AA_Thanh_B%C3%ACnh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00114,Lê Thanh Phong,Person,Cầu thủ,P00114,wp:vi:19980066,https://vi.wikipedia.org/wiki/L%C3%AA_Thanh_Phong_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00115,Lê Thế Cường,Person,Cầu thủ,P00115,wp:vi:19477921,https://vi.wikipedia.org/wiki/L%C3%AA_Th%E1%BA%BF_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00116,Lê Trung Tuyến,Person,Cầu thủ,P00116,wp:vi:19951216,https://vi.wikipedia.org/wiki/L%C3%AA_Trung_Tuy%E1%BA%BFn,article_resolved_not_fact_checked
+P00117,Lê Trung Vinh,Person,Cầu thủ,P00117,wp:vi:19812346,https://vi.wikipedia.org/wiki/L%C3%AA_Trung_Vinh,article_resolved_not_fact_checked
+P00118,Lê Viktor,Person,Cầu thủ,P00118,wp:vi:19778938,https://vi.wikipedia.org/wiki/L%C3%AA_Viktor,article_resolved_not_fact_checked
+P00119,Lê Võ Đình Hoàng Văn,Person,Cầu thủ,P00119,wp:vi:19709708,https://vi.wikipedia.org/wiki/L%C3%AA_V%C3%B5_%C4%90%C3%ACnh_Ho%C3%A0ng_V%C4%83n,article_resolved_not_fact_checked
+P00120,Lê Văn Hà,Person,Cầu thủ,P00120,wp:vi:19972904,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_H%C3%A0_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00121,Lê Văn Hùng,Person,Cầu thủ,P00121,wp:vi:19951222,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_H%C3%B9ng,article_resolved_not_fact_checked
+P00122,Issifu Ansah,Person,Cầu thủ,P00122,wp:vi:15136286,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Ph%C3%BA_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00123,Lê Văn Sáu,Person,Cầu thủ,P00123,wp:vi:3377157,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_S%C3%A1u,article_resolved_not_fact_checked
+P00124,Lê Văn Sơn,Person,Cầu thủ,P00124,wp:vi:3387986,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_S%C6%A1n,article_resolved_not_fact_checked
+P00125,Lê Văn Thuận,Person,Cầu thủ,P00125,wp:vi:19968237,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Thu%E1%BA%ADn,article_resolved_not_fact_checked
+P00126,Lê Văn Thắng,Person,Cầu thủ,P00126,wp:vi:3217084,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00127,Lê Văn Trường,Person,Cầu thủ,P00127,wp:vi:19433731,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Tr%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00128,Lê Văn Tân,Person,Cầu thủ,P00128,wp:vi:2261119,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_T%C3%A2n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00129,Lê Văn Tấn,Person,Cầu thủ,P00129,wp:vi:19711184,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_T%E1%BA%A5n,article_resolved_not_fact_checked
+P00130,Lê Văn Xuân,Person,Cầu thủ,P00130,wp:vi:19475995,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Xu%C3%A2n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00131,Lê Văn Đô,Person,Cầu thủ,P00131,wp:vi:19576150,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_%C4%90%C3%B4,article_resolved_not_fact_checked
+P00132,Lê Văn Đại,Person,Cầu thủ,P00132,wp:vi:3705951,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_%C4%90%E1%BA%A1i,article_resolved_not_fact_checked
+P00133,Lê Xuân Anh,Person,Cầu thủ,P00133,wp:vi:3377159,https://vi.wikipedia.org/wiki/L%C3%AA_Xu%C3%A2n_Anh,article_resolved_not_fact_checked
+P00134,Lê Xuân Hùng,Person,Cầu thủ,P00134,wp:vi:3377155,https://vi.wikipedia.org/wiki/L%C3%AA_Xu%C3%A2n_H%C3%B9ng,article_resolved_not_fact_checked
+P00135,Lê Xuân Tú,Person,Cầu thủ,P00135,wp:vi:19475953,https://vi.wikipedia.org/wiki/L%C3%AA_Xu%C3%A2n_T%C3%BA,article_resolved_not_fact_checked
+P00136,Lê Đình Long Vũ,Person,Cầu thủ,P00136,wp:vi:20034920,https://vi.wikipedia.org/wiki/L%C3%AA_%C4%90%C3%ACnh_Long_V%C5%A9,article_resolved_not_fact_checked
+P00137,Lê Đức Lương,Person,Cầu thủ,P00137,wp:vi:19477982,https://vi.wikipedia.org/wiki/L%C3%AA_%C4%90%E1%BB%A9c_L%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00138,Lý Công Hoàng Anh,Person,Cầu thủ,P00138,wp:vi:19479714,https://vi.wikipedia.org/wiki/L%C3%BD_C%C3%B4ng_Ho%C3%A0ng_Anh,article_resolved_not_fact_checked
+P00139,Lưu Tự Nhân,Person,Cầu thủ,P00139,wp:vi:20045005,https://vi.wikipedia.org/wiki/L%C6%B0u_T%E1%BB%B1_Nh%C3%A2n,article_resolved_not_fact_checked
+P00140,Lưu Văn Hương,Person,Cầu thủ,P00140,wp:vi:3705945,https://vi.wikipedia.org/wiki/L%C6%B0u_V%C4%83n_H%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00141,Lương Chí Khải,Person,Cầu thủ,P00141,wp:vi:19888130,https://vi.wikipedia.org/wiki/L%C6%B0%C6%A1ng_Ch%C3%AD_Kh%E1%BA%A3i,article_resolved_not_fact_checked
+P00142,Lương Duy Cương,Person,Cầu thủ,P00142,wp:vi:19731597,https://vi.wikipedia.org/wiki/L%C6%B0%C6%A1ng_Duy_C%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00143,Lương Hoàng Nam,Person,Cầu thủ,P00143,wp:vi:19482341,https://vi.wikipedia.org/wiki/L%C6%B0%C6%A1ng_Ho%C3%A0ng_Nam,article_resolved_not_fact_checked
+P00144,Lương Trung Tuấn,Person,Cầu thủ,P00144,wp:vi:3282682,https://vi.wikipedia.org/wiki/L%C6%B0%C6%A1ng_Trung_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00145,Lương Văn Được Em,Person,Cầu thủ,P00145,wp:vi:80102,https://vi.wikipedia.org/wiki/L%C6%B0%C6%A1ng_V%C4%83n_%C4%90%C6%B0%E1%BB%A3c_Em,article_resolved_not_fact_checked
+P00146,Lương Xuân Trường,Person,Cầu thủ,P00146,wp:vi:3254295,https://vi.wikipedia.org/wiki/L%C6%B0%C6%A1ng_Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00147,Lục Xuân Hưng,Person,Cầu thủ,P00147,wp:vi:3249976,https://vi.wikipedia.org/wiki/L%E1%BB%A5c_Xu%C3%A2n_H%C6%B0ng,article_resolved_not_fact_checked
+P00149,Mai Quốc Tú,Person,Cầu thủ,P00149,wp:vi:20044977,https://vi.wikipedia.org/wiki/Mai_Qu%E1%BB%91c_T%C3%BA,article_resolved_not_fact_checked
+P00150,Mai Xuân Hợp,Person,Cầu thủ,P00150,wp:vi:292915,https://vi.wikipedia.org/wiki/Mai_Xu%C3%A2n_H%E1%BB%A3p,article_resolved_not_fact_checked
+P00151,Mai Xuân Quyết,Person,Cầu thủ,P00151,wp:vi:16157132,https://vi.wikipedia.org/wiki/Mai_Xu%C3%A2n_Quy%E1%BA%BFt,article_resolved_not_fact_checked
+P00152,Michal Nguyễn,Person,Cầu thủ,P00152,wp:vi:2070589,https://vi.wikipedia.org/wiki/Michal_Nguy%E1%BB%85n,article_resolved_not_fact_checked
+P00153,Môi Sê,Person,Cầu thủ,P00153,wp:vi:20043719,https://vi.wikipedia.org/wiki/M%C3%B4i_S%C3%AA,article_resolved_not_fact_checked
+P00154,Mạc Hồng Quân,Person,Cầu thủ,P00154,wp:vi:1739595,https://vi.wikipedia.org/wiki/M%E1%BA%A1c_H%E1%BB%93ng_Qu%C3%A2n,article_resolved_not_fact_checked
+P00155,Mạc Đức Việt Anh,Person,Cầu thủ,P00155,wp:vi:14761150,https://vi.wikipedia.org/wiki/M%E1%BA%A1c_%C4%90%E1%BB%A9c_Vi%E1%BB%87t_Anh,article_resolved_not_fact_checked
+P00156,Mạch Ngọc Hà,Person,Cầu thủ,P00156,wp:vi:19782501,https://vi.wikipedia.org/wiki/M%E1%BA%A1ch_Ng%E1%BB%8Dc_H%C3%A0,article_resolved_not_fact_checked
+P00157,Nghiêm Xuân Tú,Person,Cầu thủ,P00157,wp:vi:3403203,https://vi.wikipedia.org/wiki/Nghi%C3%AAm_Xu%C3%A2n_T%C3%BA,article_resolved_not_fact_checked
+P00158,Nguyễn Adou Leygley Minh,Person,Cầu thủ,P00158,wp:vi:19976712,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Adou_Leygley_Minh,article_resolved_not_fact_checked
+P00159,Nguyễn An,Person,Cầu thủ,P00159,wp:vi:19709683,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_An_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00160,Nguyễn Anh Hùng,Person,Cầu thủ,P00160,wp:vi:19708961,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Anh_H%C3%B9ng,article_resolved_not_fact_checked
+P00161,Nguyễn Anh Tiệp,Person,Cầu thủ,P00161,wp:vi:20043454,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Anh_Ti%E1%BB%87p,article_resolved_not_fact_checked
+P00162,Nguyễn Bảo Long,Person,Cầu thủ,P00162,wp:vi:19998538,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_B%E1%BA%A3o_Long,article_resolved_not_fact_checked
+P00163,Nguyễn Công Huy,Person,Cầu thủ,P00163,wp:vi:402177,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Huy,article_resolved_not_fact_checked
+P00164,Nguyễn Công Nhật,Person,Cầu thủ,P00164,wp:vi:15275629,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Nh%E1%BA%ADt,article_resolved_not_fact_checked
+P00165,Nguyễn Công Phương,Person,Cầu thủ,P00165,wp:vi:19942833,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%C6%A1ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00166,Nguyễn Công Phượng,Person,Cầu thủ,P00166,wp:vi:3140580,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng,article_resolved_not_fact_checked
+P00167,Nguyễn Công Thành,Person,Cầu thủ,P00167,wp:vi:18894033,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Th%C3%A0nh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1991%29,article_resolved_not_fact_checked
+P00168,Nguyễn Công Thành,Person,Cầu thủ,P00168,wp:vi:3261877,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Th%C3%A0nh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1997%29,article_resolved_not_fact_checked
+P00169,Nguyễn Công Tiến,Person,Cầu thủ,P00169,wp:vi:19889975,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ti%E1%BA%BFn,article_resolved_not_fact_checked
+P00170,Nguyễn Filip,Person,Cầu thủ,P00170,wp:vi:14805314,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Filip,article_resolved_not_fact_checked
+P00171,Nguyễn Gia Bảo,Person,Cầu thủ,P00171,wp:vi:20000749,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Gia_B%E1%BA%A3o,article_resolved_not_fact_checked
+P00172,Nguyễn Gia Từ,Person,Cầu thủ,P00172,wp:vi:1643958,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Gia_T%E1%BB%AB,article_resolved_not_fact_checked
+P00173,Nguyễn Hai Long,Person,Cầu thủ,P00173,wp:vi:19470443,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Hai_Long,article_resolved_not_fact_checked
+P00174,Nguyễn Hiểu Minh,Person,Cầu thủ,P00174,wp:vi:19953536,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Hi%E1%BB%83u_Minh,article_resolved_not_fact_checked
+P00176,Nguyễn Hoài Anh,Person,Cầu thủ,P00176,wp:vi:3281905,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ho%C3%A0i_Anh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00177,Nguyễn Hoàng Quốc Chí,Person,Cầu thủ,P00177,wp:vi:3663932,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ho%C3%A0ng_Qu%E1%BB%91c_Ch%C3%AD,article_resolved_not_fact_checked
+P00178,Nguyễn Hoàng Đức,Person,Cầu thủ,P00178,wp:vi:14761971,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ho%C3%A0ng_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+P00179,Nguyễn Huy Cường,Person,Cầu thủ,P00179,wp:vi:19803167,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Huy_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00180,Nguyễn Huy Hùng,Person,Cầu thủ,P00180,wp:vi:12023862,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Huy_H%C3%B9ng,article_resolved_not_fact_checked
+P00181,Nguyễn Hùng Anh,Person,Cầu thủ,P00181,wp:vi:19565460,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%C3%B9ng_Anh,article_resolved_not_fact_checked
+P00182,Nguyễn Hạ Long,Person,Cầu thủ,P00182,wp:vi:18115683,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BA%A1_Long,article_resolved_not_fact_checked
+P00183,Nguyễn Hải Anh,Person,Cầu thủ,P00183,wp:vi:19788748,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BA%A3i_Anh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00184,Nguyễn Hải Huy,Person,Cầu thủ,P00184,wp:vi:3403338,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BA%A3i_Huy,article_resolved_not_fact_checked
+P00185,Nguyễn Hằng Tcheuko Minh,Person,Cầu thủ,P00185,wp:vi:19737481,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BA%B1ng_Tcheuko_Minh,article_resolved_not_fact_checked
+P00186,Nguyễn Hồng Phong,Person,Cầu thủ,P00186,wp:vi:19709645,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%93ng_Phong_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00187,Nguyễn Hồng Phúc,Person,Cầu thủ,P00187,wp:vi:19975751,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%93ng_Ph%C3%BAc,article_resolved_not_fact_checked
+P00188,Nguyễn Hồng Sơn,Person,Cầu thủ,P00188,wp:vi:17281873,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%93ng_S%C6%A1n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_2000%29,article_resolved_not_fact_checked
+P00189,Nguyễn Hồng Tiến,Person,Cầu thủ,P00189,wp:vi:19803164,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%93ng_Ti%E1%BA%BFn,article_resolved_not_fact_checked
+P00190,Nguyễn Hồng Việt,Person,Cầu thủ,P00190,wp:vi:14703530,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%93ng_Vi%E1%BB%87t,article_resolved_not_fact_checked
+P00191,Nguyễn Hữu Anh Tài,Person,Cầu thủ,P00191,wp:vi:3655324,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Anh_T%C3%A0i,article_resolved_not_fact_checked
+P00192,Nguyễn Hữu Dũng,Person,Cầu thủ,P00192,wp:vi:3217436,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_D%C5%A9ng,article_resolved_not_fact_checked
+P00193,Nguyễn Hữu Khôi,Person,Cầu thủ,P00193,wp:vi:19709498,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Kh%C3%B4i,article_resolved_not_fact_checked
+P00194,Nguyễn Hữu Phúc,Person,Cầu thủ,P00194,wp:vi:19432719,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Ph%C3%BAc,article_resolved_not_fact_checked
+P00195,Nguyễn Hữu Thắng,Person,Cầu thủ,P00195,wp:vi:522693,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1980%29,article_resolved_not_fact_checked
+P00196,Nguyễn Hữu Tiệp,Person,Cầu thủ,P00196,wp:vi:19709668,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Ti%E1%BB%87p,article_resolved_not_fact_checked
+P00197,Nguyễn Hữu Tuấn,Person,Cầu thủ,P00197,wp:vi:19469136,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Tu%E1%BA%A5n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1992%29,article_resolved_not_fact_checked
+P00198,Nguyễn Hữu Tuấn,Person,Cầu thủ,P00198,wp:vi:19711106,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Tu%E1%BA%A5n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1996%29,article_resolved_not_fact_checked
+P00199,Nguyễn Hữu Đang,Person,Cầu thủ,P00199,wp:vi:3136726,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_%C4%90ang_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00200,Nguyễn Lam,Person,Cầu thủ,P00200,wp:vi:15552899,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Lam_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00201,Nguyễn Lê Phát,Person,Cầu thủ,P00201,wp:vi:19971217,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_L%C3%AA_Ph%C3%A1t,article_resolved_not_fact_checked
+P00202,Nguyễn Minh Chuyên,Person,Cầu thủ,P00202,wp:vi:19803128,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_Chuy%C3%AAn,article_resolved_not_fact_checked
+P00203,Nguyễn Minh Châu,Person,Cầu thủ,P00203,wp:vi:317850,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_Ch%C3%A2u_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00204,Nguyễn Minh Nhựt,Person,Cầu thủ,P00204,wp:vi:11669457,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_Nh%E1%BB%B1t,article_resolved_not_fact_checked
+P00205,Nguyễn Minh Quang,Person,Cầu thủ,P00205,wp:vi:19838704,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_Quang_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00206,Nguyễn Minh Tâm,Person,Cầu thủ,P00206,wp:vi:19991137,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_T%C3%A2m_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00207,Nguyễn Minh Tùng,Person,Cầu thủ,P00207,wp:vi:3218324,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_T%C3%B9ng,article_resolved_not_fact_checked
+P00208,Nguyễn Minh Đức,Person,Cầu thủ,P00208,wp:vi:1469850,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_%C4%90%E1%BB%A9c_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00209,Nguyễn Mạnh Dũng,Person,Cầu thủ,P00209,wp:vi:800649,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_M%E1%BA%A1nh_D%C5%A9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1981%29,article_resolved_not_fact_checked
+P00210,Nguyễn Mạnh Hưng,Person,Cầu thủ,P00210,wp:vi:20045001,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_M%E1%BA%A1nh_H%C6%B0ng,article_resolved_not_fact_checked
+P00211,Nguyễn Nam Anh,Person,Cầu thủ,P00211,wp:vi:3599598,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Nam_Anh,article_resolved_not_fact_checked
+P00212,Nguyễn Ngọc Duy,Person,Cầu thủ,P00212,wp:vi:402157,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_Duy,article_resolved_not_fact_checked
+P00213,Nguyễn Ngọc Mỹ,Person,Cầu thủ,P00213,wp:vi:19968251,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_M%E1%BB%B9,article_resolved_not_fact_checked
+P00214,Nguyễn Ngọc Thanh,Person,Cầu thủ,P00214,wp:vi:19738946,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_Thanh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1982%29,article_resolved_not_fact_checked
+P00215,Nguyễn Ngọc Thắng,Person,Cầu thủ,P00215,wp:vi:19802990,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_Th%E1%BA%AFng,article_resolved_not_fact_checked
+P00216,Nguyễn Như Đức Anh,Person,Cầu thủ,P00216,wp:vi:19812381,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Nh%C6%B0_%C4%90%E1%BB%A9c_Anh,article_resolved_not_fact_checked
+P00217,Nguyễn Nhật Minh,Person,Cầu thủ,P00217,wp:vi:19966507,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Nh%E1%BA%ADt_Minh,article_resolved_not_fact_checked
+P00218,Nguyễn Phi Hoàng,Person,Cầu thủ,P00218,wp:vi:19740720,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Phi_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00219,Nguyễn Phong Hồng Duy,Person,Cầu thủ,P00219,wp:vi:3239953,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Phong_H%E1%BB%93ng_Duy,article_resolved_not_fact_checked
+P00220,Nguyễn Phú Nguyên,Person,Cầu thủ,P00220,wp:vi:19799848,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ph%C3%BA_Nguy%C3%AAn,article_resolved_not_fact_checked
+P00221,Nguyễn Quang Hải,Person,Cầu thủ,P00221,wp:vi:3521074,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Quang_H%E1%BA%A3i_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1997%29,article_resolved_not_fact_checked
+P00222,Nguyễn Quang Vinh,Person,Cầu thủ,P00222,wp:vi:20034919,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Quang_Vinh,article_resolved_not_fact_checked
+P00223,Nguyễn Quý Sửu,Person,Cầu thủ,P00223,wp:vi:80116,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Qu%C3%BD_S%E1%BB%ADu,article_resolved_not_fact_checked
+P00224,Nguyễn Quốc Khánh,Person,Cầu thủ,P00224,wp:vi:3696333,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Qu%E1%BB%91c_Kh%C3%A1nh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00225,Nguyễn Quốc Long,Person,Cầu thủ,P00225,wp:vi:16318221,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Qu%E1%BB%91c_Long,article_resolved_not_fact_checked
+P00226,Theophilus Esele,Person,Cầu thủ,P00226,wp:vi:19478729,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Qu%E1%BB%91c_Thi%E1%BB%87n_Esele,article_resolved_not_fact_checked
+P00227,Nguyễn Quốc Việt,Person,Cầu thủ,P00227,wp:vi:19758198,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Qu%E1%BB%91c_Vi%E1%BB%87t,article_resolved_not_fact_checked
+P00228,Nguyễn Thanh Bình,Person,Cầu thủ,P00228,wp:vi:1469868,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_B%C3%ACnh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1987%29,article_resolved_not_fact_checked
+P00229,Nguyễn Thanh Bình,Person,Cầu thủ,P00229,wp:vi:19653210,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_B%C3%ACnh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_2000%29,article_resolved_not_fact_checked
+P00230,Nguyễn Thanh Diệp,Person,Cầu thủ,P00230,wp:vi:19477459,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Di%E1%BB%87p,article_resolved_not_fact_checked
+P00231,Nguyễn Thanh Hiền,Person,Cầu thủ,P00231,wp:vi:3228540,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Hi%E1%BB%81n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00232,Nguyễn Thanh Hải,Person,Cầu thủ,P00232,wp:vi:3663834,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_H%E1%BA%A3i_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00233,Nguyễn Thanh Khôi,Person,Cầu thủ,P00233,wp:vi:19951599,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Kh%C3%B4i,article_resolved_not_fact_checked
+P00235,Nguyễn Thanh Nhàn,Person,Cầu thủ,P00235,wp:vi:19802231,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Nh%C3%A0n,article_resolved_not_fact_checked
+P00236,Nguyễn Thanh Nhân,Person,Cầu thủ,P00236,wp:vi:19754791,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Nh%C3%A2n,article_resolved_not_fact_checked
+P00237,Nguyễn Thanh Thảo,Person,Cầu thủ,P00237,wp:vi:19761351,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Th%E1%BA%A3o_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00238,Nguyễn Thanh Thắng,Person,Cầu thủ,P00238,wp:vi:3705942,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Th%E1%BA%AFng,article_resolved_not_fact_checked
+P00239,Nguyễn Thanh Tuấn,Person,Cầu thủ,P00239,wp:vi:3287711,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Tu%E1%BA%A5n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1997%29,article_resolved_not_fact_checked
+P00240,Nguyễn Thanh Tùng,Person,Cầu thủ,P00240,wp:vi:20020075,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_T%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00241,Nguyễn Thành Chung,Person,Cầu thủ,P00241,wp:vi:11660383,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A0nh_Chung,article_resolved_not_fact_checked
+P00242,Nguyễn Thành Long Giang,Person,Cầu thủ,P00242,wp:vi:3282444,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A0nh_Long_Giang,article_resolved_not_fact_checked
+P00243,Nguyễn Thái Quốc Cường,Person,Cầu thủ,P00243,wp:vi:19968226,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A1i_Qu%E1%BB%91c_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00244,Nguyễn Thái Sung,Person,Cầu thủ,P00244,wp:vi:19943180,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A1i_Sung,article_resolved_not_fact_checked
+P00245,Nguyễn Thái Sơn,Person,Cầu thủ,P00245,wp:vi:19810218,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A1i_S%C6%A1n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00246,Nguyễn Thế Anh,Person,Cầu thủ,P00246,wp:vi:421639,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BA%BF_Anh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1981%29,article_resolved_not_fact_checked
+P00247,Nguyễn Thế Dương,Person,Cầu thủ,P00247,wp:vi:3705938,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BA%BF_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00249,Nguyễn Tiến Duy,Person,Cầu thủ,P00249,wp:vi:3265330,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ti%E1%BA%BFn_Duy,article_resolved_not_fact_checked
+P00250,Nguyễn Tiến Linh,Person,Cầu thủ,P00250,wp:vi:3680698,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ti%E1%BA%BFn_Linh,article_resolved_not_fact_checked
+P00251,Nguyễn Tiến Phong,Person,Cầu thủ,P00251,wp:vi:605311,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ti%E1%BA%BFn_Phong,article_resolved_not_fact_checked
+P00252,Nguyễn Tiến Tạo,Person,Cầu thủ,P00252,wp:vi:19711187,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ti%E1%BA%BFn_T%E1%BA%A1o,article_resolved_not_fact_checked
+P00253,Suleiman Oladoja Abdullahi,Person,Cầu thủ,P00253,wp:vi:18038493,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Trung_%C4%90%E1%BA%A1i_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00254,Nguyễn Trần Việt Cường,Person,Cầu thủ,P00254,wp:vi:19535281,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BA%A7n_Vi%E1%BB%87t_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00255,Nguyễn Trọng Hoàng,Person,Cầu thủ,P00255,wp:vi:453376,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00256,Nguyễn Trọng Huy,Person,Cầu thủ,P00256,wp:vi:17018672,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_Huy,article_resolved_not_fact_checked
+P00257,Nguyễn Trọng Hùng,Person,Cầu thủ,P00257,wp:vi:15984041,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_H%C3%B9ng,article_resolved_not_fact_checked
+P00258,Nguyễn Trọng Long,Person,Cầu thủ,P00258,wp:vi:19725405,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_Long,article_resolved_not_fact_checked
+P00259,Trọng Phú,Person,Cầu thủ,P00259,wp:vi:19898929,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_Ph%C3%BA,article_resolved_not_fact_checked
+P00260,Nguyễn Trọng Đại,Person,Cầu thủ,P00260,wp:vi:10737014,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_%C4%90%E1%BA%A1i,article_resolved_not_fact_checked
+P00261,Nguyễn Tuấn Anh,Person,Cầu thủ,P00261,wp:vi:2414213,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tu%E1%BA%A5n_Anh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00262,Nguyễn Tuấn Mạnh,Person,Cầu thủ,P00262,wp:vi:812049,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tu%E1%BA%A5n_M%E1%BA%A1nh,article_resolved_not_fact_checked
+P00263,Nguyễn Tài Lộc,Person,Cầu thủ,P00263,wp:vi:19478117,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_T%C3%A0i_L%E1%BB%99c_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1989%29,article_resolved_not_fact_checked
+P00264,Nguyễn Tăng Tuấn,Person,Cầu thủ,P00264,wp:vi:1675393,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_T%C4%83ng_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00265,Nguyễn Vadim,Person,Cầu thủ,P00265,wp:vi:20021530,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Vadim,article_resolved_not_fact_checked
+P00266,Nguyễn Van Bakel,Person,Cầu thủ,P00266,wp:vi:3214441,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Van_Bakel,article_resolved_not_fact_checked
+P00267,Nguyễn Việt Phong,Person,Cầu thủ,P00267,wp:vi:15520437,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Vi%E1%BB%87t_Phong,article_resolved_not_fact_checked
+P00268,Nguyễn Văn Chiến,Person,Cầu thủ,P00268,wp:vi:19709662,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Chi%E1%BA%BFn_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00269,Nguyễn Văn Công,Person,Cầu thủ,P00269,wp:vi:14011056,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_C%C3%B4ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00270,Nguyễn Văn Dũng,Person,Cầu thủ,P00270,wp:vi:16317050,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_D%C5%A9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1994%29,article_resolved_not_fact_checked
+P00271,Nguyễn Văn Hoàng,Person,Cầu thủ,P00271,wp:vi:12023656,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Ho%C3%A0ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00272,Nguyễn Văn Minh,Person,Cầu thủ,P00272,wp:vi:19799946,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Minh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00273,Nguyễn Văn Minh Hiếu,Person,Cầu thủ,P00273,wp:vi:19709640,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Minh_Hi%E1%BA%BFu,article_resolved_not_fact_checked
+P00274,Nguyễn Văn Phụng,Person,Cầu thủ,P00274,wp:vi:1677366,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Ph%E1%BB%A5ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1968%29,article_resolved_not_fact_checked
+P00275,Nguyễn Văn Quang,Person,Cầu thủ,P00275,wp:vi:3705949,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Quang_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00276,Nguyễn Văn Quyết,Person,Cầu thủ,P00276,wp:vi:913135,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Quy%E1%BA%BFt_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00277,Nguyễn Văn Sang,Person,Cầu thủ,P00277,wp:vi:19709666,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Sang_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00278,Nguyễn Văn Sơn,Person,Cầu thủ,P00278,wp:vi:19951367,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_S%C6%A1n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00279,Nguyễn Văn Toàn,Person,Cầu thủ,P00279,wp:vi:3228537,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_To%C3%A0n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00280,Nguyễn Văn Toản,Person,Cầu thủ,P00280,wp:vi:15984668,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_To%E1%BA%A3n,article_resolved_not_fact_checked
+P00281,Nguyễn Văn Toản,Person,Cầu thủ,P00281,wp:vi:19951604,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_To%E1%BA%A3n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1997%29,article_resolved_not_fact_checked
+P00282,Nguyễn Văn Triệu,Person,Cầu thủ,P00282,wp:vi:19949414,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Tri%E1%BB%87u,article_resolved_not_fact_checked
+P00283,Nguyễn Văn Trường,Person,Cầu thủ,P00283,wp:vi:19731651,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Tr%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_th%C3%A1ng_9_n%C4%83m_2003%29,article_resolved_not_fact_checked
+P00284,Nguyễn Văn Trọng,Person,Cầu thủ,P00284,wp:vi:19709707,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Tr%E1%BB%8Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00285,Nguyễn Văn Tùng,Person,Cầu thủ,P00285,wp:vi:19703536,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_T%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_2001%29,article_resolved_not_fact_checked
+P00286,Nguyễn Văn Việt,Person,Cầu thủ,P00286,wp:vi:19775865,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Vi%E1%BB%87t_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1989%29,article_resolved_not_fact_checked
+P00287,Nguyễn Văn Việt,Person,Cầu thủ,P00287,wp:vi:19964995,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Vi%E1%BB%87t_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_2002%29,article_resolved_not_fact_checked
+P00288,Nguyễn Văn Vĩ,Person,Cầu thủ,P00288,wp:vi:19687442,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_V%C4%A9,article_resolved_not_fact_checked
+P00289,Nguyễn Văn Đạt,Person,Cầu thủ,P00289,wp:vi:19951602,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_%C4%90%E1%BA%A1t_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00290,Nguyễn Văn Đức,Person,Cầu thủ,P00290,wp:vi:19979960,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_%C4%90%E1%BB%A9c_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00291,Nguyễn Vũ Phong,Person,Cầu thủ,P00291,wp:vi:105508,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C5%A9_Phong,article_resolved_not_fact_checked
+P00292,Nguyễn Xuân Bắc,Person,Cầu thủ,P00292,wp:vi:19968234,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Xu%C3%A2n_B%E1%BA%AFc_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00293,Nguyễn Xuân Hùng,Person,Cầu thủ,P00293,wp:vi:3403332,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Xu%C3%A2n_H%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1991%29,article_resolved_not_fact_checked
+P00294,Nguyễn Xuân Luân,Person,Cầu thủ,P00294,wp:vi:19478870,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Xu%C3%A2n_Lu%C3%A2n,article_resolved_not_fact_checked
+P00295,Nguyễn Xuân Nam,Person,Cầu thủ,P00295,wp:vi:3254500,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Xu%C3%A2n_Nam,article_resolved_not_fact_checked
+P00296,Rafaelson,Person,Cầu thủ,P00296,wp:vi:18109329,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Xu%C3%A2n_Son,article_resolved_not_fact_checked
+P00297,Nguyễn Xuân Thành,Person,Cầu thủ,P00297,wp:vi:3257048,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Xu%C3%A2n_Th%C3%A0nh,article_resolved_not_fact_checked
+P00298,Nguyễn Đình Bảo,Person,Cầu thủ,P00298,wp:vi:19605180,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%C3%ACnh_B%E1%BA%A3o,article_resolved_not_fact_checked
+P00299,Nguyễn Đình Bắc,Person,Cầu thủ,P00299,wp:vi:19837239,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%C3%ACnh_B%E1%BA%AFc,article_resolved_not_fact_checked
+P00300,Nguyễn Đình Mạnh,Person,Cầu thủ,P00300,wp:vi:19426869,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%C3%ACnh_M%E1%BA%A1nh,article_resolved_not_fact_checked
+P00301,Nguyễn Đình Triệu,Person,Cầu thủ,P00301,wp:vi:19716063,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%C3%ACnh_Tri%E1%BB%87u,article_resolved_not_fact_checked
+P00302,Nguyễn Đăng Dương,Person,Cầu thủ,P00302,wp:vi:20013211,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%C4%83ng_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00303,Nguyễn Đại Đồng,Person,Cầu thủ,P00303,wp:vi:3437325,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BA%A1i_%C4%90%E1%BB%93ng,article_resolved_not_fact_checked
+P00304,Nguyễn Đức Anh,Person,Cầu thủ,P00304,wp:vi:19972933,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Anh,article_resolved_not_fact_checked
+P00305,Nguyễn Đức Anh Quốc,Person,Cầu thủ,P00305,wp:vi:19798718,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Anh_Qu%E1%BB%91c,article_resolved_not_fact_checked
+P00306,Nguyễn Đức Chiến,Person,Cầu thủ,P00306,wp:vi:14761157,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Chi%E1%BA%BFn,article_resolved_not_fact_checked
+P00307,Nguyễn Đức Phú,Person,Cầu thủ,P00307,wp:vi:19803030,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Ph%C3%BA,article_resolved_not_fact_checked
+P00309,Nguyễn Đức Việt,Person,Cầu thủ,P00309,wp:vi:19953842,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Vi%E1%BB%87t_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00310,Ngân Văn Đại,Person,Cầu thủ,P00310,wp:vi:11762974,https://vi.wikipedia.org/wiki/Ng%C3%A2n_V%C4%83n_%C4%90%E1%BA%A1i,article_resolved_not_fact_checked
+P00311,Ngô Anh Vũ,Person,Cầu thủ,P00311,wp:vi:19732059,https://vi.wikipedia.org/wiki/Ng%C3%B4_Anh_V%C5%A9,article_resolved_not_fact_checked
+P00312,Ngô Hoàng Quân,Person,Cầu thủ,P00312,wp:vi:19709669,https://vi.wikipedia.org/wiki/Ng%C3%B4_Ho%C3%A0ng_Qu%C3%A2n,article_resolved_not_fact_checked
+P00313,Ngô Hoàng Thịnh,Person,Cầu thủ,P00313,wp:vi:2043736,https://vi.wikipedia.org/wiki/Ng%C3%B4_Ho%C3%A0ng_Th%E1%BB%8Bnh,article_resolved_not_fact_checked
+P00314,Ngô Tùng Quốc,Person,Cầu thủ,P00314,wp:vi:14369401,https://vi.wikipedia.org/wiki/Ng%C3%B4_T%C3%B9ng_Qu%E1%BB%91c,article_resolved_not_fact_checked
+P00315,Ngô Xuân Sơn,Person,Cầu thủ,P00315,wp:vi:19779550,https://vi.wikipedia.org/wiki/Ng%C3%B4_Xu%C3%A2n_S%C6%A1n,article_resolved_not_fact_checked
+P00316,Ngô Đăng Khoa,Person,Cầu thủ,P00316,wp:vi:19970346,https://vi.wikipedia.org/wiki/Ng%C3%B4_%C4%90%C4%83ng_Khoa,article_resolved_not_fact_checked
+P00317,Nhâm Mạnh Dũng,Person,Cầu thủ,P00317,wp:vi:19720048,https://vi.wikipedia.org/wiki/Nh%C3%A2m_M%E1%BA%A1nh_D%C5%A9ng,article_resolved_not_fact_checked
+P00318,Michael Olaha,Person,Cầu thủ,P00318,wp:vi:19751444,https://vi.wikipedia.org/wiki/Olaha_M%E1%BA%A1nh_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+P00319,Phan Bá Quyền,Person,Cầu thủ,P00319,wp:vi:20043445,https://vi.wikipedia.org/wiki/Phan_B%C3%A1_Quy%E1%BB%81n,article_resolved_not_fact_checked
+P00320,Phan Du Học,Person,Cầu thủ,P00320,wp:vi:20016470,https://vi.wikipedia.org/wiki/Phan_Du_H%E1%BB%8Dc,article_resolved_not_fact_checked
+P00321,Phan Thanh Giang,Person,Cầu thủ,P00321,wp:vi:19803132,https://vi.wikipedia.org/wiki/Phan_Thanh_Giang,article_resolved_not_fact_checked
+P00322,Phan Thanh Hưng,Person,Cầu thủ,P00322,wp:vi:1469801,https://vi.wikipedia.org/wiki/Phan_Thanh_H%C6%B0ng,article_resolved_not_fact_checked
+P00323,Phan Thanh Hậu,Person,Cầu thủ,P00323,wp:vi:12317649,https://vi.wikipedia.org/wiki/Phan_Thanh_H%E1%BA%ADu,article_resolved_not_fact_checked
+P00324,Phan Tuấn Tài,Person,Cầu thủ,P00324,wp:vi:19724969,https://vi.wikipedia.org/wiki/Phan_Tu%E1%BA%A5n_T%C3%A0i,article_resolved_not_fact_checked
+P00325,Phan Văn Hiếu,Person,Cầu thủ,P00325,wp:vi:19543065,https://vi.wikipedia.org/wiki/Phan_V%C4%83n_Hi%E1%BA%BFu,article_resolved_not_fact_checked
+P00326,Phan Văn Long,Person,Cầu thủ,P00326,wp:vi:14372610,https://vi.wikipedia.org/wiki/Phan_V%C4%83n_Long,article_resolved_not_fact_checked
+P00327,Phan Văn Đức,Person,Cầu thủ,P00327,wp:vi:11867406,https://vi.wikipedia.org/wiki/Phan_V%C4%83n_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+P00328,Phan Đình Vũ Hải,Person,Cầu thủ,P00328,wp:vi:19127374,https://vi.wikipedia.org/wiki/Phan_%C4%90%C3%ACnh_V%C5%A9_H%E1%BA%A3i,article_resolved_not_fact_checked
+P00329,Phí Minh Long,Person,Cầu thủ,P00329,wp:vi:3340442,https://vi.wikipedia.org/wiki/Ph%C3%AD_Minh_Long,article_resolved_not_fact_checked
+P00330,Phùng Công Minh,Person,Cầu thủ,P00330,wp:vi:19803085,https://vi.wikipedia.org/wiki/Ph%C3%B9ng_C%C3%B4ng_Minh,article_resolved_not_fact_checked
+P00331,Phùng Văn Nhiên,Person,Cầu thủ,P00331,wp:vi:15403452,https://vi.wikipedia.org/wiki/Ph%C3%B9ng_V%C4%83n_Nhi%C3%AAn,article_resolved_not_fact_checked
+P00332,Phạm Gia Hưng,Person,Cầu thủ,P00332,wp:vi:19991528,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Gia_H%C6%B0ng,article_resolved_not_fact_checked
+P00333,Phạm Hoàng Lâm,Person,Cầu thủ,P00333,wp:vi:3281906,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Ho%C3%A0ng_L%C3%A2m,article_resolved_not_fact_checked
+P00334,Phạm Hùng Dũng,Person,Cầu thủ,P00334,wp:vi:19803037,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_H%C3%B9ng_D%C5%A9ng,article_resolved_not_fact_checked
+P00335,Phạm Hải Nam,Person,Cầu thủ,P00335,wp:vi:19803279,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_H%E1%BA%A3i_Nam,article_resolved_not_fact_checked
+P00336,Phạm Lý Đức,Person,Cầu thủ,P00336,wp:vi:19966337,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_L%C3%BD_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+P00337,Phạm Minh Phúc,Person,Cầu thủ,P00337,wp:vi:19968221,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Minh_Ph%C3%BAc,article_resolved_not_fact_checked
+P00338,Phạm Mạnh Hùng,Person,Cầu thủ,P00338,wp:vi:3228531,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_M%E1%BA%A1nh_H%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00339,Phạm Nguyên Sa,Person,Cầu thủ,P00339,wp:vi:19477905,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Nguy%C3%AAn_Sa,article_resolved_not_fact_checked
+P00340,Phạm Thế Nhật,Person,Cầu thủ,P00340,wp:vi:19759803,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Th%E1%BA%BF_Nh%E1%BA%ADt,article_resolved_not_fact_checked
+P00341,Phạm Tuấn Hải,Person,Cầu thủ,P00341,wp:vi:19654278,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Tu%E1%BA%A5n_H%E1%BA%A3i_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00342,Phạm Văn Cường,Person,Cầu thủ,P00342,wp:vi:12023947,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_V%C4%83n_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00343,Phạm Văn Luân,Person,Cầu thủ,P00343,wp:vi:19717584,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_V%C4%83n_Lu%C3%A2n,article_resolved_not_fact_checked
+P00344,Phạm Văn Phong,Person,Cầu thủ,P00344,wp:vi:13491457,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_V%C4%83n_Phong,article_resolved_not_fact_checked
+P00346,Phạm Văn Thành,Person,Cầu thủ,P00346,wp:vi:19785610,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_V%C4%83n_Th%C3%A0nh,article_resolved_not_fact_checked
+P00347,Phạm Văn Tiến,Person,Cầu thủ,P00347,wp:vi:3228527,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_V%C4%83n_Ti%E1%BA%BFn,article_resolved_not_fact_checked
+P00348,Phạm Xuân Mạnh,Person,Cầu thủ,P00348,wp:vi:12023576,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Xu%C3%A2n_M%E1%BA%A1nh,article_resolved_not_fact_checked
+P00349,Phạm Đình Duy,Person,Cầu thủ,P00349,wp:vi:19755596,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_%C4%90%C3%ACnh_Duy,article_resolved_not_fact_checked
+P00350,Phạm Đình Hải,Person,Cầu thủ,P00350,wp:vi:20040771,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_%C4%90%C3%ACnh_H%E1%BA%A3i,article_resolved_not_fact_checked
+P00351,Phạm Đức Huy,Person,Cầu thủ,P00351,wp:vi:11763184,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_%C4%90%E1%BB%A9c_Huy,article_resolved_not_fact_checked
+P00352,Quan Văn Chuẩn,Person,Cầu thủ,P00352,wp:vi:19724962,https://vi.wikipedia.org/wiki/Quan_V%C4%83n_Chu%E1%BA%A9n,article_resolved_not_fact_checked
+P00353,Quế Ngọc Hải,Person,Cầu thủ,P00353,wp:vi:3207973,https://vi.wikipedia.org/wiki/Qu%E1%BA%BF_Ng%E1%BB%8Dc_H%E1%BA%A3i,article_resolved_not_fact_checked
+P00354,Steven Đặng,Person,Cầu thủ,P00354,wp:vi:19812027,https://vi.wikipedia.org/wiki/Steven_%C4%90%E1%BA%B7ng,article_resolved_not_fact_checked
+P00355,Sầm Ngọc Đức,Person,Cầu thủ,P00355,wp:vi:12024243,https://vi.wikipedia.org/wiki/S%E1%BA%A7m_Ng%E1%BB%8Dc_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+P00357,Thái Bá Sang,Person,Cầu thủ,P00357,wp:vi:19522213,https://vi.wikipedia.org/wiki/Th%C3%A1i_B%C3%A1_Sang,article_resolved_not_fact_checked
+P00358,Thái Bá Đạt,Person,Cầu thủ,P00358,wp:vi:19849786,https://vi.wikipedia.org/wiki/Th%C3%A1i_B%C3%A1_%C4%90%E1%BA%A1t,article_resolved_not_fact_checked
+P00359,Thân Thành Tín,Person,Cầu thủ,P00359,wp:vi:19523644,https://vi.wikipedia.org/wiki/Th%C3%A2n_Th%C3%A0nh_T%C3%ADn,article_resolved_not_fact_checked
+P00360,Triệu Việt Hưng,Person,Cầu thủ,P00360,wp:vi:14755262,https://vi.wikipedia.org/wiki/Tri%E1%BB%87u_Vi%E1%BB%87t_H%C6%B0ng,article_resolved_not_fact_checked
+P00361,Trương Công Thao,Person,Cầu thủ,P00361,wp:vi:19803217,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_C%C3%B4ng_Th%E1%BA%A3o,article_resolved_not_fact_checked
+P00362,Trương Minh Quốc,Person,Cầu thủ,P00362,wp:vi:20028274,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Minh_Qu%E1%BB%91c,article_resolved_not_fact_checked
+P00363,Trương Tiến Anh,Person,Cầu thủ,P00363,wp:vi:19815527,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Ti%E1%BA%BFn_Anh,article_resolved_not_fact_checked
+P00364,Trương Văn Thiết,Person,Cầu thủ,P00364,wp:vi:19951601,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_V%C4%83n_Thi%E1%BA%BFt,article_resolved_not_fact_checked
+P00365,Trương Văn Thái Quý,Person,Cầu thủ,P00365,wp:vi:12023441,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_V%C4%83n_Th%C3%A1i_Qu%C3%BD,article_resolved_not_fact_checked
+P00366,Trần Anh Khoa,Person,Cầu thủ,P00366,wp:vi:3293329,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Anh_Khoa,article_resolved_not_fact_checked
+P00367,Trần Bảo Toàn,Person,Cầu thủ,P00367,wp:vi:19657565,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_B%E1%BA%A3o_To%C3%A0n,article_resolved_not_fact_checked
+P00368,Trần Bửu Ngọc,Person,Cầu thủ,P00368,wp:vi:1699784,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_B%E1%BB%ADu_Ng%E1%BB%8Dc,article_resolved_not_fact_checked
+P00370,Trần Công Minh,Person,Cầu thủ,P00370,wp:vi:60318,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_C%C3%B4ng_Minh,article_resolved_not_fact_checked
+P00371,Trần Công Minh,Person,Cầu thủ,P00371,wp:vi:3655741,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_C%C3%B4ng_Minh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1999%29,article_resolved_not_fact_checked
+P00372,Trần Duy Khánh,Person,Cầu thủ,P00372,wp:vi:19761352,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Duy_Kh%C3%A1nh,article_resolved_not_fact_checked
+P00373,Trần Gia Bảo,Person,Cầu thủ,P00373,wp:vi:19936890,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Gia_B%E1%BA%A3o,article_resolved_not_fact_checked
+P00374,Trần Hoàng Phúc,Person,Cầu thủ,P00374,wp:vi:20023505,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Ho%C3%A0ng_Ph%C3%BAc,article_resolved_not_fact_checked
+P00375,Trần Hữu Đông Triều,Person,Cầu thủ,P00375,wp:vi:3185647,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_H%E1%BB%AFu_%C4%90%C3%B4ng_Tri%E1%BB%81u,article_resolved_not_fact_checked
+P00376,Trần Liêm Điều,Person,Cầu thủ,P00376,wp:vi:19704641,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Li%C3%AAm_%C4%90i%E1%BB%81u,article_resolved_not_fact_checked
+P00378,Trần Minh Quang,Person,Cầu thủ,P00378,wp:vi:461055,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Minh_Quang,article_resolved_not_fact_checked
+P00379,Trần Minh Toàn,Person,Cầu thủ,P00379,wp:vi:19893778,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Minh_To%C3%A0n,article_resolved_not_fact_checked
+P00380,Trần Minh Vương,Person,Cầu thủ,P00380,wp:vi:2463269,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Minh_V%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00381,Trần Mạnh Cường,Person,Cầu thủ,P00381,wp:vi:19332572,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_M%E1%BA%A1nh_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00383,Trần Mạnh Hùng,Person,Cầu thủ,P00383,wp:vi:19326979,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_M%E1%BA%A1nh_H%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00384,Trần Nam Hải,Person,Cầu thủ,P00384,wp:vi:19813079,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Nam_H%E1%BA%A3i,article_resolved_not_fact_checked
+P00385,Trần Nguyên Mạnh,Person,Cầu thủ,P00385,wp:vi:1809272,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Nguy%C3%AAn_M%E1%BA%A1nh,article_resolved_not_fact_checked
+P00386,Trần Ngọc Sơn,Person,Cầu thủ,P00386,wp:vi:19779551,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Ng%E1%BB%8Dc_S%C6%A1n,article_resolved_not_fact_checked
+P00387,Trần Ngọc Sơn,Person,Cầu thủ,P00387,wp:vi:19868272,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Ng%E1%BB%8Dc_S%C6%A1n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_2003%29,article_resolved_not_fact_checked
+P00388,Trần Phi Sơn,Person,Cầu thủ,P00388,wp:vi:2338369,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Phi_S%C6%A1n,article_resolved_not_fact_checked
+P00389,Trần Phước Thọ,Person,Cầu thủ,P00389,wp:vi:3375542,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Ph%C6%B0%E1%BB%9Bc_Th%E1%BB%8D,article_resolved_not_fact_checked
+P00390,Trần Phạm Bảo Tuấn,Person,Cầu thủ,P00390,wp:vi:19711185,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Ph%E1%BA%A1m_B%E1%BA%A3o_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00391,Trần Quang Thịnh,Person,Cầu thủ,P00391,wp:vi:19705425,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Quang_Th%E1%BB%8Bnh,article_resolved_not_fact_checked
+P00392,Trần Thanh Sơn,Person,Cầu thủ,P00392,wp:vi:14761163,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Thanh_S%C6%A1n,article_resolved_not_fact_checked
+P00393,Trần Thành,Person,Cầu thủ,P00393,wp:vi:15121006,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%C3%A0nh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00394,Trần Thành Trung,Person,Cầu thủ,P00394,wp:vi:19942828,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%C3%A0nh_Trung,article_resolved_not_fact_checked
+P00395,Trần Trung Kiên,Person,Cầu thủ,P00395,wp:vi:19900418,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Trung_Ki%C3%AAn,article_resolved_not_fact_checked
+P00396,Trần Trường Giang,Person,Cầu thủ,P00396,wp:vi:319131,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Tr%C6%B0%E1%BB%9Dng_Giang,article_resolved_not_fact_checked
+P00397,Trần Văn Bun,Person,Cầu thủ,P00397,wp:vi:19711183,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_Bun,article_resolved_not_fact_checked
+P00398,Trần Văn Công,Person,Cầu thủ,P00398,wp:vi:19718120,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_C%C3%B4ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00399,Trần Văn Kiên,Person,Cầu thủ,P00399,wp:vi:13504595,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_Ki%C3%AAn,article_resolved_not_fact_checked
+P00401,Trần Văn Trung,Person,Cầu thủ,P00401,wp:vi:19813481,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_Trung_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00402,Trần Văn Đạt,Person,Cầu thủ,P00402,wp:vi:19790336,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_%C4%90%E1%BA%A1t,article_resolved_not_fact_checked
+P00403,Trần Đình Hoàng,Person,Cầu thủ,P00403,wp:vi:12024242,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00404,Trần Đình Khương,Person,Cầu thủ,P00404,wp:vi:12024299,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_Kh%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00405,Trần Đình Minh Hoàng,Person,Cầu thủ,P00405,wp:vi:3281900,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_Minh_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00406,Trần Đình Tiến,Person,Cầu thủ,P00406,wp:vi:19977085,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_Ti%E1%BA%BFn,article_resolved_not_fact_checked
+P00407,Trần Đình Trọng,Person,Cầu thủ,P00407,wp:vi:3701763,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_Tr%E1%BB%8Dng,article_resolved_not_fact_checked
+P00408,Trần Đình Đồng,Person,Cầu thủ,P00408,wp:vi:789096,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_%C4%90%E1%BB%93ng,article_resolved_not_fact_checked
+P00410,Trần Đức Dương,Person,Cầu thủ,P00410,wp:vi:19803086,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%E1%BB%A9c_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00411,Trần Đức Nam,Person,Cầu thủ,P00411,wp:vi:19475824,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%E1%BB%A9c_Nam,article_resolved_not_fact_checked
+P00412,Trần Đức Trung,Person,Cầu thủ,P00412,wp:vi:19475826,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%E1%BB%A9c_Trung,article_resolved_not_fact_checked
+P00413,Trịnh Hoa Hùng,Person,Cầu thủ,P00413,wp:vi:19799673,https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_Hoa_H%C3%B9ng,article_resolved_not_fact_checked
+P00414,Trịnh Quang Vinh,Person,Cầu thủ,P00414,wp:vi:402167,https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_Quang_Vinh,article_resolved_not_fact_checked
+P00416,Trịnh Văn Lợi,Person,Cầu thủ,P00416,wp:vi:19479784,https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_V%C4%83n_L%E1%BB%A3i,article_resolved_not_fact_checked
+P00417,Trịnh Xuân Hoàng,Person,Cầu thủ,P00417,wp:vi:19816575,https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_Xu%C3%A2n_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00418,Tyler Crawford,Person,Cầu thủ,P00418,wp:vi:20026901,https://vi.wikipedia.org/wiki/Tyler_Crawford,article_resolved_not_fact_checked
+P00419,Tí Bồ (Nguyễn Văn Thành),Person,Cầu thủ,P00419,wp:vi:1269129,https://vi.wikipedia.org/wiki/T%C3%AD_B%E1%BB%93,article_resolved_not_fact_checked
+P00420,Tô Văn Vũ,Person,Cầu thủ,P00420,wp:vi:14821161,https://vi.wikipedia.org/wiki/T%C3%B4_V%C4%83n_V%C5%A9,article_resolved_not_fact_checked
+P00421,Tô Vĩnh Lợi,Person,Cầu thủ,P00421,wp:vi:3214438,https://vi.wikipedia.org/wiki/T%C3%B4_V%C4%A9nh_L%E1%BB%A3i,article_resolved_not_fact_checked
+P00422,Tống Anh Tỷ,Person,Cầu thủ,P00422,wp:vi:19535280,https://vi.wikipedia.org/wiki/T%E1%BB%91ng_Anh_T%E1%BB%B7,article_resolved_not_fact_checked
+P00423,Tống Đức An,Person,Cầu thủ,P00423,wp:vi:19326977,https://vi.wikipedia.org/wiki/T%E1%BB%91ng_%C4%90%E1%BB%A9c_An,article_resolved_not_fact_checked
+P00424,Từ Như Hiển,Person,Cầu thủ,P00424,wp:vi:19988992,https://vi.wikipedia.org/wiki/T%E1%BB%AB_Nh%C6%B0_Hi%E1%BB%83n,article_resolved_not_fact_checked
+P00425,Võ Anh Quân,Person,Cầu thủ,P00425,wp:vi:19968249,https://vi.wikipedia.org/wiki/V%C3%B5_Anh_Qu%C3%A2n,article_resolved_not_fact_checked
+P00426,Võ Hoàng Minh Khoa,Person,Cầu thủ,P00426,wp:vi:19892783,https://vi.wikipedia.org/wiki/V%C3%B5_Ho%C3%A0ng_Minh_Khoa,article_resolved_not_fact_checked
+P00427,Võ Hoàng Quảng,Person,Cầu thủ,P00427,wp:vi:3624842,https://vi.wikipedia.org/wiki/V%C3%B5_Ho%C3%A0ng_Qu%E1%BA%A3ng,article_resolved_not_fact_checked
+P00428,Võ Huy Toàn,Person,Cầu thủ,P00428,wp:vi:3195561,https://vi.wikipedia.org/wiki/V%C3%B5_Huy_To%C3%A0n,article_resolved_not_fact_checked
+P00429,Võ Lý,Person,Cầu thủ,P00429,wp:vi:19536629,https://vi.wikipedia.org/wiki/V%C3%B5_L%C3%BD,article_resolved_not_fact_checked
+P00430,Võ Minh Trọng,Person,Cầu thủ,P00430,wp:vi:19803027,https://vi.wikipedia.org/wiki/V%C3%B5_Minh_Tr%E1%BB%8Dng,article_resolved_not_fact_checked
+P00431,Võ Nguyên Hoàng,Person,Cầu thủ,P00431,wp:vi:19708355,https://vi.wikipedia.org/wiki/V%C3%B5_Nguy%C3%AAn_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00432,Võ Ngọc Toàn,Person,Cầu thủ,P00432,wp:vi:19779619,https://vi.wikipedia.org/wiki/V%C3%B5_Ng%E1%BB%8Dc_To%C3%A0n,article_resolved_not_fact_checked
+P00434,Võ Văn Hạnh,Person,Cầu thủ,P00434,wp:vi:3282441,https://vi.wikipedia.org/wiki/V%C3%B5_V%C4%83n_H%E1%BA%A1nh,article_resolved_not_fact_checked
+P00435,Võ Út Cường,Person,Cầu thủ,P00435,wp:vi:19713767,https://vi.wikipedia.org/wiki/V%C3%B5_%C3%9At_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00436,Võ Đức Bảo,Person,Cầu thủ,P00436,wp:vi:19711186,https://vi.wikipedia.org/wiki/V%C3%B5_%C4%90%E1%BB%A9c_B%E1%BA%A3o,article_resolved_not_fact_checked
+P00438,Vũ Anh Tuấn,Person,Cầu thủ,P00438,wp:vi:18528231,https://vi.wikipedia.org/wiki/V%C5%A9_Anh_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00439,Vũ Công Tuyền,Person,Cầu thủ,P00439,wp:vi:19735328,https://vi.wikipedia.org/wiki/V%C5%A9_C%C3%B4ng_Tuy%E1%BB%81n,article_resolved_not_fact_checked
+P00440,Vũ Hồng Quân,Person,Cầu thủ,P00440,wp:vi:19736065,https://vi.wikipedia.org/wiki/V%C5%A9_H%E1%BB%93ng_Qu%C3%A2n,article_resolved_not_fact_checked
+P00441,Vũ Hữu Quý,Person,Cầu thủ,P00441,wp:vi:19799613,https://vi.wikipedia.org/wiki/V%C5%A9_H%E1%BB%AFu_Qu%C3%BD,article_resolved_not_fact_checked
+P00442,Vũ Minh Hiếu,Person,Cầu thủ,P00442,wp:vi:3284774,https://vi.wikipedia.org/wiki/V%C5%A9_Minh_Hi%E1%BA%BFu,article_resolved_not_fact_checked
+P00443,Vũ Minh Tuấn,Person,Cầu thủ,P00443,wp:vi:2444201,https://vi.wikipedia.org/wiki/V%C5%A9_Minh_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00444,Vũ Ngọc Thịnh,Person,Cầu thủ,P00444,wp:vi:12023908,https://vi.wikipedia.org/wiki/V%C5%A9_Ng%E1%BB%8Dc_Th%E1%BB%8Bnh,article_resolved_not_fact_checked
+P00445,Vũ Quang Nam,Person,Cầu thủ,P00445,wp:vi:19477956,https://vi.wikipedia.org/wiki/V%C5%A9_Quang_Nam,article_resolved_not_fact_checked
+P00446,Vũ Thành Vinh,Person,Cầu thủ,P00446,wp:vi:19979961,https://vi.wikipedia.org/wiki/V%C5%A9_Th%C3%A0nh_Vinh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00447,Vũ Thế Vương,Person,Cầu thủ,P00447,wp:vi:15144768,https://vi.wikipedia.org/wiki/V%C5%A9_Th%E1%BA%BF_V%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+P00448,Vũ Tiến Long,Person,Cầu thủ,P00448,wp:vi:19725407,https://vi.wikipedia.org/wiki/V%C5%A9_Ti%E1%BA%BFn_Long,article_resolved_not_fact_checked
+P00449,Vũ Tuyên Quang,Person,Cầu thủ,P00449,wp:vi:19709841,https://vi.wikipedia.org/wiki/V%C5%A9_Tuy%C3%AAn_Quang,article_resolved_not_fact_checked
+P00450,Vũ Viết Triều,Person,Cầu thủ,P00450,wp:vi:19808527,https://vi.wikipedia.org/wiki/V%C5%A9_Vi%E1%BA%BFt_Tri%E1%BB%81u,article_resolved_not_fact_checked
+P00451,Vũ Văn Quyết,Person,Cầu thủ,P00451,wp:vi:19709686,https://vi.wikipedia.org/wiki/V%C5%A9_V%C4%83n_Quy%E1%BA%BFt,article_resolved_not_fact_checked
+P00452,Vũ Văn Thanh,Person,Cầu thủ,P00452,wp:vi:3568168,https://vi.wikipedia.org/wiki/V%C5%A9_V%C4%83n_Thanh,article_resolved_not_fact_checked
+P00453,Vũ Xuân Cường,Person,Cầu thủ,P00453,wp:vi:3705935,https://vi.wikipedia.org/wiki/V%C5%A9_Xu%C3%A2n_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+P00454,Vũ Đình Hai,Person,Cầu thủ,P00454,wp:vi:20043452,https://vi.wikipedia.org/wiki/V%C5%A9_%C4%90%C3%ACnh_Hai,article_resolved_not_fact_checked
+P00455,Vương Quốc Trung,Person,Cầu thủ,P00455,wp:vi:19480262,https://vi.wikipedia.org/wiki/V%C6%B0%C6%A1ng_Qu%E1%BB%91c_Trung,article_resolved_not_fact_checked
+P00456,Williams Minh Hoàng,Person,Cầu thủ,P00456,wp:vi:19964155,https://vi.wikipedia.org/wiki/Williams_Minh_Ho%C3%A0ng,article_resolved_not_fact_checked
+P00457,Y Eli Niê,Person,Cầu thủ,P00457,wp:vi:16247040,https://vi.wikipedia.org/wiki/Y_Eli_Ni%C3%AA,article_resolved_not_fact_checked
+P00458,Zan Hoyt Le Cao Nguyen,Person,Cầu thủ,P00458,wp:vi:19990230,https://vi.wikipedia.org/wiki/Zan_Nguyen,article_resolved_not_fact_checked
+P00459,Âu Văn Hoàn,Person,Cầu thủ,P00459,wp:vi:2043739,https://vi.wikipedia.org/wiki/%C3%82u_V%C4%83n_Ho%C3%A0n,article_resolved_not_fact_checked
+P00460,Mykola Lytovka,Person,Cầu thủ,P00460,wp:vi:357894,https://vi.wikipedia.org/wiki/%C4%90inh_Ho%C3%A0ng_La,article_resolved_not_fact_checked
+P00461,Maxwell Eyerakpo,Person,Cầu thủ,P00461,wp:vi:388228,https://vi.wikipedia.org/wiki/%C4%90inh_Ho%C3%A0ng_Max,article_resolved_not_fact_checked
+P00462,Đinh Quang Kiệt,Person,Cầu thủ,P00462,wp:vi:20013146,https://vi.wikipedia.org/wiki/%C4%90inh_Quang_Ki%E1%BB%87t,article_resolved_not_fact_checked
+P00463,Đinh Thanh Bình,Person,Cầu thủ,P00463,wp:vi:14762430,https://vi.wikipedia.org/wiki/%C4%90inh_Thanh_B%C3%ACnh,article_resolved_not_fact_checked
+P00464,Đinh Thanh Trung,Person,Cầu thủ,P00464,wp:vi:3710897,https://vi.wikipedia.org/wiki/%C4%90inh_Thanh_Trung,article_resolved_not_fact_checked
+P00465,Đinh Tiến Thành,Person,Cầu thủ,P00465,wp:vi:1060591,https://vi.wikipedia.org/wiki/%C4%90inh_Ti%E1%BA%BFn_Th%C3%A0nh,article_resolved_not_fact_checked
+P00466,Đinh Viết Tú,Person,Cầu thủ,P00466,wp:vi:15125266,https://vi.wikipedia.org/wiki/%C4%90inh_Vi%E1%BA%BFt_T%C3%BA,article_resolved_not_fact_checked
+P00467,Đinh Văn Trường,Person,Cầu thủ,P00467,wp:vi:15200395,https://vi.wikipedia.org/wiki/%C4%90inh_V%C4%83n_Tr%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00468,Đinh Xuân Việt,Person,Cầu thủ,P00468,wp:vi:19854751,https://vi.wikipedia.org/wiki/%C4%90inh_Xu%C3%A2n_Vi%E1%BB%87t,article_resolved_not_fact_checked
+P00469,Đoàn Anh Việt,Person,Cầu thủ,P00469,wp:vi:19748515,https://vi.wikipedia.org/wiki/%C4%90o%C3%A0n_Anh_Vi%E1%BB%87t,article_resolved_not_fact_checked
+P00470,Đoàn Hải Quân,Person,Cầu thủ,P00470,wp:vi:19807477,https://vi.wikipedia.org/wiki/%C4%90o%C3%A0n_H%E1%BA%A3i_Qu%C3%A2n,article_resolved_not_fact_checked
+P00471,Đoàn Thanh Trường,Person,Cầu thủ,P00471,wp:vi:19426875,https://vi.wikipedia.org/wiki/%C4%90o%C3%A0n_Thanh_Tr%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00472,Đoàn Việt Cường,Person,Cầu thủ,P00472,wp:vi:80098,https://vi.wikipedia.org/wiki/%C4%90o%C3%A0n_Vi%E1%BB%87t_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+P00473,Đoàn Văn Hậu,Person,Cầu thủ,P00473,wp:vi:3696373,https://vi.wikipedia.org/wiki/%C4%90o%C3%A0n_V%C4%83n_H%E1%BA%ADu,article_resolved_not_fact_checked
+P00474,Đàm Tiến Dũng,Person,Cầu thủ,P00474,wp:vi:19817392,https://vi.wikipedia.org/wiki/%C4%90%C3%A0m_Ti%E1%BA%BFn_D%C5%A9ng,article_resolved_not_fact_checked
+P00475,Đào Duy Khánh,Person,Cầu thủ,P00475,wp:vi:19803234,https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_Duy_Kh%C3%A1nh,article_resolved_not_fact_checked
+P00476,Đào Nhật Minh,Person,Cầu thủ,P00476,wp:vi:19718116,https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_Nh%E1%BA%ADt_Minh,article_resolved_not_fact_checked
+P00477,Đào Văn Nam,Person,Cầu thủ,P00477,wp:vi:19479716,https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_V%C4%83n_Nam,article_resolved_not_fact_checked
+P00478,Đậu Quang Hưng,Person,Cầu thủ,P00478,wp:vi:20041466,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%ADu_Quang_H%C6%B0ng,article_resolved_not_fact_checked
+P00479,Đậu Văn Toàn,Person,Cầu thủ,P00479,wp:vi:14710569,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%ADu_V%C4%83n_To%C3%A0n,article_resolved_not_fact_checked
+P00480,Đặng Anh Tuấn,Person,Cầu thủ,P00480,wp:vi:3664239,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Anh_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00481,Đặng Khánh Lâm,Person,Cầu thủ,P00481,wp:vi:402434,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Kh%C3%A1nh_L%C3%A2m,article_resolved_not_fact_checked
+P00482,Đặng Ngọc Tuấn,Person,Cầu thủ,P00482,wp:vi:12023231,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Ng%E1%BB%8Dc_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+P00483,Trần Phương Nam,Person,Cầu thủ,P00483,wp:vi:11629119,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Ph%C6%B0%C6%A1ng_Nam,article_resolved_not_fact_checked
+P00484,Đặng Quang Huy,Person,Cầu thủ,P00484,wp:vi:19478679,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Quang_Huy,article_resolved_not_fact_checked
+P00485,Đặng Tuấn Hưng,Person,Cầu thủ,P00485,wp:vi:19738514,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Tu%E1%BA%A5n_H%C6%B0ng,article_resolved_not_fact_checked
+P00486,Đặng Văn Lâm,Person,Cầu thủ,P00486,wp:vi:2261061,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_V%C4%83n_L%C3%A2m,article_resolved_not_fact_checked
+P00487,Đặng Văn Lắm,Person,Cầu thủ,P00487,wp:vi:20043450,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_V%C4%83n_L%E1%BA%AFm,article_resolved_not_fact_checked
+P00488,Đặng Văn Robert,Person,Cầu thủ,P00488,wp:vi:3526152,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_V%C4%83n_Robert,article_resolved_not_fact_checked
+P00490,Đặng Văn Trâm,Person,Cầu thủ,P00490,wp:vi:19957999,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_V%C4%83n_Tr%C3%A2m,article_resolved_not_fact_checked
+P00491,Đặng Văn Tới,Person,Cầu thủ,P00491,wp:vi:14671503,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_V%C4%83n_T%E1%BB%9Bi,article_resolved_not_fact_checked
+P00492,Đồng Huy Thái,Person,Cầu thủ,P00492,wp:vi:19803083,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93ng_Huy_Th%C3%A1i,article_resolved_not_fact_checked
+P00494,Đỗ Duy Mạnh,Person,Cầu thủ,P00494,wp:vi:3257044,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_Duy_M%E1%BA%A1nh,article_resolved_not_fact_checked
+P00495,Hêndrio,Person,Cầu thủ,P00495,wp:vi:19567531,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_Ho%C3%A0ng_H%C3%AAn,article_resolved_not_fact_checked
+P00496,Đỗ Hùng Dũng,Person,Cầu thủ,P00496,wp:vi:3703741,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_H%C3%B9ng_D%C5%A9ng,article_resolved_not_fact_checked
+P00497,Đỗ Khải,Person,Cầu thủ,P00497,wp:vi:1566400,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_Kh%E1%BA%A3i,article_resolved_not_fact_checked
+P00498,Đỗ Sỹ Huy,Person,Cầu thủ,P00498,wp:vi:19761844,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_S%E1%BB%B9_Huy,article_resolved_not_fact_checked
+P00499,Đỗ Thanh Thịnh,Person,Cầu thủ,P00499,wp:vi:14761154,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_Thanh_Th%E1%BB%8Bnh,article_resolved_not_fact_checked
+P00500,Đỗ Thành Tôn,Person,Cầu thủ,P00500,wp:vi:20028114,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_Th%C3%A0nh_T%C3%B4n,article_resolved_not_fact_checked
+P00501,Đỗ Văn Thuận,Person,Cầu thủ,P00501,wp:vi:12023791,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_V%C4%83n_Thu%E1%BA%ADn,article_resolved_not_fact_checked
+PHLV00002,Alfred Riedl,Person,Cầu thủ & Huấn luyện viên,PHLV00002,wp:vi:62465,https://vi.wikipedia.org/wiki/Alfred_Riedl,article_resolved_not_fact_checked
+PHLV00003,Chu Đình Nghiêm,Person,Cầu thủ & Huấn luyện viên,PHLV00003,wp:vi:3350925,https://vi.wikipedia.org/wiki/Chu_%C4%90%C3%ACnh_Nghi%C3%AAm,article_resolved_not_fact_checked
+PHLV00004,Colin Murphy,Person,Cầu thủ & Huấn luyện viên,PHLV00004,wp:vi:19883908,https://vi.wikipedia.org/wiki/Colin_Murphy,article_resolved_not_fact_checked
+PHLV00005,Cristiano Roland,Person,Cầu thủ & Huấn luyện viên,PHLV00005,wp:vi:814261,https://vi.wikipedia.org/wiki/Cristiano_Roland,article_resolved_not_fact_checked
+PHLV00006,Dido,Person,Cầu thủ & Huấn luyện viên,PHLV00006,wp:vi:1000947,https://vi.wikipedia.org/wiki/Dido_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00007,Dương Hồng Sơn,Person,Cầu thủ & Huấn luyện viên,PHLV00007,wp:vi:315224,https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_H%E1%BB%93ng_S%C6%A1n,article_resolved_not_fact_checked
+PHLV00012,Henrique Calisto,Person,Cầu thủ & Huấn luyện viên,PHLV00012,wp:vi:104175,https://vi.wikipedia.org/wiki/Henrique_Calisto,article_resolved_not_fact_checked
+PHLV00013,Hoàng Anh Tuấn,Person,Cầu thủ & Huấn luyện viên,PHLV00013,wp:vi:1060502,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Anh_Tu%E1%BA%A5n_%28hu%E1%BA%A5n_luy%E1%BB%87n_vi%C3%AAn_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00014,Hoàng Thanh Tùng,Person,Cầu thủ & Huấn luyện viên,PHLV00014,wp:vi:3211092,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Thanh_T%C3%B9ng_%28hu%E1%BA%A5n_luy%E1%BB%87n_vi%C3%AAn_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00015,Hoàng Văn Bình,Person,Cầu thủ & Huấn luyện viên,PHLV00015,wp:vi:3277265,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%83n_B%C3%ACnh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00016,Hoàng Văn Phúc,Person,Cầu thủ & Huấn luyện viên,PHLV00016,wp:vi:1613882,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%83n_Ph%C3%BAc,article_resolved_not_fact_checked
+PHLV00017,Huỳnh Kesley Alves,Person,Cầu thủ & Huấn luyện viên,PHLV00017,wp:vi:422045,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Kesley_Alves,article_resolved_not_fact_checked
+PHLV00018,Huỳnh Quốc Anh,Person,Cầu thủ & Huấn luyện viên,PHLV00018,wp:vi:1469843,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Qu%E1%BB%91c_Anh,article_resolved_not_fact_checked
+PHLV00019,Hà Vương Ngầu Nại,Person,Cầu thủ & Huấn luyện viên,PHLV00019,wp:vi:1577706,https://vi.wikipedia.org/wiki/H%C3%A0_V%C6%B0%C6%A1ng_Ng%E1%BA%A7u_N%E1%BA%A1i,article_resolved_not_fact_checked
+PHLV00020,Hồ Văn Lợi,Person,Cầu thủ & Huấn luyện viên,PHLV00020,wp:vi:19598834,https://vi.wikipedia.org/wiki/H%E1%BB%93_V%C4%83n_L%E1%BB%A3i,article_resolved_not_fact_checked
+PHLV00021,Kiatisuk Senamuang,Person,Cầu thủ & Huấn luyện viên,PHLV00021,wp:vi:58112,https://vi.wikipedia.org/wiki/Kiatisuk_Senamuang,article_resolved_not_fact_checked
+PHLV00022,Kim Sang-sik,Person,Cầu thủ & Huấn luyện viên,PHLV00022,wp:vi:19866726,https://vi.wikipedia.org/wiki/Kim_Sang-sik,article_resolved_not_fact_checked
+PHLV00023,Lê Huỳnh Đức,Person,Cầu thủ & Huấn luyện viên,PHLV00023,wp:vi:38182,https://vi.wikipedia.org/wiki/L%C3%AA_Hu%E1%BB%B3nh_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+PHLV00024,Lê Quốc Vượng,Person,Cầu thủ & Huấn luyện viên,PHLV00024,wp:vi:19658377,https://vi.wikipedia.org/wiki/L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng,article_resolved_not_fact_checked
+PHLV00026,Lê Tấn Tài,Person,Cầu thủ & Huấn luyện viên,PHLV00026,wp:vi:210690,https://vi.wikipedia.org/wiki/L%C3%AA_T%E1%BA%A5n_T%C3%A0i,article_resolved_not_fact_checked
+PHLV00027,Lê Đức Tuấn,Person,Cầu thủ & Huấn luyện viên,PHLV00027,wp:vi:3216356,https://vi.wikipedia.org/wiki/L%C3%AA_%C4%90%E1%BB%A9c_Tu%E1%BA%A5n,article_resolved_not_fact_checked
+PHLV00029,Lưu Ngọc Mai,Person,Cầu thủ & Huấn luyện viên,PHLV00029,wp:vi:3289965,https://vi.wikipedia.org/wiki/L%C6%B0u_Ng%E1%BB%8Dc_Mai,article_resolved_not_fact_checked
+PHLV00030,Lưu Quốc Tân,Person,Cầu thủ & Huấn luyện viên,PHLV00030,wp:vi:3234255,https://vi.wikipedia.org/wiki/L%C6%B0u_Qu%E1%BB%91c_T%C3%A2n,article_resolved_not_fact_checked
+PHLV00031,Mai Tiến Thành,Person,Cầu thủ & Huấn luyện viên,PHLV00031,wp:vi:813918,https://vi.wikipedia.org/wiki/Mai_Ti%E1%BA%BFn_Th%C3%A0nh,article_resolved_not_fact_checked
+PHLV00032,Mai Đức Chung,Person,Cầu thủ & Huấn luyện viên,PHLV00032,wp:vi:89548,https://vi.wikipedia.org/wiki/Mai_%C4%90%E1%BB%A9c_Chung,article_resolved_not_fact_checked
+PHLV00034,Nguyễn Anh Đức,Person,Cầu thủ & Huấn luyện viên,PHLV00034,wp:vi:401310,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Anh_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+PHLV00035,Nguyễn Cao Cường,Person,Cầu thủ & Huấn luyện viên,PHLV00035,wp:vi:915673,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Cao_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+PHLV00036,Nguyễn Công Mạnh,Person,Cầu thủ & Huấn luyện viên,PHLV00036,wp:vi:19938904,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_M%E1%BA%A1nh,article_resolved_not_fact_checked
+PHLV00037,Nguyễn Huy Hoàng,Person,Cầu thủ & Huấn luyện viên,PHLV00037,wp:vi:80883,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Huy_Ho%C3%A0ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00038,Nguyễn Hồng Sơn,Person,Cầu thủ & Huấn luyện viên,PHLV00038,wp:vi:60282,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%93ng_S%C6%A1n,article_resolved_not_fact_checked
+PHLV00039,Nguyễn Hữu Thắng,Person,Cầu thủ & Huấn luyện viên,PHLV00039,wp:vi:522706,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1972%29,article_resolved_not_fact_checked
+PHLV00041,Nguyễn Liêm Thanh,Person,Cầu thủ & Huấn luyện viên,PHLV00041,wp:vi:1681839,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Li%C3%AAm_Thanh,article_resolved_not_fact_checked
+PHLV00042,Nguyễn Minh Phương,Person,Cầu thủ & Huấn luyện viên,PHLV00042,wp:vi:80296,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_Ph%C6%B0%C6%A1ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00045,Nguyễn Quang Hải,Person,Cầu thủ & Huấn luyện viên,PHLV00045,wp:vi:315113,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Quang_H%E1%BA%A3i_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1985%29,article_resolved_not_fact_checked
+PHLV00046,Nguyễn Thế Anh,Person,Cầu thủ & Huấn luyện viên,PHLV00046,wp:vi:982226,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BA%BF_Anh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1949%29,article_resolved_not_fact_checked
+PHLV00048,Nguyễn Trung Kiên,Person,Cầu thủ & Huấn luyện viên,PHLV00048,wp:vi:19956576,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Trung_Ki%C3%AAn_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00049,Nguyễn Việt Thắng,Person,Cầu thủ & Huấn luyện viên,PHLV00049,wp:vi:315116,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Vi%E1%BB%87t_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00050,Nguyễn Văn Biển,Person,Cầu thủ & Huấn luyện viên,PHLV00050,wp:vi:1469863,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Bi%E1%BB%83n,article_resolved_not_fact_checked
+PHLV00051,Nguyễn Văn Cường,Person,Cầu thủ & Huấn luyện viên,PHLV00051,wp:vi:820373,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00052,Nguyễn Văn Dũng,Person,Cầu thủ & Huấn luyện viên,PHLV00052,wp:vi:1464673,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_D%C5%A9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1963%29,article_resolved_not_fact_checked
+PHLV00053,Nguyễn Văn Sỹ,Person,Cầu thủ & Huấn luyện viên,PHLV00053,wp:vi:1059230,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_S%E1%BB%B9,article_resolved_not_fact_checked
+PHLV00054,Nguyễn Văn Vinh,Person,Cầu thủ & Huấn luyện viên,PHLV00054,wp:vi:2417172,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Vinh,article_resolved_not_fact_checked
+PHLV00055,Nguyễn Đức Thắng,Person,Cầu thủ & Huấn luyện viên,PHLV00055,wp:vi:3674199,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1976%29,article_resolved_not_fact_checked
+PHLV00056,Nguyễn Đức Thắng,Person,Cầu thủ & Huấn luyện viên,PHLV00056,wp:vi:3654126,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1977%29,article_resolved_not_fact_checked
+PHLV00057,Nhan Thiện Nhân,Person,Cầu thủ & Huấn luyện viên,PHLV00057,wp:vi:1617403,https://vi.wikipedia.org/wiki/Nhan_Thi%E1%BB%87n_Nh%C3%A2n,article_resolved_not_fact_checked
+PHLV00058,Ninh Văn Bảo,Person,Cầu thủ & Huấn luyện viên,PHLV00058,wp:vi:2416845,https://vi.wikipedia.org/wiki/Ninh_V%C4%83n_B%E1%BA%A3o,article_resolved_not_fact_checked
+PHLV00059,Park Hang-seo,Person,Cầu thủ & Huấn luyện viên,PHLV00059,wp:vi:7569451,https://vi.wikipedia.org/wiki/Park_Hang-seo,article_resolved_not_fact_checked
+PHLV00060,Phan Thanh Bình,Person,Cầu thủ & Huấn luyện viên,PHLV00060,wp:vi:80085,https://vi.wikipedia.org/wiki/Phan_Thanh_B%C3%ACnh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00061,Phan Thanh Hùng,Person,Cầu thủ & Huấn luyện viên,PHLV00061,wp:vi:528091,https://vi.wikipedia.org/wiki/Phan_Thanh_H%C3%B9ng,article_resolved_not_fact_checked
+PHLV00062,Phan Văn Giàu,Person,Cầu thủ & Huấn luyện viên,PHLV00062,wp:vi:329377,https://vi.wikipedia.org/wiki/Phan_V%C4%83n_Gi%C3%A0u,article_resolved_not_fact_checked
+PHLV00063,Phan Văn Tài Em,Person,Cầu thủ & Huấn luyện viên,PHLV00063,wp:vi:30514,https://vi.wikipedia.org/wiki/Phan_V%C4%83n_T%C3%A0i_Em,article_resolved_not_fact_checked
+PHLV00064,Phùng Thanh Phương,Person,Cầu thủ & Huấn luyện viên,PHLV00064,wp:vi:2418335,https://vi.wikipedia.org/wiki/Ph%C3%B9ng_Thanh_Ph%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+PHLV00065,Phạm Công Lộc,Person,Cầu thủ & Huấn luyện viên,PHLV00065,wp:vi:522237,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_C%C3%B4ng_L%E1%BB%99c,article_resolved_not_fact_checked
+PHLV00066,Phạm Huỳnh Tam Lang,Person,Cầu thủ & Huấn luyện viên,PHLV00066,wp:vi:125309,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Hu%E1%BB%B3nh_Tam_Lang,article_resolved_not_fact_checked
+PHLV00067,Phạm Minh Đức,Person,Cầu thủ & Huấn luyện viên,PHLV00067,wp:vi:3279753,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Minh_%C4%90%E1%BB%A9c,article_resolved_not_fact_checked
+PHLV00068,Phạm Như Thuần,Person,Cầu thủ & Huấn luyện viên,PHLV00068,wp:vi:311969,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Nh%C6%B0_Thu%E1%BA%A7n,article_resolved_not_fact_checked
+PHLV00069,Phạm Thành Lương,Person,Cầu thủ & Huấn luyện viên,PHLV00069,wp:vi:318387,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Th%C3%A0nh_L%C6%B0%C6%A1ng,article_resolved_not_fact_checked
+PHLV00070,Phạm Việt Cường,Person,Cầu thủ & Huấn luyện viên,PHLV00070,wp:vi:20027793,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Vi%E1%BB%87t_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked
+PHLV00071,Phạm Văn Quyến,Person,Cầu thủ & Huấn luyện viên,PHLV00071,wp:vi:55799,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_V%C4%83n_Quy%E1%BA%BFn,article_resolved_not_fact_checked
+PHLV00072,Quản Trọng Hùng,Person,Cầu thủ & Huấn luyện viên,PHLV00072,wp:vi:3152706,https://vi.wikipedia.org/wiki/Qu%E1%BA%A3n_Tr%E1%BB%8Dng_H%C3%B9ng,article_resolved_not_fact_checked
+PHLV00073,Thạch Bảo Khanh,Person,Cầu thủ & Huấn luyện viên,PHLV00073,wp:vi:80279,https://vi.wikipedia.org/wiki/Th%E1%BA%A1ch_B%E1%BA%A3o_Khanh,article_resolved_not_fact_checked
+PHLV00075,Triệu Quang Hà,Person,Cầu thủ & Huấn luyện viên,PHLV00075,wp:vi:1060496,https://vi.wikipedia.org/wiki/Tri%E1%BB%87u_Quang_H%C3%A0,article_resolved_not_fact_checked
+PHLV00076,Trương Việt Hoàng,Person,Cầu thủ & Huấn luyện viên,PHLV00076,wp:vi:2418329,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Vi%E1%BB%87t_Ho%C3%A0ng,article_resolved_not_fact_checked
+PHLV00077,Trương Đình Luật,Person,Cầu thủ & Huấn luyện viên,PHLV00077,wp:vi:441045,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_%C4%90%C3%ACnh_Lu%E1%BA%ADt,article_resolved_not_fact_checked
+PHLV00078,Trần Duy Long,Person,Cầu thủ & Huấn luyện viên,PHLV00078,wp:vi:1618239,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Duy_Long,article_resolved_not_fact_checked
+PHLV00079,Trần Tiến Đại,Person,Cầu thủ & Huấn luyện viên,PHLV00079,wp:vi:1441003,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Ti%E1%BA%BFn_%C4%90%E1%BA%A1i,article_resolved_not_fact_checked
+PHLV00080,Trần Vũ,Person,Cầu thủ & Huấn luyện viên,PHLV00080,wp:vi:2417761,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C5%A9_%28hu%E1%BA%A5n_luy%E1%BB%87n_vi%C3%AAn_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked
+PHLV00081,Trịnh Quốc Hưng,Person,Cầu thủ & Huấn luyện viên,PHLV00081,wp:vi:20026263,https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_Qu%E1%BB%91c_H%C6%B0ng,article_resolved_not_fact_checked
+PHLV00082,Võ Hoàng Bửu,Person,Cầu thủ & Huấn luyện viên,PHLV00082,wp:vi:507059,https://vi.wikipedia.org/wiki/V%C3%B5_Ho%C3%A0ng_B%E1%BB%ADu,article_resolved_not_fact_checked
+PHLV00083,Võ Đình Tân,Person,Cầu thủ & Huấn luyện viên,PHLV00083,wp:vi:3346944,https://vi.wikipedia.org/wiki/V%C3%B5_%C4%90%C3%ACnh_T%C3%A2n,article_resolved_not_fact_checked
+PHLV00084,Văn Sỹ Hùng,Person,Cầu thủ & Huấn luyện viên,PHLV00084,wp:vi:144190,https://vi.wikipedia.org/wiki/V%C4%83n_S%E1%BB%B9_H%C3%B9ng,article_resolved_not_fact_checked
+PHLV00085,Văn Sỹ Sơn,Person,Cầu thủ & Huấn luyện viên,PHLV00085,wp:vi:19952415,https://vi.wikipedia.org/wiki/V%C4%83n_S%E1%BB%B9_S%C6%A1n,article_resolved_not_fact_checked
+PHLV00086,Vũ Hồng Việt,Person,Cầu thủ & Huấn luyện viên,PHLV00086,wp:vi:15017999,https://vi.wikipedia.org/wiki/V%C5%A9_H%E1%BB%93ng_Vi%E1%BB%87t,article_resolved_not_fact_checked
+PHLV00087,Vũ Mạnh Hải,Person,Cầu thủ & Huấn luyện viên,PHLV00087,wp:vi:20004038,https://vi.wikipedia.org/wiki/V%C5%A9_M%E1%BA%A1nh_H%E1%BA%A3i,article_resolved_not_fact_checked
+PHLV00088,Vũ Như Thành,Person,Cầu thủ & Huấn luyện viên,PHLV00088,wp:vi:315233,https://vi.wikipedia.org/wiki/V%C5%A9_Nh%C6%B0_Th%C3%A0nh,article_resolved_not_fact_checked
+PHLV00090,Vương Tiến Dũng,Person,Cầu thủ & Huấn luyện viên,PHLV00090,wp:vi:280134,https://vi.wikipedia.org/wiki/V%C6%B0%C6%A1ng_Ti%E1%BA%BFn_D%C5%A9ng,article_resolved_not_fact_checked
+PHLV00091,Đinh Thế Nam,Person,Cầu thủ & Huấn luyện viên,PHLV00091,wp:vi:19738149,https://vi.wikipedia.org/wiki/%C4%90inh_Th%E1%BA%BF_Nam,article_resolved_not_fact_checked
+PHLV00092,Đào Văn Phong,Person,Cầu thủ & Huấn luyện viên,PHLV00092,wp:vi:19762333,https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_V%C4%83n_Phong,article_resolved_not_fact_checked
+PHLV00093,Đặng Trần Chỉnh,Person,Cầu thủ & Huấn luyện viên,PHLV00093,wp:vi:502754,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Tr%E1%BA%A7n_Ch%E1%BB%89nh,article_resolved_not_fact_checked

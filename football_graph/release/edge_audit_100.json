@@ -1,0 +1,3343 @@
+[
+  {
+    "sample_number": 1,
+    "edge": {
+      "id": "F580c0cb5ff58e7c79f",
+      "source_id": "wp_en_43907544",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_38644368",
+      "periods": "[[\"2019\", \"2019\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_40ed1a50229f1ad4d5c1"
+    },
+    "source_name": "Kouassi Yao Hermann",
+    "target_name": "Câu lạc bộ bóng đá Than Quảng Ninh",
+    "evidence": [
+      {
+        "edge_id": "F580c0cb5ff58e7c79f",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383831352",
+        "source_revision_id": "1383831352",
+        "section": "Infobox",
+        "evidence": "| years6 = 2019\n| clubs6 = [[Than Quảng Ninh F.C.]]",
+        "start_time": "2019",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_40ed1a50229f1ad4d5c1"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 2,
+    "edge": {
+      "id": "F3958b4193209a19875",
+      "source_id": "wp_en_59599908",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_32000042",
+      "periods": "[[\"2017\", \"2018\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_d0a835d5303969bef63a"
+    },
+    "source_name": "Wesley",
+    "target_name": "Global F.C.",
+    "evidence": [
+      {
+        "edge_id": "F3958b4193209a19875",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382313931",
+        "source_revision_id": "1382313931",
+        "section": "Infobox",
+        "evidence": "| years13 = 2017–2018\n| clubs13 = [[Global Cebu F.C.|Global Cebu]]",
+        "start_time": "2017",
+        "end_time": "2018",
+        "method": "infobox",
+        "origin": "e_d0a835d5303969bef63a"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 3,
+    "edge": {
+      "id": "F972e5c2f369bb00aaf",
+      "source_id": "wp_en_38344736",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_10976387",
+      "periods": "[[\"2020\", \"2020\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_c0bb3e642a930668544d"
+    },
+    "source_name": "Léo Artur",
+    "target_name": "Mirassol Futebol Clube",
+    "evidence": [
+      {
+        "edge_id": "F972e5c2f369bb00aaf",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382961765",
+        "source_revision_id": "1382961765",
+        "section": "Infobox",
+        "evidence": "| years13 = 2020\n| clubs13 = [[Mirassol Futebol Clube|Mirassol]]",
+        "start_time": "2020",
+        "end_time": "2020",
+        "method": "infobox",
+        "origin": "e_c0bb3e642a930668544d"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 4,
+    "edge": {
+      "id": "F78e3fcf3db834e4bd1",
+      "source_id": "wp_en_44722127",
+      "relation": "YOUTH_TRAINED_AT",
+      "target_id": "wp_en_75469110",
+      "periods": "[[\"1998\", \"2004\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_6805eebc89f385bbcf5c"
+    },
+    "source_name": "Tô Vĩnh Lợi",
+    "target_name": "Câu lạc bộ bóng đá Quy Nhơn United",
+    "evidence": [
+      {
+        "edge_id": "F78e3fcf3db834e4bd1",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75539796",
+        "source_revision_id": "75539796",
+        "section": "Infobox",
+        "evidence": "| youthyears1 = 1998-2004\n| youthclubs1 = [[Câu lạc bộ bóng đá Bình Định|Bình Định]]",
+        "start_time": "1998",
+        "end_time": "2004",
+        "method": "infobox",
+        "origin": "e_6805eebc89f385bbcf5c"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Club rename / historical continuity needs review"
+  },
+  {
+    "sample_number": 5,
+    "edge": {
+      "id": "Fb1f8743be2ba194187",
+      "source_id": "wp_en_6824012",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_1016387",
+      "periods": "[[\"2004\", \"2004\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_c78d57e02f7aa3fa9805"
+    },
+    "source_name": "Dyron Daal",
+    "target_name": "SC Telstar",
+    "evidence": [
+      {
+        "edge_id": "Fb1f8743be2ba194187",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382922030",
+        "source_revision_id": "1382922030",
+        "section": "Infobox",
+        "evidence": "| years1 = 2004\n| clubs1 = [[SC Telstar|Stormvogels Telstar]]",
+        "start_time": "2004",
+        "end_time": "2004",
+        "method": "infobox",
+        "origin": "e_c78d57e02f7aa3fa9805"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 6,
+    "edge": {
+      "id": "F7e4a522f01d807f209",
+      "source_id": "wp_en_38274550",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_19869863",
+      "periods": "[[\"2013\", \"2014\"], [\"2016\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_1cd5f32c8707e7788c15;e_44be2c117fe712a252b1"
+    },
+    "source_name": "Ali Rabo",
+    "target_name": "Amanat Baghdad SC",
+    "evidence": [
+      {
+        "edge_id": "F7e4a522f01d807f209",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381538415",
+        "source_revision_id": "1381538415",
+        "section": "Infobox",
+        "evidence": "| years3 = 2013–2014\n| clubs3 = [[Baghdad FC]]",
+        "start_time": "2013",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_1cd5f32c8707e7788c15"
+      },
+      {
+        "edge_id": "F7e4a522f01d807f209",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381538415",
+        "source_revision_id": "1381538415",
+        "section": "Infobox",
+        "evidence": "| years6 = 2016–2017\n| clubs6 = [[Amanat Baghdad]]",
+        "start_time": "2016",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_44be2c117fe712a252b1"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 7,
+    "edge": {
+      "id": "F3a113f2e552c1e1e5d",
+      "source_id": "wp_en_69640698",
+      "relation": "NATIONAL_TEAM_MEMBER",
+      "target_id": "wp_en_20746384",
+      "periods": "[[\"2019\", \"\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_8e424954daccc74026f5"
+    },
+    "source_name": "Nguyễn Văn Minh (cầu thủ bóng đá)",
+    "target_name": "Đội tuyển bóng đá U-23 quốc gia Việt Nam",
+    "evidence": [
+      {
+        "edge_id": "F3a113f2e552c1e1e5d",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75294993",
+        "source_revision_id": "75294993",
+        "section": "Infobox",
+        "evidence": "| nationalyears1 = 2019–\n| nationalteam1 = [[Đội tuyển bóng đá U-23 quốc gia Việt Nam|U-23 Việt Nam]]",
+        "start_time": "2019",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_8e424954daccc74026f5"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 8,
+    "edge": {
+      "id": "F005a9b31054965c257",
+      "source_id": "wp_en_70030330",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_31551200",
+      "periods": "[[\"2018\", \"2019\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_49f21c8c3167cf72a3a8"
+    },
+    "source_name": "Bruno Paraíba",
+    "target_name": "Barbalha Futebol Clube",
+    "evidence": [
+      {
+        "edge_id": "F005a9b31054965c257",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382205431",
+        "source_revision_id": "1382205431",
+        "section": "Infobox",
+        "evidence": "| years7 = 2018–2019\n| clubs7 = [[Barbalha Futebol Clube|Barbalha]]",
+        "start_time": "2018",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_49f21c8c3167cf72a3a8"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 9,
+    "edge": {
+      "id": "Fbddce3bf2e488072d2",
+      "source_id": "wp_en_47508913",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_677688",
+      "periods": "[[\"2023\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_e255fbbbf64762d1dce3"
+    },
+    "source_name": "Kristoffer Normann Hansen",
+    "target_name": "Jagiellonia Białystok",
+    "evidence": [
+      {
+        "edge_id": "Fbddce3bf2e488072d2",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382738649",
+        "source_revision_id": "1382738649",
+        "section": "Infobox",
+        "evidence": "| years6 = 2023–2025\n| clubs6 = [[Jagiellonia Białystok]]",
+        "start_time": "2023",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_e255fbbbf64762d1dce3"
+      },
+      {
+        "edge_id": "Fbddce3bf2e488072d2",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75626253",
+        "source_revision_id": "75626253",
+        "section": "Infobox",
+        "evidence": "| years6 = 2023–2025\n| clubs6 = [[Jagiellonia Białystok]]",
+        "start_time": "2023",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_e255fbbbf64762d1dce3"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 10,
+    "edge": {
+      "id": "Fbf1a61d4560c6e95fa",
+      "source_id": "wp_en_31960523",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7459349",
+      "periods": "[[\"2004\", \"2004\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_376fef7227c600b6491c"
+    },
+    "source_name": "Mauricio Giganti",
+    "target_name": "Club Atlético Acassuso",
+    "evidence": [
+      {
+        "edge_id": "Fbf1a61d4560c6e95fa",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382451917",
+        "source_revision_id": "1382451917",
+        "section": "Infobox",
+        "evidence": "| years8 = 2004\n| clubs8 = [[Club Atlético Acassuso|Acassuso]]",
+        "start_time": "2004",
+        "end_time": "2004",
+        "method": "infobox",
+        "origin": "e_376fef7227c600b6491c"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 11,
+    "edge": {
+      "id": "F5f92d60b7fca0471bc",
+      "source_id": "wp_en_13443440",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_1515039",
+      "periods": "[[\"1999\", \"2002\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_3e8e35760673762a57ef"
+    },
+    "source_name": "Mario Mijatović",
+    "target_name": "NK Osijek",
+    "evidence": [
+      {
+        "edge_id": "F5f92d60b7fca0471bc",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383069637",
+        "source_revision_id": "1383069637",
+        "section": "Infobox",
+        "evidence": "| years1 = 1999–2002\n| clubs1 = [[NK Osijek|Osijek]]",
+        "start_time": "1999",
+        "end_time": "2002",
+        "method": "infobox",
+        "origin": "e_3e8e35760673762a57ef"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 12,
+    "edge": {
+      "id": "F1d1dd2ff0eaf64f359",
+      "source_id": "wp_en_40840579",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_18564144",
+      "periods": "[[\"2013\", \"2019\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_dee9a337648e33ceca16"
+    },
+    "source_name": "Yuri Mamute",
+    "target_name": "Grêmio Foot-Ball Porto Alegrense",
+    "evidence": [
+      {
+        "edge_id": "F1d1dd2ff0eaf64f359",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382802725",
+        "source_revision_id": "1382802725",
+        "section": "Infobox",
+        "evidence": "| years1 = 2013–2019\n| clubs1 = [[Grêmio Foot-Ball Porto Alegrense|Grêmio]]",
+        "start_time": "2013",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_dee9a337648e33ceca16"
+      },
+      {
+        "edge_id": "F1d1dd2ff0eaf64f359",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=71584464",
+        "source_revision_id": "71584464",
+        "section": "Infobox",
+        "evidence": "| years1 = 2013–2019\n| clubs1 = [[Grêmio Foot-Ball Porto Alegrense|Grêmio]]",
+        "start_time": "2013",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_dee9a337648e33ceca16"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 13,
+    "edge": {
+      "id": "F242a601bc59cdeca48",
+      "source_id": "wp_en_42246776",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337784",
+      "periods": "[[\"2018\", \"2018\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_e35e054916bdbb1d537f"
+    },
+    "source_name": "Paulo Tavares",
+    "target_name": "Câu lạc bộ bóng đá Công an Thành phố Hồ Chí Minh (1975)",
+    "evidence": [
+      {
+        "edge_id": "F242a601bc59cdeca48",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381558001",
+        "source_revision_id": "1381558001",
+        "section": "Infobox",
+        "evidence": "| years8 = 2018\n| clubs8 = [[Hồ Chí Minh City F.C.|Hồ Chí Minh City]]",
+        "start_time": "2018",
+        "end_time": "2018",
+        "method": "infobox",
+        "origin": "e_e35e054916bdbb1d537f"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "HCMC club merged with historical police club"
+  },
+  {
+    "sample_number": 14,
+    "edge": {
+      "id": "Fd246f423a59d79b048",
+      "source_id": "wp_en_69899171",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_20673413",
+      "periods": "[[\"2016\", \"2025\"], [\"2019\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_68ec5fc1965bbf984e02;e_bd689a8e3bac2efea493"
+    },
+    "source_name": "Nguyễn Đức Chiến",
+    "target_name": "Câu lạc bộ bóng đá Thể Công – Viettel",
+    "evidence": [
+      {
+        "edge_id": "Fd246f423a59d79b048",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382906408",
+        "source_revision_id": "1382906408",
+        "section": "Infobox",
+        "evidence": "| years1 = 2019–2025\n| clubs1 = [[Viettel FC|Viettel]]",
+        "start_time": "2019",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_bd689a8e3bac2efea493"
+      },
+      {
+        "edge_id": "Fd246f423a59d79b048",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75325767",
+        "source_revision_id": "75325767",
+        "section": "Infobox",
+        "evidence": "| years1 = 2016–2025\n| clubs1 = [[Câu lạc bộ bóng đá Viettel|Viettel]]",
+        "start_time": "2016",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_68ec5fc1965bbf984e02"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Conflicting EN/VI career start years"
+  },
+  {
+    "sample_number": 15,
+    "edge": {
+      "id": "F736a57a6d908f5e35f",
+      "source_id": "wp_en_47686605",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_41512211",
+      "periods": "[[\"2016\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_31839b5361a9face9d8e"
+    },
+    "source_name": "Nguyễn Xuân Nam",
+    "target_name": "Câu lạc bộ bóng đá Sài Gòn",
+    "evidence": [
+      {
+        "edge_id": "F736a57a6d908f5e35f",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382757214",
+        "source_revision_id": "1382757214",
+        "section": "Infobox",
+        "evidence": "| years3 = 2016–2017\n| clubs3 = → [[Sài Gòn F.C.|Sài Gòn]] (loan)",
+        "start_time": "2016",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_31839b5361a9face9d8e"
+      },
+      {
+        "edge_id": "F736a57a6d908f5e35f",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75693697",
+        "source_revision_id": "75693697",
+        "section": "Infobox",
+        "evidence": "| years3 = 2016–2017\n| clubs3 = → [[Câu lạc bộ bóng đá Sài Gòn|Sài Gòn]] (mượn)",
+        "start_time": "2016",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_31839b5361a9face9d8e"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 16,
+    "edge": {
+      "id": "Fcecf4fc3ad5a59d556",
+      "source_id": "wp_en_38600740",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_8732002",
+      "periods": "[[\"2013\", \"2015\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_fa474e2e121a630dde81"
+    },
+    "source_name": "Juanjo Narváez",
+    "target_name": "Real Madrid C",
+    "evidence": [
+      {
+        "edge_id": "Fcecf4fc3ad5a59d556",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383144665",
+        "source_revision_id": "1383144665",
+        "section": "Infobox",
+        "evidence": "| years2 = 2013–2015\n| clubs2 = [[Real Madrid C]]",
+        "start_time": "2013",
+        "end_time": "2015",
+        "method": "infobox",
+        "origin": "e_fa474e2e121a630dde81"
+      },
+      {
+        "edge_id": "Fcecf4fc3ad5a59d556",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75510794",
+        "source_revision_id": "75510794",
+        "section": "Infobox",
+        "evidence": "| years2 = 2013–2015\n| clubs2 = [[Real Madrid C]]",
+        "start_time": "2013",
+        "end_time": "2015",
+        "method": "infobox",
+        "origin": "e_fa474e2e121a630dde81"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 17,
+    "edge": {
+      "id": "F5fe7a33e8c4626c8a1",
+      "source_id": "wp_en_16491355",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_21492045",
+      "periods": "[[\"2010\", \"2011\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_fbbf4cde56c2faeb6874"
+    },
+    "source_name": "Edouard Ndjodo",
+    "target_name": "SV Horn",
+    "evidence": [
+      {
+        "edge_id": "F5fe7a33e8c4626c8a1",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382769926",
+        "source_revision_id": "1382769926",
+        "section": "Infobox",
+        "evidence": "| years6 = 2010–2011\n| clubs6 = [[SV Horn]]",
+        "start_time": "2010",
+        "end_time": "2011",
+        "method": "infobox",
+        "origin": "e_fbbf4cde56c2faeb6874"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 18,
+    "edge": {
+      "id": "F8885d2b93d487b57c4",
+      "source_id": "wp_en_38344736",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_5259084",
+      "periods": "[[\"2021\", \"2022\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_c25bc5ac80e36f5c29ad"
+    },
+    "source_name": "Léo Artur",
+    "target_name": "Sampaio Corrêa Futebol Clube",
+    "evidence": [
+      {
+        "edge_id": "F8885d2b93d487b57c4",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382961765",
+        "source_revision_id": "1382961765",
+        "section": "Infobox",
+        "evidence": "| years16 = 2021–2022\n| clubs16 = [[Sampaio Corrêa Futebol Clube|Sampaio Corrêa]]",
+        "start_time": "2021",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_c25bc5ac80e36f5c29ad"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 19,
+    "edge": {
+      "id": "Ff7b177a326979e438a",
+      "source_id": "wp_en_35171715",
+      "relation": "YOUTH_TRAINED_AT",
+      "target_id": "wp_en_6695709",
+      "periods": "[[\"1995\", \"2001\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_22f629a293cdad8085fe"
+    },
+    "source_name": "Phạm Hải Nam",
+    "target_name": "Câu lạc bộ bóng đá Sông Lam Nghệ An",
+    "evidence": [
+      {
+        "edge_id": "Ff7b177a326979e438a",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75240066",
+        "source_revision_id": "75240066",
+        "section": "Infobox",
+        "evidence": "| youthyears1 = 1995–2001\n| youthclubs1 = [[Sông Lam Nghệ An F.C.|Sông Lam Nghệ An]]",
+        "start_time": "1995",
+        "end_time": "2001",
+        "method": "infobox",
+        "origin": "e_22f629a293cdad8085fe"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 20,
+    "edge": {
+      "id": "Fcff753823e8653bb20",
+      "source_id": "wp_en_18455762",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_32691727",
+      "periods": "[[\"2008\", \"2008\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_928585e5f03f4a5780fa"
+    },
+    "source_name": "Dusit Chalermsan",
+    "target_name": "Police United F.C.",
+    "evidence": [
+      {
+        "edge_id": "Fcff753823e8653bb20",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383751098",
+        "source_revision_id": "1383751098",
+        "section": "Infobox",
+        "evidence": "| years6 = 2008\n| clubs6 = [[Police United F.C.|Police United]]",
+        "start_time": "2008",
+        "end_time": "2008",
+        "method": "infobox",
+        "origin": "e_928585e5f03f4a5780fa"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 21,
+    "edge": {
+      "id": "F1df4147b72ef1cfe4d",
+      "source_id": "wp_en_56964914",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7886154",
+      "periods": "[[\"2018\", \"2018\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_1dff87c0f2ecffae9ff6"
+    },
+    "source_name": "Louis Ewonde",
+    "target_name": "Câu lạc bộ bóng đá SHB Đà Nẵng",
+    "evidence": [
+      {
+        "edge_id": "F1df4147b72ef1cfe4d",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383065007",
+        "source_revision_id": "1383065007",
+        "section": "Infobox",
+        "evidence": "| years2 = 2018\n| clubs2 = [[SHB Da Nang]]",
+        "start_time": "2018",
+        "end_time": "2018",
+        "method": "infobox",
+        "origin": "e_1dff87c0f2ecffae9ff6"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 22,
+    "edge": {
+      "id": "F015b3ca8572d9a8120",
+      "source_id": "wp_en_22602600",
+      "relation": "NATIONAL_TEAM_MEMBER",
+      "target_id": "wp_en_1145542",
+      "periods": "[[\"1996\", \"2007\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_bae78f2f2faba2bdc7e3"
+    },
+    "source_name": "Đặng Phương Nam",
+    "target_name": "Vietnam national football team",
+    "evidence": [
+      {
+        "edge_id": "F015b3ca8572d9a8120",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75566179",
+        "source_revision_id": "75566179",
+        "section": "Infobox",
+        "evidence": "| nationalyears2 = 1996–2007\n| nationalteam2 = [[Đội tuyển bóng đá quốc gia Việt Nam|Việt Nam]]",
+        "start_time": "1996",
+        "end_time": "2007",
+        "method": "infobox",
+        "origin": "e_bae78f2f2faba2bdc7e3"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 23,
+    "edge": {
+      "id": "F3bd0a3b17223347da0",
+      "source_id": "wp_en_46605127",
+      "relation": "NATIONAL_TEAM_MEMBER",
+      "target_id": "wp_vi_3432599",
+      "periods": "[[\"2012\", \"2013\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_65cb323e36d76d739e6a"
+    },
+    "source_name": "Nguyễn Thanh Diệp",
+    "target_name": "Đội tuyển bóng đá U-22 quốc gia Việt Nam",
+    "evidence": [
+      {
+        "edge_id": "F3bd0a3b17223347da0",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75651296",
+        "source_revision_id": "75651296",
+        "section": "Infobox",
+        "evidence": "| nationalyears2 = 2012–2013\n| nationalteam2 = [[Đội tuyển bóng đá U-22 quốc gia Việt Nam|U–22 Việt Nam]]",
+        "start_time": "2012",
+        "end_time": "2013",
+        "method": "infobox",
+        "origin": "e_65cb323e36d76d739e6a"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 24,
+    "edge": {
+      "id": "F6a62cd00ba0d0160c5",
+      "source_id": "wp_en_79408819",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_1550341",
+      "periods": "[[\"2015\", \"2015\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_7cab87262a71daebce9b"
+    },
+    "source_name": "Luis Salazar (footballer)",
+    "target_name": "Coritiba Foot Ball Club",
+    "evidence": [
+      {
+        "edge_id": "F6a62cd00ba0d0160c5",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382234564",
+        "source_revision_id": "1382234564",
+        "section": "Infobox",
+        "evidence": "| years3 = 2015\n| clubs3 = → [[Coritiba Foot Ball Club|Coritiba B]] (loan)",
+        "start_time": "2015",
+        "end_time": "2015",
+        "method": "infobox",
+        "origin": "e_7cab87262a71daebce9b"
+      }
+    ],
+    "judgment": "incorrect",
+    "reviewer": "assistant_source_review",
+    "notes": "Coritiba B incorrectly mapped to senior club"
+  },
+  {
+    "sample_number": 25,
+    "edge": {
+      "id": "F585d217dec996d16b0",
+      "source_id": "wp_en_39663042",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_46658719",
+      "periods": "[[\"2017\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_144e7063af4dc9668464"
+    },
+    "source_name": "Yevhen Bokhashvili",
+    "target_name": "FC Rukh Lviv",
+    "evidence": [
+      {
+        "edge_id": "F585d217dec996d16b0",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382749671",
+        "source_revision_id": "1382749671",
+        "section": "Infobox",
+        "evidence": "| years7 = 2017\n| clubs7 = [[FC Rukh Lviv|Rukh Vynnyky]]",
+        "start_time": "2017",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_144e7063af4dc9668464"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 26,
+    "edge": {
+      "id": "Fe2cf1b0835fa5df892",
+      "source_id": "wp_en_24353162",
+      "relation": "PROMOTED_PLAYER",
+      "target_id": "wp_en_74574242",
+      "periods": "[[\"2023\", \"\"]]",
+      "methods": "nlp_rule_then_assistant_source_review",
+      "source_record_ids": "c_c0b606a40cb4722eed3e"
+    },
+    "source_name": "Božidar Bandović",
+    "target_name": "Nguyễn Đức Anh",
+    "evidence": [
+      {
+        "edge_id": "Fe2cf1b0835fa5df892",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382455350",
+        "source_revision_id": "1382455350",
+        "section": "Club career / Hà Nội",
+        "evidence": "In 2023, Đức Anh was promoted to the Hanoi FC's senior team by coach Božidar Bandović.",
+        "start_time": "2023",
+        "end_time": "",
+        "method": "nlp_rule_then_assistant_source_review",
+        "origin": "c_c0b606a40cb4722eed3e"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 27,
+    "edge": {
+      "id": "F23b0691c7355402e94",
+      "source_id": "wp_en_66238112",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337671",
+      "periods": "[[\"2017\", \"2022\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_d4886aef9ed3569b75de"
+    },
+    "source_name": "Tô Văn Vũ",
+    "target_name": "Câu lạc bộ bóng đá Becamex Thành phố Hồ Chí Minh",
+    "evidence": [
+      {
+        "edge_id": "F23b0691c7355402e94",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382310781",
+        "source_revision_id": "1382310781",
+        "section": "Infobox",
+        "evidence": "| years2 = 2017–2022\n| clubs2 = [[Becamex Binh Duong FC|Becamex Bình Dương]]",
+        "start_time": "2017",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_d4886aef9ed3569b75de"
+      },
+      {
+        "edge_id": "F23b0691c7355402e94",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75452470",
+        "source_revision_id": "75452470",
+        "section": "Infobox",
+        "evidence": "| years2 = 2017–2022\n| clubs2 = [[Câu lạc bộ bóng đá Becamex Bình Dương|Becamex Bình Dương]]",
+        "start_time": "2017",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_d4886aef9ed3569b75de"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Club rename / historical continuity needs review"
+  },
+  {
+    "sample_number": 28,
+    "edge": {
+      "id": "F4db9c296fd56722083",
+      "source_id": "wp_en_21161230",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_50988185",
+      "periods": "[[\"2018\", \"2018\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_381cbda42da3e07e5d52"
+    },
+    "source_name": "Aboubakar Mahadi",
+    "target_name": "FC Mauerwerk",
+    "evidence": [
+      {
+        "edge_id": "F4db9c296fd56722083",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381520428",
+        "source_revision_id": "1381520428",
+        "section": "Infobox",
+        "evidence": "| years10 = 2018\n| clubs10 = [[FC Mauerwerk|Mauerwerk]]",
+        "start_time": "2018",
+        "end_time": "2018",
+        "method": "infobox",
+        "origin": "e_381cbda42da3e07e5d52"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 29,
+    "edge": {
+      "id": "F2c659e3508abcc45ea",
+      "source_id": "wp_en_33276975",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_14966682",
+      "periods": "[[\"2025\", \"\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_8215288df086372c1814"
+    },
+    "source_name": "Kim Won-sik",
+    "target_name": "Cheonan City FC",
+    "evidence": [
+      {
+        "edge_id": "F2c659e3508abcc45ea",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382624207",
+        "source_revision_id": "1382624207",
+        "section": "Infobox",
+        "evidence": "| years9 = 2025–\n| clubs9 = [[Cheonan City FC|Cheonan City]]",
+        "start_time": "2025",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_8215288df086372c1814"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 30,
+    "edge": {
+      "id": "F9e45744d5dd78b246f",
+      "source_id": "wp_en_52331543",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_25434298",
+      "periods": "[[\"2022\", \"2024\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_aec1860a2478f40f85dd"
+    },
+    "source_name": "Mạc Đức Việt Anh",
+    "target_name": "Câu lạc bộ bóng đá Quảng Nam",
+    "evidence": [
+      {
+        "edge_id": "F9e45744d5dd78b246f",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382785183",
+        "source_revision_id": "1382785183",
+        "section": "Infobox",
+        "evidence": "| years4 = 2022–2024\n| clubs4 = [[Quảng Nam F.C.|Quảng Nam]]",
+        "start_time": "2022",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_aec1860a2478f40f85dd"
+      },
+      {
+        "edge_id": "F9e45744d5dd78b246f",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75694950",
+        "source_revision_id": "75694950",
+        "section": "Infobox",
+        "evidence": "| years4 = 2022–2024\n| clubs4 = [[Câu lạc bộ bóng đá Quảng Nam|Quảng Nam]]",
+        "start_time": "2022",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_aec1860a2478f40f85dd"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 31,
+    "edge": {
+      "id": "F001e520f6755777106",
+      "source_id": "wp_en_74845529",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_57705875",
+      "periods": "[[\"2013\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_e826034202b93a330973"
+    },
+    "source_name": "Isaac Mulyanga",
+    "target_name": "Kansai Plascon FC",
+    "evidence": [
+      {
+        "edge_id": "F001e520f6755777106",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382850534",
+        "source_revision_id": "1382850534",
+        "section": "Infobox",
+        "evidence": "| years6 = 2013–2017\n| clubs6 = [[Kansai Plascon FC|Sadolin Paints]]",
+        "start_time": "2013",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_e826034202b93a330973"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 32,
+    "edge": {
+      "id": "Fe4aa584bc7cf57a071",
+      "source_id": "wp_en_24319221",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337671",
+      "periods": "[[\"2011\", \"2012\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_6083c60cb99dbcc240d1"
+    },
+    "source_name": "Udo Fortune",
+    "target_name": "Câu lạc bộ bóng đá Becamex Thành phố Hồ Chí Minh",
+    "evidence": [
+      {
+        "edge_id": "Fe4aa584bc7cf57a071",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381786696",
+        "source_revision_id": "1381786696",
+        "section": "Infobox",
+        "evidence": "| years6 = 2011–2012\n| clubs6 = [[Becamex Bình Dương F.C.|Becamex Bình Dương]]",
+        "start_time": "2011",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_6083c60cb99dbcc240d1"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Club rename / historical continuity needs review"
+  },
+  {
+    "sample_number": 33,
+    "edge": {
+      "id": "Fd82b6fa2665ed50f65",
+      "source_id": "wp_en_55727923",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_4856740",
+      "periods": "[[\"2018\", \"2018\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_5ab1371f1fbb5c7b9e16"
+    },
+    "source_name": "Rodrigo Rivas",
+    "target_name": "Amurrio Club",
+    "evidence": [
+      {
+        "edge_id": "Fd82b6fa2665ed50f65",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381581340",
+        "source_revision_id": "1381581340",
+        "section": "Infobox",
+        "evidence": "| years5 = 2018\n| clubs5 = → [[Amurrio Club|Amurrio]] (loan)",
+        "start_time": "2018",
+        "end_time": "2018",
+        "method": "infobox",
+        "origin": "e_5ab1371f1fbb5c7b9e16"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 34,
+    "edge": {
+      "id": "Ff3b8d4cfd42e7c4151",
+      "source_id": "wp_en_68661514",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337671",
+      "periods": "[[\"2023\", \"2023\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_198d50007e29b9a8ca37"
+    },
+    "source_name": "Steven Đặng",
+    "target_name": "Câu lạc bộ bóng đá Becamex Thành phố Hồ Chí Minh",
+    "evidence": [
+      {
+        "edge_id": "Ff3b8d4cfd42e7c4151",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382798113",
+        "source_revision_id": "1382798113",
+        "section": "Infobox",
+        "evidence": "| years3 = 2023\n| clubs3 = [[Becamex Bình Dương]]",
+        "start_time": "2023",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_198d50007e29b9a8ca37"
+      },
+      {
+        "edge_id": "Ff3b8d4cfd42e7c4151",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=74205664",
+        "source_revision_id": "74205664",
+        "section": "Infobox",
+        "evidence": "| years3 = 2023\n| clubs3 = [[Câu lạc bộ bóng đá Becamex Bình Dương|Becamex Bình Dương]]",
+        "start_time": "2023",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_198d50007e29b9a8ca37"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Club rename / historical continuity needs review"
+  },
+  {
+    "sample_number": 35,
+    "edge": {
+      "id": "F69d598019608c19f23",
+      "source_id": "wp_en_8118332",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_33031066",
+      "periods": "[[\"2009\", \"2009\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_143d7dcbd0b6232b719e"
+    },
+    "source_name": "Sam Ayorinde",
+    "target_name": "Djurgårdsbrunns FC",
+    "evidence": [
+      {
+        "edge_id": "F69d598019608c19f23",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383020989",
+        "source_revision_id": "1383020989",
+        "section": "Infobox",
+        "evidence": "| years18 = 2009\n| clubs18 = [[Djurgårdsbrunns FC]]",
+        "start_time": "2009",
+        "end_time": "2009",
+        "method": "infobox",
+        "origin": "e_143d7dcbd0b6232b719e"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 36,
+    "edge": {
+      "id": "Fcc0d2c4cebf2c738dc",
+      "source_id": "wp_en_48623076",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337784",
+      "periods": "[[\"2022\", \"2024\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_4e5e0669409c17bdf0ea"
+    },
+    "source_name": "Lê Cao Hoài An",
+    "target_name": "Câu lạc bộ bóng đá Công an Thành phố Hồ Chí Minh (1975)",
+    "evidence": [
+      {
+        "edge_id": "Fcc0d2c4cebf2c738dc",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382727311",
+        "source_revision_id": "1382727311",
+        "section": "Infobox",
+        "evidence": "| years4 = 2022–2024\n| clubs4 = [[Hồ Chí Minh City F.C.|Hồ Chí Minh City]]",
+        "start_time": "2022",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_4e5e0669409c17bdf0ea"
+      },
+      {
+        "edge_id": "Fcc0d2c4cebf2c738dc",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75623665",
+        "source_revision_id": "75623665",
+        "section": "Infobox",
+        "evidence": "| years4 = 2022–2024\n| clubs4 = [[Câu lạc bộ bóng đá Thành phố Hồ Chí Minh|Thành phố Hồ Chí Minh]]",
+        "start_time": "2022",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_4e5e0669409c17bdf0ea"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "HCMC club merged with historical police club"
+  },
+  {
+    "sample_number": 37,
+    "edge": {
+      "id": "Fc4e6019fdd6e91d069",
+      "source_id": "wp_en_38442876",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_57244210",
+      "periods": "[[\"2014\", \"2014\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_817ec0a5cff0aead55f5"
+    },
+    "source_name": "Lê Văn Thắng (cầu thủ bóng đá)",
+    "target_name": "Câu lạc bộ bóng đá Ninh Bình (2015)",
+    "evidence": [
+      {
+        "edge_id": "Fc4e6019fdd6e91d069",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75456720",
+        "source_revision_id": "75456720",
+        "section": "Infobox",
+        "evidence": "| years2 = 2014\n| clubs2 = [[Câu lạc bộ bóng đá Ninh Bình|Xi măng The Vissai Ninh Bình]]",
+        "start_time": "2014",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_817ec0a5cff0aead55f5"
+      }
+    ],
+    "judgment": "incorrect",
+    "reviewer": "assistant_source_review",
+    "notes": "2014 membership mapped to club founded 2015"
+  },
+  {
+    "sample_number": 38,
+    "edge": {
+      "id": "F19bc74418860edba06",
+      "source_id": "wp_en_25724720",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_3690664",
+      "periods": "[[\"2017\", \"2018\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_7d8594c07c7a4d6b6b65"
+    },
+    "source_name": "Sam Gallagher (soccer, born 1991)",
+    "target_name": "Metropolitan Police F.C.",
+    "evidence": [
+      {
+        "edge_id": "F19bc74418860edba06",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384055902",
+        "source_revision_id": "1384055902",
+        "section": "Infobox",
+        "evidence": "| years9 = 2017–2018\n| clubs9 = [[Metropolitan Police F.C.|Metropolitan Police]]",
+        "start_time": "2017",
+        "end_time": "2018",
+        "method": "infobox",
+        "origin": "e_7d8594c07c7a4d6b6b65"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 39,
+    "edge": {
+      "id": "Ff08a0babf1f9db077f",
+      "source_id": "wp_en_57706736",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_2951218",
+      "periods": "[[\"2017\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_badd64106ece458e6cac"
+    },
+    "source_name": "Júnior Brandão",
+    "target_name": "Esporte Clube Novo Hamburgo",
+    "evidence": [
+      {
+        "edge_id": "Ff08a0babf1f9db077f",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383144969",
+        "source_revision_id": "1383144969",
+        "section": "Infobox",
+        "evidence": "| years5 = 2017\n| clubs5 = [[Esporte Clube Novo Hamburgo|Novo Hamburgo]]",
+        "start_time": "2017",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_badd64106ece458e6cac"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 40,
+    "edge": {
+      "id": "Fcf3088d08cf8e893c2",
+      "source_id": "wp_en_52923912",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_40172919",
+      "periods": "[[\"2016\", \"2016\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_d5e72fc2899247369299"
+    },
+    "source_name": "Châu Ngọc Quang",
+    "target_name": "Daklak FC",
+    "evidence": [
+      {
+        "edge_id": "Fcf3088d08cf8e893c2",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382029861",
+        "source_revision_id": "1382029861",
+        "section": "Infobox",
+        "evidence": "| years3 = 2016\n| clubs3 = → [[Dak Lak FC|Đắk Lắk]] (loan)",
+        "start_time": "2016",
+        "end_time": "2016",
+        "method": "infobox",
+        "origin": "e_d5e72fc2899247369299"
+      },
+      {
+        "edge_id": "Fcf3088d08cf8e893c2",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75585016",
+        "source_revision_id": "75585016",
+        "section": "Infobox",
+        "evidence": "| years2 = 2016\n| clubs2 = → [[Câu lạc bộ bóng đá Đắk Lắk|Đắk Lắk]] (mượn)",
+        "start_time": "2016",
+        "end_time": "2016",
+        "method": "infobox",
+        "origin": "e_d5e72fc2899247369299"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 41,
+    "edge": {
+      "id": "F0f16108af766630b62",
+      "source_id": "wp_en_18096487",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_23625866",
+      "periods": "[[\"2015\", \"2015\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_7f09a0677d14c0386830"
+    },
+    "source_name": "Paul Emile Biyaga",
+    "target_name": "Sheikh Russel KC",
+    "evidence": [
+      {
+        "edge_id": "F0f16108af766630b62",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383326236",
+        "source_revision_id": "1383326236",
+        "section": "Infobox",
+        "evidence": "| years6 = 2015\n| clubs6 = [[Sheikh Russel KC]]",
+        "start_time": "2015",
+        "end_time": "2015",
+        "method": "infobox",
+        "origin": "e_7f09a0677d14c0386830"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 42,
+    "edge": {
+      "id": "Fa8af2ac0068e771ac2",
+      "source_id": "wp_en_27514611",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_5302237",
+      "periods": "[[\"2012\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_6e3e49613b9f61ec1591"
+    },
+    "source_name": "Daneil Cyrus",
+    "target_name": "W Connection F.C.",
+    "evidence": [
+      {
+        "edge_id": "Fa8af2ac0068e771ac2",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383185897",
+        "source_revision_id": "1383185897",
+        "section": "Infobox",
+        "evidence": "| years4 = 2012–2017\n| clubs4 = [[W Connection F.C.|W Connection]]",
+        "start_time": "2012",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_6e3e49613b9f61ec1591"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 43,
+    "edge": {
+      "id": "Fe18ca411372a24018c",
+      "source_id": "wp_en_54220164",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_8024824",
+      "periods": "[[\"2012\", \"2012\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_773c37440cd8cbc93c0a"
+    },
+    "source_name": "Nguyễn Văn Vinh",
+    "target_name": "Câu lạc bộ bóng đá Hà Nội (1956)",
+    "evidence": [
+      {
+        "edge_id": "Fe18ca411372a24018c",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382184418",
+        "source_revision_id": "1382184418",
+        "section": "Infobox",
+        "evidence": "| years3 = 2012\n| clubs3 = [[Hà Nội F.C. (1956)|Hà Nội]]",
+        "start_time": "2012",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_773c37440cd8cbc93c0a"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 44,
+    "edge": {
+      "id": "F6770f0c4fb09784440",
+      "source_id": "wp_en_42874156",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_2592452",
+      "periods": "[[\"2022\", \"2023\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_fe59dfd7588650f3b321"
+    },
+    "source_name": "Miloš Vulić",
+    "target_name": "AC Perugia Calcio",
+    "evidence": [
+      {
+        "edge_id": "F6770f0c4fb09784440",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382634287",
+        "source_revision_id": "1382634287",
+        "section": "Infobox",
+        "evidence": "| years4 = 2022–2023\n| clubs4 = [[A.C. Perugia Calcio|Perugia]]",
+        "start_time": "2022",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_fe59dfd7588650f3b321"
+      },
+      {
+        "edge_id": "F6770f0c4fb09784440",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75643423",
+        "source_revision_id": "75643423",
+        "section": "Infobox",
+        "evidence": "| years4 = 2022–2023\n| clubs4 = [[A.C. Perugia Calcio|Perugia]]",
+        "start_time": "2022",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_fe59dfd7588650f3b321"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 45,
+    "edge": {
+      "id": "F7b22702472011ebeaf",
+      "source_id": "wp_en_53590102",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_37518489",
+      "periods": "[[\"2008\", \"2009\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_37735f23cce3ad89622a"
+    },
+    "source_name": "Christian Nsi Amougou",
+    "target_name": "Câu lạc bộ bóng đá Bình Minh Sài Gòn",
+    "evidence": [
+      {
+        "edge_id": "F7b22702472011ebeaf",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382939892",
+        "source_revision_id": "1382939892",
+        "section": "Infobox",
+        "evidence": "| years1 = 2008–2009\n| clubs1 = [[Dong Thap F.C.|Đồng Tháp]]",
+        "start_time": "2008",
+        "end_time": "2009",
+        "method": "infobox",
+        "origin": "e_37735f23cce3ad89622a"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Dong Thap mapped to Binh Minh Sai Gon; continuity unverified"
+  },
+  {
+    "sample_number": 46,
+    "edge": {
+      "id": "Fb1b4ba3f65feb5e591",
+      "source_id": "wp_en_44326720",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_11014293",
+      "periods": "[[\"2024\", \"2024\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_573570eac2d391d96cd7"
+    },
+    "source_name": "Vladimir Silađi",
+    "target_name": "FK Rudar Prijedor",
+    "evidence": [
+      {
+        "edge_id": "Fb1b4ba3f65feb5e591",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382985295",
+        "source_revision_id": "1382985295",
+        "section": "Infobox",
+        "evidence": "| years14 = 2024\n| clubs14 = [[FK Rudar Prijedor|Rudar Prijedor]]",
+        "start_time": "2024",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_573570eac2d391d96cd7"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 47,
+    "edge": {
+      "id": "F95a86fe1a1bf019897",
+      "source_id": "wp_en_52123097",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_1809087",
+      "periods": "[[\"2015\", \"2015\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_09f11db9c202cec4a037"
+    },
+    "source_name": "Marcelo Fernandes (footballer, born 1991)",
+    "target_name": "Associação Desportiva Cabofriense",
+    "evidence": [
+      {
+        "edge_id": "F95a86fe1a1bf019897",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383152414",
+        "source_revision_id": "1383152414",
+        "section": "Infobox",
+        "evidence": "| years7 = 2015\n| clubs7 = → [[Associação Desportiva Cabofriense|Cabofriense]] (loan)",
+        "start_time": "2015",
+        "end_time": "2015",
+        "method": "infobox",
+        "origin": "e_09f11db9c202cec4a037"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 48,
+    "edge": {
+      "id": "F2a64d346e6874ed961",
+      "source_id": "wp_en_46517094",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_25437052",
+      "periods": "[[\"2011\", \"2014\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_84c2c7259738c9ce07a4"
+    },
+    "source_name": "Lê Quang Hùng (cầu thủ bóng đá)",
+    "target_name": "Câu lạc bộ bóng đá Xi măng The Vissai Ninh Bình",
+    "evidence": [
+      {
+        "edge_id": "F2a64d346e6874ed961",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382727337",
+        "source_revision_id": "1382727337",
+        "section": "Infobox",
+        "evidence": "| years2 = 2011–2014\n| clubs2 = [[Vissai Ninh Bình F.C.|Vissai Ninh Bình]]",
+        "start_time": "2011",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_84c2c7259738c9ce07a4"
+      },
+      {
+        "edge_id": "F2a64d346e6874ed961",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75635564",
+        "source_revision_id": "75635564",
+        "section": "Infobox",
+        "evidence": "| years2 = 2011–2014\n| clubs2 = [[Câu lạc bộ bóng đá Xi măng The Vissai Ninh Bình|Vissai Ninh Bình]]",
+        "start_time": "2011",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_84c2c7259738c9ce07a4"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 49,
+    "edge": {
+      "id": "Fbaab6a1af1aaca92b5",
+      "source_id": "wp_en_51096079",
+      "relation": "YOUTH_TRAINED_AT",
+      "target_id": "wp_en_66326484",
+      "periods": "[[\"2012\", \"2016\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_b20ee4947c0015b034f5"
+    },
+    "source_name": "Bùi Tiến Dụng",
+    "target_name": "Trung tâm đào tạo bóng đá trẻ PVF",
+    "evidence": [
+      {
+        "edge_id": "Fbaab6a1af1aaca92b5",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75666984",
+        "source_revision_id": "75666984",
+        "section": "Infobox",
+        "evidence": "| youthyears1 = 2012–2016\n| youthclubs1 = [[PVF]]",
+        "start_time": "2012",
+        "end_time": "2016",
+        "method": "infobox",
+        "origin": "e_b20ee4947c0015b034f5"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 50,
+    "edge": {
+      "id": "Ff0ffc5366d5ccfd456",
+      "source_id": "wp_en_39395265",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_6183576",
+      "periods": "[[\"2011\", \"2012\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_c9aed3ec3b2ccb2eae02"
+    },
+    "source_name": "Lê Giang Patrik",
+    "target_name": "MFK Zemplín Michalovce",
+    "evidence": [
+      {
+        "edge_id": "Ff0ffc5366d5ccfd456",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383348676",
+        "source_revision_id": "1383348676",
+        "section": "Infobox",
+        "evidence": "| years2 = 2011–2012\n| clubs2 = → [[MFK Zemplín Michalovce|Zemplín Michalovce]] (loan)",
+        "start_time": "2011",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_c9aed3ec3b2ccb2eae02"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 51,
+    "edge": {
+      "id": "F1caebcd092740699de",
+      "source_id": "wp_en_28307097",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_3604975",
+      "periods": "[[\"2005\", \"2005\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_bfa638c5d30210d7af28"
+    },
+    "source_name": "Timothy Anjembe",
+    "target_name": "Lobi Stars F.C.",
+    "evidence": [
+      {
+        "edge_id": "F1caebcd092740699de",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383375576",
+        "source_revision_id": "1383375576",
+        "section": "Infobox",
+        "evidence": "| years2 = 2005\n| clubs2 = [[Lobi Stars]]",
+        "start_time": "2005",
+        "end_time": "2005",
+        "method": "infobox",
+        "origin": "e_bfa638c5d30210d7af28"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 52,
+    "edge": {
+      "id": "F8a471d15792e2f8700",
+      "source_id": "wp_en_48063946",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_990780",
+      "periods": "[[\"2018\", \"2019\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_63a296d038bf0667929a"
+    },
+    "source_name": "Arthur Yamga",
+    "target_name": "LB Châteauroux",
+    "evidence": [
+      {
+        "edge_id": "F8a471d15792e2f8700",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383178240",
+        "source_revision_id": "1383178240",
+        "section": "Infobox",
+        "evidence": "| years6 = 2018–2019\n| clubs6 = → [[LB Châteauroux|Châteauroux]] (loan)",
+        "start_time": "2018",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_63a296d038bf0667929a"
+      },
+      {
+        "edge_id": "F8a471d15792e2f8700",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75627626",
+        "source_revision_id": "75627626",
+        "section": "Infobox",
+        "evidence": "| years6 = 2018–2019\n| clubs6 = → [[LB Châteauroux|Châteauroux]] (mượn)",
+        "start_time": "2018",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_63a296d038bf0667929a"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 53,
+    "edge": {
+      "id": "F6dd42f33cda53b5154",
+      "source_id": "wp_en_51539043",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_6695709",
+      "periods": "[[\"2019\", \"2019\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_a7fca0d7c3e9e9ac4d67"
+    },
+    "source_name": "Damir Memović",
+    "target_name": "Câu lạc bộ bóng đá Sông Lam Nghệ An",
+    "evidence": [
+      {
+        "edge_id": "F6dd42f33cda53b5154",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382032018",
+        "source_revision_id": "1382032018",
+        "section": "Infobox",
+        "evidence": "| years7 = 2019\n| clubs7 = [[Song Lam Nghe An]]",
+        "start_time": "2019",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_a7fca0d7c3e9e9ac4d67"
+      },
+      {
+        "edge_id": "F6dd42f33cda53b5154",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=70674857",
+        "source_revision_id": "70674857",
+        "section": "Infobox",
+        "evidence": "| years7 = 2019\n| clubs7 = [[Câu lạc bộ bóng đá Sông Lam Nghệ An|Sông Lam Nghệ An]]",
+        "start_time": "2019",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_a7fca0d7c3e9e9ac4d67"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 54,
+    "edge": {
+      "id": "F62ea01c06369fb9a1f",
+      "source_id": "wp_en_45430072",
+      "relation": "NATIONAL_TEAM_MEMBER",
+      "target_id": "wp_vi_3432599",
+      "periods": "[[\"2016\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_818450a87706c21e9369"
+    },
+    "source_name": "Hoàng Thanh Tùng (cầu thủ bóng đá, sinh 1996)",
+    "target_name": "Đội tuyển bóng đá U-22 quốc gia Việt Nam",
+    "evidence": [
+      {
+        "edge_id": "F62ea01c06369fb9a1f",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75452102",
+        "source_revision_id": "75452102",
+        "section": "Infobox",
+        "evidence": "| nationalyears2 = 2016–2017\n| nationalteam2 = [[Đội tuyển bóng đá U-22 quốc gia Việt Nam|U-22 Việt Nam]]",
+        "start_time": "2016",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_818450a87706c21e9369"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 55,
+    "edge": {
+      "id": "Fc28379a9f79d908054",
+      "source_id": "wp_en_53698077",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_36159704",
+      "periods": "[[\"2018\", \"2019\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_f103fa68f040a4b19f29"
+    },
+    "source_name": "Clayton Bezerra Leite",
+    "target_name": "SC Mirandela",
+    "evidence": [
+      {
+        "edge_id": "Fc28379a9f79d908054",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382940352",
+        "source_revision_id": "1382940352",
+        "section": "Infobox",
+        "evidence": "| years9 = 2018–2019\n| clubs9 = [[SC Mirandela|Mirandela]]",
+        "start_time": "2018",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_f103fa68f040a4b19f29"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 56,
+    "edge": {
+      "id": "F75060df53795ae4f0b",
+      "source_id": "wp_en_59637335",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_50510111",
+      "periods": "[[\"2022\", \"2022\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_158b0bc52689f2ce9f5f"
+    },
+    "source_name": "Saliou Guindo",
+    "target_name": "Dibba FC",
+    "evidence": [
+      {
+        "edge_id": "F75060df53795ae4f0b",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382674964",
+        "source_revision_id": "1382674964",
+        "section": "Infobox",
+        "evidence": "| years13 = 2022\n| clubs13 = [[Dibba Al-Fujairah Club|Dibba Al Fujairah]]",
+        "start_time": "2022",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_158b0bc52689f2ce9f5f"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 57,
+    "edge": {
+      "id": "F4c7c3c1eff4a9e7400",
+      "source_id": "wp_en_9824439",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_39866144",
+      "periods": "[[\"2012\", \"2012\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_ba1b072a94ede9d54715"
+    },
+    "source_name": "Phạm Văn Quyến",
+    "target_name": "Câu lạc bộ bóng đá Xi măng Xuân Thành Sài Gòn",
+    "evidence": [
+      {
+        "edge_id": "F4c7c3c1eff4a9e7400",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382819285",
+        "source_revision_id": "1382819285",
+        "section": "Infobox",
+        "evidence": "| years3 = 2012\n| clubs3 = → [[Sài Gòn Xuân Thành F.C.|Xuan Thanh Sai Gon]] (loan)",
+        "start_time": "2012",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_ba1b072a94ede9d54715"
+      },
+      {
+        "edge_id": "F4c7c3c1eff4a9e7400",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75673211",
+        "source_revision_id": "75673211",
+        "section": "Infobox",
+        "evidence": "| years3 = 2012\n| clubs3 = → [[Câu lạc bộ bóng đá Xi măng Xuân Thành Sài Gòn|Sài Gòn Xuân Thành]] (mượn)",
+        "start_time": "2012",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_ba1b072a94ede9d54715"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 58,
+    "edge": {
+      "id": "F98f8830626cd3c6b2f",
+      "source_id": "wp_en_40329363",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_26968403",
+      "periods": "[[\"2024\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_b60523e67f7652bd5ecb"
+    },
+    "source_name": "Ivan Khleborodov",
+    "target_name": "FC Kaluga",
+    "evidence": [
+      {
+        "edge_id": "F98f8830626cd3c6b2f",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382952881",
+        "source_revision_id": "1382952881",
+        "section": "Infobox",
+        "evidence": "| years10 = 2024–2025\n| clubs10 = → [[FC Kaluga|Kaluga]] (loan)",
+        "start_time": "2024",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_b60523e67f7652bd5ecb"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 59,
+    "edge": {
+      "id": "Fae5fc875a479831607",
+      "source_id": "wp_en_31557795",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_25437052",
+      "periods": "[[\"2014\", \"2014\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_d130917132926f9c9501"
+    },
+    "source_name": "Kavin Elroy Bryan",
+    "target_name": "Câu lạc bộ bóng đá Xi măng The Vissai Ninh Bình",
+    "evidence": [
+      {
+        "edge_id": "Fae5fc875a479831607",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382228897",
+        "source_revision_id": "1382228897",
+        "section": "Infobox",
+        "evidence": "| years7 = 2014\n| clubs7 = [[Vissai Ninh Bình F.C.|Vissai Ninh Bình]]",
+        "start_time": "2014",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_d130917132926f9c9501"
+      },
+      {
+        "edge_id": "Fae5fc875a479831607",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75239932",
+        "source_revision_id": "75239932",
+        "section": "Infobox",
+        "evidence": "| years7 = 2014\n| clubs7 = [[Câu lạc bộ bóng đá Xi măng The Vissai Ninh Bình|The Vissai Ninh Bình]]",
+        "start_time": "2014",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_d130917132926f9c9501"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 60,
+    "edge": {
+      "id": "F5627d8c2512c74b5f9",
+      "source_id": "wp_en_74857179",
+      "relation": "YOUTH_TRAINED_AT",
+      "target_id": "wp_en_20673413",
+      "periods": "[[\"2018\", \"2023\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_80a2ee8802e466ea5fb6"
+    },
+    "source_name": "Nguyễn Công Phương (cầu thủ bóng đá)",
+    "target_name": "Câu lạc bộ bóng đá Thể Công – Viettel",
+    "evidence": [
+      {
+        "edge_id": "F5627d8c2512c74b5f9",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75574911",
+        "source_revision_id": "75574911",
+        "section": "Infobox",
+        "evidence": "| youthyears2 = 2018–2023\n| youthclubs2 = [[Câu lạc bộ bóng đá Thể Công – Viettel|Viettel]]",
+        "start_time": "2018",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_80a2ee8802e466ea5fb6"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 61,
+    "edge": {
+      "id": "F61b418980e23908385",
+      "source_id": "wp_vi_19711106",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_73114976",
+      "periods": "[[\"2021\", \"\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_88a5daf9ed16db6231c4"
+    },
+    "source_name": "Nguyễn Hữu Tuấn (cầu thủ bóng đá, sinh 1996)",
+    "target_name": "Phu Tho FC (2019)",
+    "evidence": [
+      {
+        "edge_id": "F61b418980e23908385",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75326254",
+        "source_revision_id": "75326254",
+        "section": "Infobox",
+        "evidence": "| years5 = 2021–\n| clubs5 = [[Câu lạc bộ bóng đá Phú Thọ|Phú Thọ]]",
+        "start_time": "2021",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_88a5daf9ed16db6231c4"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 62,
+    "edge": {
+      "id": "F293b768ca59460e2a9",
+      "source_id": "wp_en_74574242",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_7886154",
+      "periods": "[[\"2025\", \"2026\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_df07cf5b01693e8ecdfc"
+    },
+    "source_name": "Nguyễn Đức Anh",
+    "target_name": "Câu lạc bộ bóng đá SHB Đà Nẵng",
+    "evidence": [
+      {
+        "edge_id": "F293b768ca59460e2a9",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382455350",
+        "source_revision_id": "1382455350",
+        "section": "Infobox",
+        "evidence": "| years2 = 2025–2026\n| clubs2 = → [[SHB Da Nang|SHB Đà Nẵng]] (loan)",
+        "start_time": "2025",
+        "end_time": "2026",
+        "method": "infobox",
+        "origin": "e_df07cf5b01693e8ecdfc"
+      },
+      {
+        "edge_id": "F293b768ca59460e2a9",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75694140",
+        "source_revision_id": "75694140",
+        "section": "Infobox",
+        "evidence": "| years2 = 2025–2026\n| clubs2 = → [[Câu lạc bộ bóng đá SHB Đà Nẵng|SHB Đà Nẵng]] (mượn)",
+        "start_time": "2025",
+        "end_time": "2026",
+        "method": "infobox",
+        "origin": "e_df07cf5b01693e8ecdfc"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 63,
+    "edge": {
+      "id": "Ffc2109f346ed8e4f2e",
+      "source_id": "wp_en_54336152",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_70121204",
+      "periods": "[[\"2024\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_90a90447d701d2a1c162"
+    },
+    "source_name": "Ivan Marić (footballer, born 1994)",
+    "target_name": "Isenmulang Kalteng F.C.",
+    "evidence": [
+      {
+        "edge_id": "Ffc2109f346ed8e4f2e",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382367787",
+        "source_revision_id": "1382367787",
+        "section": "Infobox",
+        "evidence": "| years16 = 2024–2025\n| clubs16 = [[Adhyaksa F.C.|Adhyaksa]]",
+        "start_time": "2024",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_90a90447d701d2a1c162"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Adhyaksa mapped to Isenmulang; continuity unverified"
+  },
+  {
+    "sample_number": 64,
+    "edge": {
+      "id": "Fe493afffa4cb647df2",
+      "source_id": "wp_en_19160432",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_14246854",
+      "periods": "[[\"2013\", \"2013\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_d6b00c299ea29518cf31"
+    },
+    "source_name": "Christopher Williams (soccer)",
+    "target_name": "Baltimore Blast",
+    "evidence": [
+      {
+        "edge_id": "Fe493afffa4cb647df2",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382766724",
+        "source_revision_id": "1382766724",
+        "section": "Infobox",
+        "evidence": "| years7 = 2013\n| clubs7 = [[Baltimore Blast]] (indoor)",
+        "start_time": "2013",
+        "end_time": "2013",
+        "method": "infobox",
+        "origin": "e_d6b00c299ea29518cf31"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 65,
+    "edge": {
+      "id": "F27b0209159435a86f2",
+      "source_id": "wp_en_43385046",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_222981",
+      "periods": "[[\"2013\", \"2014\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_abd4234d1049626bb07d"
+    },
+    "source_name": "David Henen",
+    "target_name": "AS Monaco FC",
+    "evidence": [
+      {
+        "edge_id": "F27b0209159435a86f2",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382684979",
+        "source_revision_id": "1382684979",
+        "section": "Infobox",
+        "evidence": "| years2 = 2013–2014\n| clubs2 = → [[AS Monaco FC|Monaco II]] (loan)",
+        "start_time": "2013",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_abd4234d1049626bb07d"
+      }
+    ],
+    "judgment": "incorrect",
+    "reviewer": "assistant_source_review",
+    "notes": "Monaco II incorrectly mapped to senior club"
+  },
+  {
+    "sample_number": 66,
+    "edge": {
+      "id": "F5974a4649b6acff8ba",
+      "source_id": "wp_en_69990353",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_66326484",
+      "periods": "[[\"2020\", \"2020\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_b8a69671c73f1f1d5549"
+    },
+    "source_name": "Bùi Ngọc Long",
+    "target_name": "Trung tâm đào tạo bóng đá trẻ PVF",
+    "evidence": [
+      {
+        "edge_id": "F5974a4649b6acff8ba",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382596624",
+        "source_revision_id": "1382596624",
+        "section": "Infobox",
+        "evidence": "| years3 = 2020\n| clubs3 = → [[PVF Football Academy|PVF]] (loan)",
+        "start_time": "2020",
+        "end_time": "2020",
+        "method": "infobox",
+        "origin": "e_b8a69671c73f1f1d5549"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 67,
+    "edge": {
+      "id": "Fc82b0226972bc159de",
+      "source_id": "wp_en_31503688",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_1787979",
+      "periods": "[[\"2007\", \"2007\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_e71cf339b618ab58f9ab"
+    },
+    "source_name": "Ruy Netto",
+    "target_name": "Paulista Futebol Clube",
+    "evidence": [
+      {
+        "edge_id": "Fc82b0226972bc159de",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382258783",
+        "source_revision_id": "1382258783",
+        "section": "Infobox",
+        "evidence": "| years9 = 2007\n| clubs9 = [[Paulista Futebol Clube|Paulista]]",
+        "start_time": "2007",
+        "end_time": "2007",
+        "method": "infobox",
+        "origin": "e_e71cf339b618ab58f9ab"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 68,
+    "edge": {
+      "id": "F3604272972ce10d98b",
+      "source_id": "wp_en_29466586",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_1742904",
+      "periods": "[[\"2011\", \"2011\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_b58fbb3179795953bb55"
+    },
+    "source_name": "Lucas Gaúcho",
+    "target_name": "Associação Portuguesa de Desportos",
+    "evidence": [
+      {
+        "edge_id": "F3604272972ce10d98b",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383170387",
+        "source_revision_id": "1383170387",
+        "section": "Infobox",
+        "evidence": "| years3 = 2011\n| clubs3 = [[Associação Portuguesa de Desportos|Portuguesa]]",
+        "start_time": "2011",
+        "end_time": "2011",
+        "method": "infobox",
+        "origin": "e_b58fbb3179795953bb55"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 69,
+    "edge": {
+      "id": "F32438e5da203552d58",
+      "source_id": "wp_en_62153616",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_3071245",
+      "periods": "[[\"2004\", \"2005\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_bb1bff6ef639ee521a6a"
+    },
+    "source_name": "Lucas Cantoro",
+    "target_name": "AC Sansovino",
+    "evidence": [
+      {
+        "edge_id": "F32438e5da203552d58",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382448085",
+        "source_revision_id": "1382448085",
+        "section": "Infobox",
+        "evidence": "| years5 = 2004-2005\n| clubs5 = [[A.C. Sansovino]]<ref>[http://www.gubbiofans.it/archivio_news/page_altre_news_0704.asp Mercato: un argentino per la Sansovino] Gubbiofans</ref>",
+        "start_time": "2004",
+        "end_time": "2005",
+        "method": "infobox",
+        "origin": "e_bb1bff6ef639ee521a6a"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 70,
+    "edge": {
+      "id": "Fe366f05bae4a4141d3",
+      "source_id": "wp_en_35167690",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_23066892",
+      "periods": "[[\"2010\", \"2010\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_c6157f386120c357ea68"
+    },
+    "source_name": "Phạm Minh Đức",
+    "target_name": "Câu lạc bộ bóng đá Hà Nội (2006)",
+    "evidence": [
+      {
+        "edge_id": "Fe366f05bae4a4141d3",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382709553",
+        "source_revision_id": "1382709553",
+        "section": "Infobox",
+        "evidence": "| years6 = 2010\n| clubs6 = [[Hanoi T&T F.C.|Hà Nội T&T]]",
+        "start_time": "2010",
+        "end_time": "2010",
+        "method": "infobox",
+        "origin": "e_c6157f386120c357ea68"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 71,
+    "edge": {
+      "id": "F5d04c1ee25164c2e94",
+      "source_id": "wp_en_77703628",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_25434298",
+      "periods": "[[\"2024\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_4db665f47d3aae020d26"
+    },
+    "source_name": "Nguyễn Văn Đạt (cầu thủ bóng đá)",
+    "target_name": "Câu lạc bộ bóng đá Quảng Nam",
+    "evidence": [
+      {
+        "edge_id": "F5d04c1ee25164c2e94",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382587460",
+        "source_revision_id": "1382587460",
+        "section": "Infobox",
+        "evidence": "| years5 = 2024–2025\n| clubs5 = [[Quang Nam FC|Quảng Nam]]",
+        "start_time": "2024",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_4db665f47d3aae020d26"
+      },
+      {
+        "edge_id": "F5d04c1ee25164c2e94",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75544781",
+        "source_revision_id": "75544781",
+        "section": "Infobox",
+        "evidence": "| years5 = 2024–2025\n| clubs5 = [[Câu lạc bộ bóng đá Quảng Nam|Quảng Nam]]",
+        "start_time": "2024",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_4db665f47d3aae020d26"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 72,
+    "edge": {
+      "id": "F4826e9e55dc8b0d696",
+      "source_id": "wp_en_49535610",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_2808759",
+      "periods": "[[\"2024\", \"2024\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_cafad947d95214f4a375"
+    },
+    "source_name": "Orlando Berrío",
+    "target_name": "Tacuary",
+    "evidence": [
+      {
+        "edge_id": "F4826e9e55dc8b0d696",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382186091",
+        "source_revision_id": "1382186091",
+        "section": "Infobox",
+        "evidence": "| years9 = 2024\n| clubs9 = [[Tacuary]]",
+        "start_time": "2024",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_cafad947d95214f4a375"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 73,
+    "edge": {
+      "id": "F7bf115d6fb09c34dbd",
+      "source_id": "wp_en_46192509",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_59038812",
+      "periods": "[[\"2017\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_108ff47336c3be83b9ba"
+    },
+    "source_name": "Victor Mansaray",
+    "target_name": "FC Cincinnati",
+    "evidence": [
+      {
+        "edge_id": "F7bf115d6fb09c34dbd",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383218084",
+        "source_revision_id": "1383218084",
+        "section": "Infobox",
+        "evidence": "| years3 = 2017\n| clubs3 = → [[FC Cincinnati]] (loan)",
+        "start_time": "2017",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_108ff47336c3be83b9ba"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 74,
+    "edge": {
+      "id": "Ff7f6ac34c61d12f4c0",
+      "source_id": "wp_en_74620088",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_14966682",
+      "periods": "[[\"2023\", \"2023\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_af24f05269f103c3951f"
+    },
+    "source_name": "Vũ Minh Hiếu (footballer, born 2002)",
+    "target_name": "Cheonan City FC",
+    "evidence": [
+      {
+        "edge_id": "Ff7f6ac34c61d12f4c0",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382658905",
+        "source_revision_id": "1382658905",
+        "section": "Infobox",
+        "evidence": "| years5 = 2023\n| clubs5 = → [[Cheonan City FC|Cheonan City]] (loan)",
+        "start_time": "2023",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_af24f05269f103c3951f"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 75,
+    "edge": {
+      "id": "F4bb84a9577632ee0d9",
+      "source_id": "wp_en_24359030",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_22727547",
+      "periods": "[[\"2011\", \"2012\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_17a4eed6dced9d207a39"
+    },
+    "source_name": "Đoàn Việt Cường",
+    "target_name": "Câu lạc bộ bóng đá Navibank Sài Gòn",
+    "evidence": [
+      {
+        "edge_id": "F4bb84a9577632ee0d9",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382665832",
+        "source_revision_id": "1382665832",
+        "section": "Infobox",
+        "evidence": "| years3 = 2011–2012\n| clubs3 = [[Navibank Saigon F.C.|Navibank Sài Gòn]]",
+        "start_time": "2011",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_17a4eed6dced9d207a39"
+      },
+      {
+        "edge_id": "F4bb84a9577632ee0d9",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75325933",
+        "source_revision_id": "75325933",
+        "section": "Infobox",
+        "evidence": "| years3 = 2011-2012\n| clubs3 = [[Câu lạc bộ bóng đá Navibank Sài Gòn|Navibank Sài Gòn]]",
+        "start_time": "2011",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_17a4eed6dced9d207a39"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 76,
+    "edge": {
+      "id": "F9b98f785676cc653ff",
+      "source_id": "wp_en_63662733",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_6695602",
+      "periods": "[[\"2025\", \"2026\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_0d921f3de2de261fb0fb"
+    },
+    "source_name": "Júlio César Basílio da Silva",
+    "target_name": "PFC Navbahor Namangan",
+    "evidence": [
+      {
+        "edge_id": "F9b98f785676cc653ff",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382957556",
+        "source_revision_id": "1382957556",
+        "section": "Infobox",
+        "evidence": "| years7 = 2025–2026\n| clubs7 = [[FC Navbahor|Navbahor]]",
+        "start_time": "2025",
+        "end_time": "2026",
+        "method": "infobox",
+        "origin": "e_0d921f3de2de261fb0fb"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 77,
+    "edge": {
+      "id": "F0aae747fec6f7b278e",
+      "source_id": "wp_en_44378547",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_47418671",
+      "periods": "[[\"2024\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_497e7de5a078de54f4f5"
+    },
+    "source_name": "Ismahil Akinade",
+    "target_name": "Terengganu FC",
+    "evidence": [
+      {
+        "edge_id": "F0aae747fec6f7b278e",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383240822",
+        "source_revision_id": "1383240822",
+        "section": "Infobox",
+        "evidence": "| years11 = 2024–2025\n| clubs11 = [[Terengganu FC|Terengganu]]",
+        "start_time": "2024",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_497e7de5a078de54f4f5"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 78,
+    "edge": {
+      "id": "F39a49764d8651f7dd8",
+      "source_id": "wp_en_8678480",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_42558145",
+      "periods": "[[\"2014\", \"2014\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_9347737ea716d0c307c9"
+    },
+    "source_name": "Fikru Teferra",
+    "target_name": "ATK (football club)",
+    "evidence": [
+      {
+        "edge_id": "F39a49764d8651f7dd8",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382155745",
+        "source_revision_id": "1382155745",
+        "section": "Infobox",
+        "evidence": "| years12 = 2014\n| clubs12 = [[Atlético de Kolkata]]",
+        "start_time": "2014",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_9347737ea716d0c307c9"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 79,
+    "edge": {
+      "id": "Fa52671b2a142c903f8",
+      "source_id": "wp_en_34187155",
+      "relation": "NATIONAL_TEAM_MEMBER",
+      "target_id": "wp_vi_3231314",
+      "periods": "[[\"2006\", \"2006\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_2d8a91221304c62d1953"
+    },
+    "source_name": "Hoàng Nhật Nam",
+    "target_name": "Đội tuyển bóng đá nam U-17 quốc gia Việt Nam",
+    "evidence": [
+      {
+        "edge_id": "Fa52671b2a142c903f8",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75394579",
+        "source_revision_id": "75394579",
+        "section": "Infobox",
+        "evidence": "| nationalyears1 = 2006\n| nationalteam1 = [[Đội tuyển bóng đá U-17 quốc gia Việt Nam|U-17 Việt Nam]]",
+        "start_time": "2006",
+        "end_time": "2006",
+        "method": "infobox",
+        "origin": "e_2d8a91221304c62d1953"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 80,
+    "edge": {
+      "id": "F36c834a0f37a1fac1d",
+      "source_id": "wp_en_43517755",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_24141726",
+      "periods": "[[\"2024\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_5cc8352a8752a36e701b"
+    },
+    "source_name": "Arnaud Lusamba",
+    "target_name": "Baniyas Club",
+    "evidence": [
+      {
+        "edge_id": "F36c834a0f37a1fac1d",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382914316",
+        "source_revision_id": "1382914316",
+        "section": "Infobox",
+        "evidence": "| years8 = 2024–2025\n| clubs8 = [[Baniyas Club|Baniyas]]",
+        "start_time": "2024",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_5cc8352a8752a36e701b"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 81,
+    "edge": {
+      "id": "Ff2261ba6bce92d910d",
+      "source_id": "wp_en_23990990",
+      "relation": "NATIONAL_TEAM_MEMBER",
+      "target_id": "wp_en_1145542",
+      "periods": "[[\"2006\", \"2014\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_2ef6ef1760fbf3c8a721"
+    },
+    "source_name": "Lê Tấn Tài",
+    "target_name": "Vietnam national football team",
+    "evidence": [
+      {
+        "edge_id": "Ff2261ba6bce92d910d",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75375826",
+        "source_revision_id": "75375826",
+        "section": "Infobox",
+        "evidence": "| nationalyears2 = 2006–2014\n| nationalteam2 = [[Đội tuyển bóng đá quốc gia Việt Nam|Việt Nam]]",
+        "start_time": "2006",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_2ef6ef1760fbf3c8a721"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 82,
+    "edge": {
+      "id": "F76927561bea7e4c2f1",
+      "source_id": "wp_en_17108961",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337671",
+      "periods": "[[\"2005\", \"2014\"], [\"2006\", \"2013\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_b0e6e1c6c7021fae3c8e;e_f6c7d7c782134da185d5"
+    },
+    "source_name": "Philani",
+    "target_name": "Câu lạc bộ bóng đá Becamex Thành phố Hồ Chí Minh",
+    "evidence": [
+      {
+        "edge_id": "F76927561bea7e4c2f1",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382792750",
+        "source_revision_id": "1382792750",
+        "section": "Infobox",
+        "evidence": "| years2 = 2006–2013\n| clubs2 = [[Bình Dương F.C.|Becamex Bình Dương]]",
+        "start_time": "2006",
+        "end_time": "2013",
+        "method": "infobox",
+        "origin": "e_f6c7d7c782134da185d5"
+      },
+      {
+        "edge_id": "F76927561bea7e4c2f1",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=71068905",
+        "source_revision_id": "71068905",
+        "section": "Infobox",
+        "evidence": "| years2 = 2005–2014\n| clubs2 = [[Câu lạc bộ bóng đá Bình Dương|Becamex Bình Dương]]",
+        "start_time": "2005",
+        "end_time": "2014",
+        "method": "infobox",
+        "origin": "e_b0e6e1c6c7021fae3c8e"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Conflicting EN/VI career intervals and renamed club"
+  },
+  {
+    "sample_number": 83,
+    "edge": {
+      "id": "Fe7632311820d7f3b52",
+      "source_id": "wp_en_19520289",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_23857",
+      "periods": "[[\"2012\", \"2012\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_6508a21f5d286bf05a78"
+    },
+    "source_name": "Juvhel Tsoumou",
+    "target_name": "Plymouth Argyle F.C.",
+    "evidence": [
+      {
+        "edge_id": "Fe7632311820d7f3b52",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382622226",
+        "source_revision_id": "1382622226",
+        "section": "Infobox",
+        "evidence": "| years6 = 2012\n| clubs6 = → [[Plymouth Argyle F.C.|Plymouth Argyle]] (loan)",
+        "start_time": "2012",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_6508a21f5d286bf05a78"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 84,
+    "edge": {
+      "id": "F11264f8c10a2302dcd",
+      "source_id": "wp_en_77016723",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337671",
+      "periods": "[[\"2023\", \"2024\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_17491f486e617bd87871"
+    },
+    "source_name": "Đoàn Anh Việt",
+    "target_name": "Câu lạc bộ bóng đá Becamex Thành phố Hồ Chí Minh",
+    "evidence": [
+      {
+        "edge_id": "F11264f8c10a2302dcd",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382359757",
+        "source_revision_id": "1382359757",
+        "section": "Infobox",
+        "evidence": "| years7 = 2023–2024\n| clubs7 = [[Becamex Binh Duong|Becamex Bình Dương]]",
+        "start_time": "2023",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_17491f486e617bd87871"
+      },
+      {
+        "edge_id": "F11264f8c10a2302dcd",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75638326",
+        "source_revision_id": "75638326",
+        "section": "Infobox",
+        "evidence": "| years7 = 2023–2024\n| clubs7 = [[Câu lạc bộ bóng đá Becamex Bình Dương|Becamex Bình Dương]]",
+        "start_time": "2023",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_17491f486e617bd87871"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 85,
+    "edge": {
+      "id": "Fcd250009d8b9b422f6",
+      "source_id": "wp_en_45372546",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337784",
+      "periods": "[[\"2018\", \"2022\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_ccb2928f0c60132f4411"
+    },
+    "source_name": "Sầm Ngọc Đức",
+    "target_name": "Câu lạc bộ bóng đá Công an Thành phố Hồ Chí Minh (1975)",
+    "evidence": [
+      {
+        "edge_id": "Fcd250009d8b9b422f6",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382732700",
+        "source_revision_id": "1382732700",
+        "section": "Infobox",
+        "evidence": "| years2 = 2018–2022\n| clubs2 = [[Ho Chi Minh City FC|Hồ Chí Minh City]]",
+        "start_time": "2018",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_ccb2928f0c60132f4411"
+      },
+      {
+        "edge_id": "Fcd250009d8b9b422f6",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75630234",
+        "source_revision_id": "75630234",
+        "section": "Infobox",
+        "evidence": "| years2 = 2018–2022\n| clubs2 = [[Câu lạc bộ bóng đá Thành phố Hồ Chí Minh|Thành phố Hồ Chí Minh]]",
+        "start_time": "2018",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_ccb2928f0c60132f4411"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "HCMC club merged with historical police club"
+  },
+  {
+    "sample_number": 86,
+    "edge": {
+      "id": "F7401d03aae038e7e61",
+      "source_id": "wp_en_20876335",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_6695709",
+      "periods": "[[\"2001\", \"2007\"], [\"2001\", \"2008\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_61727111851d7b9e9bc0;e_9ab881d48ebb1ea22256"
+    },
+    "source_name": "Dương Hồng Sơn",
+    "target_name": "Câu lạc bộ bóng đá Sông Lam Nghệ An",
+    "evidence": [
+      {
+        "edge_id": "F7401d03aae038e7e61",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382805627",
+        "source_revision_id": "1382805627",
+        "section": "Infobox",
+        "evidence": "| years1 = 2001–2007\n| clubs1 = [[Song Lam Nghe An FC|Song Lam Nghe An]]",
+        "start_time": "2001",
+        "end_time": "2007",
+        "method": "infobox",
+        "origin": "e_61727111851d7b9e9bc0"
+      },
+      {
+        "edge_id": "F7401d03aae038e7e61",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75485463",
+        "source_revision_id": "75485463",
+        "section": "Infobox",
+        "evidence": "| years1 = 2001–2008\n| clubs1 = [[Câu lạc bộ bóng đá Sông Lam Nghệ An|Sông Lam Nghệ An]]",
+        "start_time": "2001",
+        "end_time": "2008",
+        "method": "infobox",
+        "origin": "e_9ab881d48ebb1ea22256"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Conflicting EN/VI career end years"
+  },
+  {
+    "sample_number": 87,
+    "edge": {
+      "id": "F658e610e52127e0770",
+      "source_id": "wp_en_61909409",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_47029839",
+      "periods": "[[\"2025\", \"\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_42caf6ebdae0b1e01ed0"
+    },
+    "source_name": "Nguyễn Thanh Thảo (cầu thủ bóng đá)",
+    "target_name": "Câu lạc bộ bóng đá Thành phố Đồng Nai",
+    "evidence": [
+      {
+        "edge_id": "F658e610e52127e0770",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382184392",
+        "source_revision_id": "1382184392",
+        "section": "Infobox",
+        "evidence": "| years3 = 2025–\n| clubs3 = [[Dong Nai City FC|Đồng Nai City]]",
+        "start_time": "2025",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_42caf6ebdae0b1e01ed0"
+      },
+      {
+        "edge_id": "F658e610e52127e0770",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75630210",
+        "source_revision_id": "75630210",
+        "section": "Infobox",
+        "evidence": "| years3 = 2025–\n| clubs3 = [[Câu lạc bộ bóng đá Thành phố Đồng Nai|Thành phố Đồng Nai]]",
+        "start_time": "2025",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_42caf6ebdae0b1e01ed0"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 88,
+    "edge": {
+      "id": "F387484eda7b0d93a7f",
+      "source_id": "wp_en_64200991",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_604575",
+      "periods": "[[\"2019\", \"2019\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_92a19b52e25e2e0ebde5"
+    },
+    "source_name": "Wálber",
+    "target_name": "Sport Club do Recife",
+    "evidence": [
+      {
+        "edge_id": "F387484eda7b0d93a7f",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382313282",
+        "source_revision_id": "1382313282",
+        "section": "Infobox",
+        "evidence": "| years4 = 2019\n| clubs4 = → [[Sport Club do Recife|Sport Recife]] (loan)",
+        "start_time": "2019",
+        "end_time": "2019",
+        "method": "infobox",
+        "origin": "e_92a19b52e25e2e0ebde5"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 89,
+    "edge": {
+      "id": "F895c7cb13aff4cdf7d",
+      "source_id": "wp_en_56381747",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_59385263",
+      "periods": "[[\"2025\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_098d3129c4093c4015a6"
+    },
+    "source_name": "Peter Makrillos",
+    "target_name": "Macarthur FC",
+    "evidence": [
+      {
+        "edge_id": "F895c7cb13aff4cdf7d",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382459271",
+        "source_revision_id": "1382459271",
+        "section": "Infobox",
+        "evidence": "| years12 = 2025\n| clubs12 = [[Macarthur FC]]",
+        "start_time": "2025",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_098d3129c4093c4015a6"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 90,
+    "edge": {
+      "id": "Ff90785704efffe415a",
+      "source_id": "wp_en_77080319",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_57244210",
+      "periods": "[[\"2021\", \"2022\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_72fac088fa7cc532ed06"
+    },
+    "source_name": "Vũ Đình Hai",
+    "target_name": "Câu lạc bộ bóng đá Ninh Bình (2015)",
+    "evidence": [
+      {
+        "edge_id": "Ff90785704efffe415a",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382590102",
+        "source_revision_id": "1382590102",
+        "section": "Infobox",
+        "evidence": "| years4 = 2021–2022\n| clubs4 = → [[Phu Dong FC|Phù Đổng]] (loan)",
+        "start_time": "2021",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_72fac088fa7cc532ed06"
+      },
+      {
+        "edge_id": "Ff90785704efffe415a",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75665608",
+        "source_revision_id": "75665608",
+        "section": "Infobox",
+        "evidence": "| years3 = 2021–2022\n| clubs3 = → [[Câu lạc bộ bóng đá Phù Đổng|Phù Đổng]] (mượn)",
+        "start_time": "2021",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_72fac088fa7cc532ed06"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Phu Dong mapped to Ninh Binh; continuity unverified"
+  },
+  {
+    "sample_number": 91,
+    "edge": {
+      "id": "F94702ccee4b03b4f77",
+      "source_id": "wp_en_56964586",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7992822",
+      "periods": "[[\"2014\", \"2015\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_b4bfb43bf572ff1db683"
+    },
+    "source_name": "Alexandros Tanidis",
+    "target_name": "SC Victoria Hamburg",
+    "evidence": [
+      {
+        "edge_id": "F94702ccee4b03b4f77",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383176167",
+        "source_revision_id": "1383176167",
+        "section": "Infobox",
+        "evidence": "| years4 = 2014–2015\n| clubs4 = [[SC Victoria Hamburg|Victoria Hamburg]]",
+        "start_time": "2014",
+        "end_time": "2015",
+        "method": "infobox",
+        "origin": "e_b4bfb43bf572ff1db683"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 92,
+    "edge": {
+      "id": "Fc1ba1c446ca2e8685d",
+      "source_id": "wp_en_53910764",
+      "relation": "NATIONAL_TEAM_MEMBER",
+      "target_id": "wp_en_1145542",
+      "periods": "[[\"2025\", \"\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_7d9184033d5d6e7bb5bc"
+    },
+    "source_name": "Cao Pendant Quang Vinh",
+    "target_name": "Vietnam national football team",
+    "evidence": [
+      {
+        "edge_id": "Fc1ba1c446ca2e8685d",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75597980",
+        "source_revision_id": "75597980",
+        "section": "Infobox",
+        "evidence": "| nationalyears3 = 2025–\n| nationalteam3 = [[Đội tuyển bóng đá quốc gia Việt Nam|Việt Nam]]",
+        "start_time": "2025",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_7d9184033d5d6e7bb5bc"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 93,
+    "edge": {
+      "id": "F5a1562b28f7e80349d",
+      "source_id": "wp_en_70732176",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_47183992",
+      "periods": "[[\"2023\", \"2023\"], [\"2024\", \"2025\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_058322a10db142da2ae0;e_a16add5567b8fbb1747c"
+    },
+    "source_name": "Lê Văn Đô",
+    "target_name": "Câu lạc bộ bóng đá Công an Hà Nội",
+    "evidence": [
+      {
+        "edge_id": "F5a1562b28f7e80349d",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382174625",
+        "source_revision_id": "1382174625",
+        "section": "Infobox",
+        "evidence": "| years3 = 2023\n| clubs3 = → [[Cong An Hanoi FC|Công An Hà Nội]] (loan)",
+        "start_time": "2023",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_a16add5567b8fbb1747c"
+      },
+      {
+        "edge_id": "F5a1562b28f7e80349d",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75574881",
+        "source_revision_id": "75574881",
+        "section": "Infobox",
+        "evidence": "| years3 = 2023\n| clubs3 = → [[Câu lạc bộ bóng đá Công an Hà Nội (1956)|Công an Hà Nội]] (mượn)",
+        "start_time": "2023",
+        "end_time": "2023",
+        "method": "infobox",
+        "origin": "e_a16add5567b8fbb1747c"
+      },
+      {
+        "edge_id": "F5a1562b28f7e80349d",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75574881",
+        "source_revision_id": "75574881",
+        "section": "Infobox",
+        "evidence": "| years4 = 2024–2025\n| clubs4 = → [[Câu lạc bộ bóng đá Công an Hà Nội (1956)|Công an Hà Nội]] (mượn)",
+        "start_time": "2024",
+        "end_time": "2025",
+        "method": "infobox",
+        "origin": "e_058322a10db142da2ae0"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Historical and current Cong An Ha Noi pages combined"
+  },
+  {
+    "sample_number": 94,
+    "edge": {
+      "id": "Fcf381253de3981bcfa",
+      "source_id": "wp_en_59656021",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_12814695",
+      "periods": "[[\"2024\", \"2024\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_a598efcb350af74c8112"
+    },
+    "source_name": "Lucas Silva (footballer, born 1998)",
+    "target_name": "S.C.U. Torreense",
+    "evidence": [
+      {
+        "edge_id": "Fcf381253de3981bcfa",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382784632",
+        "source_revision_id": "1382784632",
+        "section": "Infobox",
+        "evidence": "| years5 = 2024\n| clubs5 = [[S.C.U. Torreense|Torreense]]",
+        "start_time": "2024",
+        "end_time": "2024",
+        "method": "infobox",
+        "origin": "e_a598efcb350af74c8112"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 95,
+    "edge": {
+      "id": "F446f940f2660de7020",
+      "source_id": "wp_en_35171798",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_23066892",
+      "periods": "[[\"2012\", \"2012\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_72d603964f328929c59b"
+    },
+    "source_name": "Nguyễn Xuân Thành",
+    "target_name": "Câu lạc bộ bóng đá Hà Nội (2006)",
+    "evidence": [
+      {
+        "edge_id": "F446f940f2660de7020",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382672968",
+        "source_revision_id": "1382672968",
+        "section": "Infobox",
+        "evidence": "| years4 = 2012\n| clubs4 = [[Hà Nội F.C.|Hà Nội]]",
+        "start_time": "2012",
+        "end_time": "2012",
+        "method": "infobox",
+        "origin": "e_72d603964f328929c59b"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "Ambiguous Hanoi club identity in 2012"
+  },
+  {
+    "sample_number": 96,
+    "edge": {
+      "id": "F15704076a0508cf11b",
+      "source_id": "wp_en_58207215",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_34182908",
+      "periods": "[[\"2015\", \"2017\"], [\"2019\", \"\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_1638ade1113e239426f8;e_84e96b86fff8a9272052"
+    },
+    "source_name": "Trịnh Văn Lợi",
+    "target_name": "Câu lạc bộ bóng đá Thanh Hóa",
+    "evidence": [
+      {
+        "edge_id": "F15704076a0508cf11b",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382196316",
+        "source_revision_id": "1382196316",
+        "section": "Infobox",
+        "evidence": "| years1 = 2015–2017\n| clubs1 = [[FLC Thanh Hóa F.C.|FLC Thanh Hóa]]",
+        "start_time": "2015",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_1638ade1113e239426f8"
+      },
+      {
+        "edge_id": "F15704076a0508cf11b",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75441376",
+        "source_revision_id": "75441376",
+        "section": "Infobox",
+        "evidence": "| years1 = 2015–2017\n| clubs1 = [[Câu lạc bộ bóng đá Thanh Hóa|FLC Thanh Hóa]]",
+        "start_time": "2015",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_1638ade1113e239426f8"
+      },
+      {
+        "edge_id": "F15704076a0508cf11b",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382196316",
+        "source_revision_id": "1382196316",
+        "section": "Infobox",
+        "evidence": "| years3 = 2019–\n| clubs3 = [[Thanh Hóa F.C.|Thanh Hóa]]",
+        "start_time": "2019",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_84e96b86fff8a9272052"
+      },
+      {
+        "edge_id": "F15704076a0508cf11b",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75441376",
+        "source_revision_id": "75441376",
+        "section": "Infobox",
+        "evidence": "| years3 = 2019–\n| clubs3 = [[Câu lạc bộ bóng đá Thanh Hóa|Đông Á Thanh Hóa]]",
+        "start_time": "2019",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_84e96b86fff8a9272052"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 97,
+    "edge": {
+      "id": "F8ffeafb2a8b0cf94c2",
+      "source_id": "wp_en_56545479",
+      "relation": "LOANED_TO",
+      "target_id": "wp_en_43204454",
+      "periods": "[[\"2016\", \"2016\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_dc7a848501046e469fbd"
+    },
+    "source_name": "Bruno Cosendey",
+    "target_name": "Vitória S.C. B",
+    "evidence": [
+      {
+        "edge_id": "F8ffeafb2a8b0cf94c2",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382596445",
+        "source_revision_id": "1382596445",
+        "section": "Infobox",
+        "evidence": "| years2 = 2016\n| clubs2 = → [[Vitória S.C. B|Vitória de Guimarães (B)]] (loan)",
+        "start_time": "2016",
+        "end_time": "2016",
+        "method": "infobox",
+        "origin": "e_dc7a848501046e469fbd"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 98,
+    "edge": {
+      "id": "F087e49aab6ce574da3",
+      "source_id": "wp_en_57231176",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_23066892",
+      "periods": "[[\"2017\", \"2017\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_9d2de8f2ef7115534744"
+    },
+    "source_name": "Nguyễn Vũ Tín",
+    "target_name": "Câu lạc bộ bóng đá Hà Nội (2006)",
+    "evidence": [
+      {
+        "edge_id": "F087e49aab6ce574da3",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383314513",
+        "source_revision_id": "1383314513",
+        "section": "Infobox",
+        "evidence": "| years1 = 2017\n| clubs1 = [[Hanoi FC|Hà Nội]]",
+        "start_time": "2017",
+        "end_time": "2017",
+        "method": "infobox",
+        "origin": "e_9d2de8f2ef7115534744"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  },
+  {
+    "sample_number": 99,
+    "edge": {
+      "id": "Fc8948eab2fe97de502",
+      "source_id": "wp_en_62476079",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_7337784",
+      "periods": "[[\"2025\", \"\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_4f34a235d9fa2234d17b"
+    },
+    "source_name": "Nguyễn Trọng Hùng",
+    "target_name": "Câu lạc bộ bóng đá Công an Thành phố Hồ Chí Minh (1975)",
+    "evidence": [
+      {
+        "edge_id": "Fc8948eab2fe97de502",
+        "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75325748",
+        "source_revision_id": "75325748",
+        "section": "Infobox",
+        "evidence": "| years2 = 2025–\n| clubs2 = [[Câu lạc bộ bóng đá Công an Thành phố Hồ Chí Minh (2025)|Công an Thành phố Hồ Chí Minh]]",
+        "start_time": "2025",
+        "end_time": "",
+        "method": "infobox",
+        "origin": "e_4f34a235d9fa2234d17b"
+      }
+    ],
+    "judgment": "uncertain",
+    "reviewer": "assistant_source_review",
+    "notes": "2025 police club mapped to 1975 historical club"
+  },
+  {
+    "sample_number": 100,
+    "edge": {
+      "id": "Ffec904570ce3068675",
+      "source_id": "wp_en_45618154",
+      "relation": "PLAYED_FOR",
+      "target_id": "wp_en_14140572",
+      "periods": "[[\"2022\", \"2022\"]]",
+      "methods": "infobox",
+      "source_record_ids": "e_6bbc9bf9cfeaa62bc371"
+    },
+    "source_name": "Samuel Nnamani",
+    "target_name": "Bucheon FC 1995",
+    "evidence": [
+      {
+        "edge_id": "Ffec904570ce3068675",
+        "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383354608",
+        "source_revision_id": "1383354608",
+        "section": "Infobox",
+        "evidence": "| years7 = 2022\n| clubs7 = [[Bucheon FC 1995]]",
+        "start_time": "2022",
+        "end_time": "2022",
+        "method": "infobox",
+        "origin": "e_6bbc9bf9cfeaa62bc371"
+      }
+    ],
+    "judgment": "source_supported",
+    "reviewer": "assistant_source_review",
+    "notes": "Displayed subject, relation, linked target and interval agree with cached source excerpt; no independent factual verification."
+  }
+]

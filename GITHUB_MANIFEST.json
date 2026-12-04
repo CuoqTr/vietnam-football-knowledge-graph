@@ -1,0 +1,1152 @@
+{
+  "files": 229,
+  "bytes": 60140585,
+  "note": "Manifest excludes itself. Raw Wikipedia pages, local runtimes, and both assignment snapshots are not included.",
+  "entries": [
+    {
+      "path": ".gitattributes",
+      "bytes": 188,
+      "sha256": "9c88bee39b87b6ce3fe58b2afc7e76ea32adaaf04d1a8016ba271aa78e1bf4d6"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 981,
+      "sha256": "b376a87247d65eb362eec704d47df90fd44a5b91c1373856de152b750cc21c52"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4699,
+      "sha256": "64dbfc90ad887315348df170be84de300d6d5230338024cfc5c903508331acb3"
+    },
+    {
+      "path": "archive/legacy_wiki/README.md",
+      "bytes": 263,
+      "sha256": "7897d7a4d1244f5fa9511aeb88b1faf7264e5837cf7f21ee70346197a836ef4d"
+    },
+    {
+      "path": "archive/legacy_wiki/wiki_edges.csv",
+      "bytes": 847764,
+      "sha256": "3764a30b5799fa9b0ab908afe95da7427ed8a46d9b3de49d1ea00a1704f1af0f"
+    },
+    {
+      "path": "archive/legacy_wiki/wiki_nodes.csv",
+      "bytes": 70424,
+      "sha256": "528e54c5a48f08c766ffa3c34ff4695756ac0fece292667c9f449511f2f942a2"
+    },
+    {
+      "path": "docs/DATASETS.md",
+      "bytes": 4122,
+      "sha256": "daab21f913f1d774dd9fabe1e52f1d73aede9aa1f9212775154df083df69881b"
+    },
+    {
+      "path": "docs/GITHUB.md",
+      "bytes": 3384,
+      "sha256": "1d9320bfe3be520d607c21f3fa9fa91e188386a50b87d453fddc9f9961365492"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "bytes": 7670,
+      "sha256": "6108c6c4d0b4b48b6d7152c13c8a443c8f4e426fc0a4bf23661089421cd28c8f"
+    },
+    {
+      "path": "football_graph/.gitignore",
+      "bytes": 83,
+      "sha256": "dd2d00b90ea5e958bcc8a64b7ad5464755454a862450979d33a0c7a037b19858"
+    },
+    {
+      "path": "football_graph/PIPELINE.md",
+      "bytes": 9245,
+      "sha256": "f1579b10b271cdded4f6b06a446ab126acfe77864c4435e913cecd1026383336"
+    },
+    {
+      "path": "football_graph/README.md",
+      "bytes": 7844,
+      "sha256": "265e7abd8258cd01cd00da4ed5d17d01479d21b417262a2541d36c3fda852e45"
+    },
+    {
+      "path": "football_graph/audit_new/README.md",
+      "bytes": 7593,
+      "sha256": "ed24fbbf4881cca01281adf16171f4cdd82518855147d28ef4b9deb454ac34f8"
+    },
+    {
+      "path": "football_graph/audit_new/audit_summary.json",
+      "bytes": 1476,
+      "sha256": "9986a0c170cd4ba71e54dd337a9e64a51372ecf1daeebcbf4cecf428ee895d84"
+    },
+    {
+      "path": "football_graph/audit_new/change_log.csv",
+      "bytes": 1041568,
+      "sha256": "34be0c12c535e2a46b5682bd80a89ad35a86402fead434489dfa023e242741c6"
+    },
+    {
+      "path": "football_graph/audit_new/edges_need_review.csv",
+      "bytes": 1204926,
+      "sha256": "3ad0e1889d6c6e6a34c0956fb9f99b85b82af38a137c9a10badec54608e5d2ea"
+    },
+    {
+      "path": "football_graph/audit_new/edges_normalized.csv",
+      "bytes": 1747527,
+      "sha256": "00f9a6b32bbeb97732e8d45544cf12cb1c018609a60749456a9a07a2aa335d17"
+    },
+    {
+      "path": "football_graph/audit_new/edges_source_supported.csv",
+      "bytes": 542780,
+      "sha256": "cee2f8cda5461fd3aeb0d0725a2e508c0316f7d5ccd1432e19b02fdb5f3ca545"
+    },
+    {
+      "path": "football_graph/audit_new/evidence.csv",
+      "bytes": 641639,
+      "sha256": "f751aa8a29e37bc88cb9a0ac6df09b28c0168349cffe4a7cd7c321c9b26c0d8b"
+    },
+    {
+      "path": "football_graph/audit_new/live_url_check.json",
+      "bytes": 3438,
+      "sha256": "04ba48626a9837974da7f3bc08c1cea713c06cc8eab18cdbe4ed76192a724c31"
+    },
+    {
+      "path": "football_graph/audit_new/missing_titles.json",
+      "bytes": 2105,
+      "sha256": "779f11a8cddb9915f511305ade8b313d97b5cd6314efb87fcce2044bea421f87"
+    },
+    {
+      "path": "football_graph/audit_new/node_issues.csv",
+      "bytes": 367,
+      "sha256": "9caa648861fc33a144ce3b058e448da026679de108c00c083735dbcc3749b752"
+    },
+    {
+      "path": "football_graph/audit_new/node_mapping.csv",
+      "bytes": 12357,
+      "sha256": "a8f7ac867e454c099a3527fc855ed28bc3e2f6287c87a179d5e3f7a8fc924331"
+    },
+    {
+      "path": "football_graph/audit_new/nodes_normalized.csv",
+      "bytes": 134400,
+      "sha256": "a754864513d0f2efec02ca7218ce0ceb88a8516ce91fff411cf2153b5d92e00f"
+    },
+    {
+      "path": "football_graph/audit_new/nodes_source_supported.csv",
+      "bytes": 119511,
+      "sha256": "da2497ee6eb0006f55b8771cdebc92cf8eceae8f8519626c83f0ad2bf274587a"
+    },
+    {
+      "path": "football_graph/audit_new/quarantined_edges.csv",
+      "bytes": 1246,
+      "sha256": "7cdfdc66542b87efb31054b8169a2703d12a17603999f19ed683c8be5d8ea953"
+    },
+    {
+      "path": "football_graph/audit_new/source_checks.csv",
+      "bytes": 103448,
+      "sha256": "3ceab252ac697d287ac8cba6c0f30e3b856eee782daa43fcc0259bf1cddccfec"
+    },
+    {
+      "path": "football_graph/audit_user_graph.py",
+      "bytes": 12038,
+      "sha256": "834f652f175244952ead24782f62b2dfce92536f33e10569e176c5104c96542d"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_5/library_file_transfer.py",
+      "bytes": 16285,
+      "sha256": "d0385de4b634c4a6d4c26a83b40ee4ff33461e42473ce8c0387460be2465e314"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_5/library_hosted_apps.py",
+      "bytes": 15837,
+      "sha256": "7958642b88cde925aaca036989de1028c0864eb6d82a9cb175ebf9380cb9677b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_5/page-1.png",
+      "bytes": 199602,
+      "sha256": "9a1259f6791620b8a2ddc8af5374b7b3ba8c8e9de2c2a9aedb745f2ac98205b5"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_5/page-2.png",
+      "bytes": 167371,
+      "sha256": "ebfa42556484cb40034d7565624275d23d2e75e6ddc41297274ca340dfb50dbd"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_5/preview.pdf",
+      "bytes": 120492,
+      "sha256": "9bb62650f8740c3836324b8df709052b7a071b221ea4552090ad2b4d8197fdff"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_5/preview.typ",
+      "bytes": 555,
+      "sha256": "c305863517eaf3add586b7ab3baba8d1548dd62ac02770f1cc23f0cdd4be4946"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/combined.pdf",
+      "bytes": 496507,
+      "sha256": "663fda3e280f096a9f2f808d69ca76f30703197ff6906d7e64e6fd64f3ac91d3"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/combined.typ",
+      "bytes": 595,
+      "sha256": "034b9757c36d3e0da510fcbc2537e308f88a71e2f8ec3bcb1d4d2bc836194000"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/library_file_transfer.py",
+      "bytes": 16285,
+      "sha256": "d0385de4b634c4a6d4c26a83b40ee4ff33461e42473ce8c0387460be2465e314"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/library_hosted_apps.py",
+      "bytes": 15837,
+      "sha256": "7958642b88cde925aaca036989de1028c0864eb6d82a9cb175ebf9380cb9677b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/page-1.png",
+      "bytes": 105054,
+      "sha256": "e1255f76be49cd44036dedd246f04b4e86bf624cb31364a64dbdbc11ffaa459c"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/page-2.png",
+      "bytes": 94762,
+      "sha256": "b55c5a7b09a084f22d3db4c08f80666d10b7af4df2d386c90943e1003cf42287"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/page-3.png",
+      "bytes": 128523,
+      "sha256": "0548fa4293e266756c9389eb874f37f6f054a56286a836e39ae415c8a4745e8a"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/page-4.png",
+      "bytes": 167092,
+      "sha256": "2f23e64b3790e36ecd1f6185357cc51a17466fea22935cb4d89dd1e5fa6e9765"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/preview.pdf",
+      "bytes": 456685,
+      "sha256": "65058fdf39a271407d50ec909c9cb2b4b88a339392f29f7ae030a7870f006a52"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_chuong_6_7/preview.typ",
+      "bytes": 561,
+      "sha256": "e854054b21111cee7fad1ddbedd3bbacbcd61d0bcf89a5dd6ecac522ef1a5948"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_ket_luan/chapter5.typ",
+      "bytes": 5001,
+      "sha256": "4cfbe3c96eb608e03f407b18f84fced64743c050ce87d4de1d17e0d4d76b1e39"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_ket_luan/combined.pdf",
+      "bytes": 512440,
+      "sha256": "f4d25381f6d76aa9223a5cf0cd79a03ee96d3f69260af7e6832f3143adc04a09"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_ket_luan/combined.typ",
+      "bytes": 623,
+      "sha256": "f3100cd5b461146d7cb455c4f3603169fc086193187e39eec810aa7cca627e91"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_ket_luan/library_file_transfer.py",
+      "bytes": 16285,
+      "sha256": "d0385de4b634c4a6d4c26a83b40ee4ff33461e42473ce8c0387460be2465e314"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_ket_luan/library_hosted_apps.py",
+      "bytes": 15837,
+      "sha256": "7958642b88cde925aaca036989de1028c0864eb6d82a9cb175ebf9380cb9677b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_ket_luan/page-1.png",
+      "bytes": 151034,
+      "sha256": "83ea73b5be664b247a61a56bc8375d8b4feb749fd654f4030b4717cc48adf8e7"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_ket_luan/preview.typ",
+      "bytes": 562,
+      "sha256": "3b63f3d1a1f7c1f4feb0bf956bb1fcd025aaf096b921ef2e31d359b158ab2f71"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_1_2/library_file_transfer.py",
+      "bytes": 16285,
+      "sha256": "d0385de4b634c4a6d4c26a83b40ee4ff33461e42473ce8c0387460be2465e314"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_1_2/library_hosted_apps.py",
+      "bytes": 15837,
+      "sha256": "7958642b88cde925aaca036989de1028c0864eb6d82a9cb175ebf9380cb9677b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_1_2/page-1.png",
+      "bytes": 191676,
+      "sha256": "cf22e859875f5661bef404c98ea2bcc9ec500958d64d832601c912afe80b1819"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_1_2/page-2.png",
+      "bytes": 157338,
+      "sha256": "330859e7482b149f375b5d17ce570cc63dfa9c0c71e093c2ac3e009b20b5d78e"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_1_2/preview.pdf",
+      "bytes": 146137,
+      "sha256": "4e852270ce7f7968be1aa6ca84b0d01557af9dddb1199ba59d57c3ad8e380c56"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_1_2/preview.typ",
+      "bytes": 599,
+      "sha256": "8e97a02df0a0e86a44e47298ee171109434d856b1977ceb9e94595f154c1999d"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_2_revision/preview.pdf",
+      "bytes": 155643,
+      "sha256": "a265732de6d51340954acaf00db919ea7382d841347f4837f0cf3d656af2da44"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_2_revision/preview.typ",
+      "bytes": 368,
+      "sha256": "a570a3217afcc7175f0df20f3c78513ff4715f856ee7cf95415243e49413c556"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_2_revision/transfer/library_file_transfer.py",
+      "bytes": 16285,
+      "sha256": "d0385de4b634c4a6d4c26a83b40ee4ff33461e42473ce8c0387460be2465e314"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_2_revision/transfer/library_hosted_apps.py",
+      "bytes": 15837,
+      "sha256": "7958642b88cde925aaca036989de1028c0864eb6d82a9cb175ebf9380cb9677b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/page-1.png",
+      "bytes": 363984,
+      "sha256": "4b315a25ed0da9e4660764b504674b1bce9eafd3c53dace523772b5f78fe0334"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/page-2.png",
+      "bytes": 513680,
+      "sha256": "56dcda386185d44868f9ad36c843bf567e68d151f98d743cab7ff013e911f65b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/page-3.png",
+      "bytes": 506255,
+      "sha256": "9c3aad979a5726848202cd35901f37b16d1538fe435a33ffe220fe90534fc03f"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/page-4.png",
+      "bytes": 126163,
+      "sha256": "654df5732eab86871e4179fa3380de981666f9b265ba76b81da3564464c52f9e"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/preview.pdf",
+      "bytes": 210680,
+      "sha256": "f5f5b27e3c733594d0c563d3d561ba0ac7a79a5ceb59b5f4fde3bd1407dee23a"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/preview.typ",
+      "bytes": 376,
+      "sha256": "68664a63562ec81d2eab8cfb5fcab7a2d45f3654c396cb7ba1441ca7982e4696"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/transfer/library_file_transfer.py",
+      "bytes": 16285,
+      "sha256": "d0385de4b634c4a6d4c26a83b40ee4ff33461e42473ce8c0387460be2465e314"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_muc_4_revision/transfer/library_hosted_apps.py",
+      "bytes": 15837,
+      "sha256": "7958642b88cde925aaca036989de1028c0864eb6d82a9cb175ebf9380cb9677b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/chapter.typ",
+      "bytes": 5001,
+      "sha256": "4cfbe3c96eb608e03f407b18f84fced64743c050ce87d4de1d17e0d4d76b1e39"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/library_file_transfer.py",
+      "bytes": 16285,
+      "sha256": "d0385de4b634c4a6d4c26a83b40ee4ff33461e42473ce8c0387460be2465e314"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/library_hosted_apps.py",
+      "bytes": 15837,
+      "sha256": "7958642b88cde925aaca036989de1028c0864eb6d82a9cb175ebf9380cb9677b"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/page-1.png",
+      "bytes": 165875,
+      "sha256": "adaf5ea630c3aa9e0fb293910178b0fb958eb6af178c576c6d5dd3339decd16a"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/page-2.png",
+      "bytes": 172925,
+      "sha256": "6e85c52667b9e6e10b50e99f8a245f0d5dc64e05b6283062d1b707e0862ac365"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/page-3.png",
+      "bytes": 50816,
+      "sha256": "2063f1c332d4ca9a64a7066b0091f69d7115333b53bda22cc3b7072fe6097a08"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/preview.pdf",
+      "bytes": 127090,
+      "sha256": "965f631ddd2e0e8f0b3439d97578689a0fdb4960f63864ca9bf30c3ae187da9a"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/.qa_preprocess/preview.typ",
+      "bytes": 549,
+      "sha256": "e598c2759e1f80f7f4c0e6c73e9722eceaf664e810c1cb5535d1e8efbadba5de"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/README.md",
+      "bytes": 1114,
+      "sha256": "fd2f78978b0ce1fe90082521ac2441f3d490e7082aa7f6c0feb669da0dd261ff"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/ban-xem.typ",
+      "bytes": 539,
+      "sha256": "362cd427fe9a1425b3a8784cdc2d89418673218b780b10c96eb00047746550ff"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/chuong-5-7.typ",
+      "bytes": 17524,
+      "sha256": "069ee40e4bd5ee77c5c6f10056f7374dbc091fa86093ada7e1174f2a0dee8d26"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/chuong-5-neo4j.typ",
+      "bytes": 7074,
+      "sha256": "7565e0cb3c4e50671a5105dbfdb152faabd3e6085a871bdd62599585af155793"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/chuong-6-7-neo4j.typ",
+      "bytes": 9400,
+      "sha256": "acb26bc475165b840b33643765f1c5ffde99296266b167dcd5e23faea0239981"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/chuong-8-ket-luan.typ",
+      "bytes": 2715,
+      "sha256": "1aa2f56c624929da61d35f6d57418a98ea35f3cf79ab7244dfd93eb3eed34efc"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/hinh-neo4j/mang-ket-qua.png",
+      "bytes": 258899,
+      "sha256": "6c5eec72743e20968f693138c548587dee381a39fa42e0fd3c13f2456aac33ae"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/hinh-neo4j/xep-hang.png",
+      "bytes": 83725,
+      "sha256": "0145da4fed2aa39c08c4268fd937ba1050767657936560fdaf04a796690a4605"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/hinh/phan-bo-quan-he.png",
+      "bytes": 162966,
+      "sha256": "86095f9864444fa088b7d21206c955a17448319aa08742eabcf533dabeb4957f"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/hinh/toan-mang.png",
+      "bytes": 399287,
+      "sha256": "2ae5bd84d106c205a7e763b491244b79127cf238331337ae54a5a5f31ecf95f5"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/hinh/tra-cuu-nut.png",
+      "bytes": 189335,
+      "sha256": "d1d0862f6425b97cd9e25a40492c871fdd054f9d9a8c210d009b63536b1e318a"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/hinh/xep-hang.png",
+      "bytes": 144692,
+      "sha256": "cb04a480d5aa3b9daedaf1d9d2eea2af5be0d1c78d66f0ee5011cfa6648465ad"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/muc-1-2-gioi-thieu-thiet-ke-mang.typ",
+      "bytes": 8403,
+      "sha256": "4cbddf290cb2bf37ab1330a8888e8be5f841d5733c5bf101ad4f88cc25df677a"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/muc-2-1-den-2-3-thu-thap-xu-ly.typ",
+      "bytes": 11838,
+      "sha256": "ee4d9e159252c1b25af1e390f58a84925783e08ad136e56607b7fade8d995581"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/muc-4-1-den-4-3-phan-tich-mang.typ",
+      "bytes": 13146,
+      "sha256": "bde4a32494829e5ee0589ba19483f8e7729c49446150442cef07ce016f92df8c"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/output/pdf/chuong-5-7.pdf",
+      "bytes": 933905,
+      "sha256": "00b58d642db8216cb727a251049415afb454441cbd80cbfe72501b42bf1a1ee1"
+    },
+    {
+      "path": "football_graph/bao_cao_typst/tien-xu-ly-du-lieu.typ",
+      "bytes": 4246,
+      "sha256": "98ea2f5362874012db45015a3a50aac2e39012298661043a3d15fb375ddca146"
+    },
+    {
+      "path": "football_graph/build_assignment_network.py",
+      "bytes": 8942,
+      "sha256": "bfda472c504f0a431b6bbe7d6ee680cd02b1509525b8fa61a0f6ea4593b0dced"
+    },
+    {
+      "path": "football_graph/build_dataset.py",
+      "bytes": 9197,
+      "sha256": "e0f32575e5810b4b4695d525d4115b309325ba99065a425874b7d5a1cd8a3a95"
+    },
+    {
+      "path": "football_graph/build_topic_network.py",
+      "bytes": 19115,
+      "sha256": "90a53d905f2df92ca5be358864dfcfaf70e869db80f43c4d081c7c43002470ea"
+    },
+    {
+      "path": "football_graph/clean_neo4j/BAO_CAO.md",
+      "bytes": 5686,
+      "sha256": "0739a1cde4b0ea034cca671afa6ce5dff0106db20bba89a6dbbc386652b70a78"
+    },
+    {
+      "path": "football_graph/clean_neo4j/DumpApi.java",
+      "bytes": 1408,
+      "sha256": "7e570922c505bc57212658e584235f66e4166412e3336a1aba9b3c9eb9bed92d"
+    },
+    {
+      "path": "football_graph/clean_neo4j/DumpInspect.java",
+      "bytes": 3000,
+      "sha256": "4afc8746f9b13b743622c505ce40571078cfc36a31bc3deb21ac2b17c00dafb3"
+    },
+    {
+      "path": "football_graph/clean_neo4j/EmbeddedCypher.java",
+      "bytes": 1874,
+      "sha256": "de7774e33b54cff9a05770a85df0205563357b6756340a5b6a6b3c80918f044e"
+    },
+    {
+      "path": "football_graph/clean_neo4j/analyze_clean.py",
+      "bytes": 16130,
+      "sha256": "636be3cc5d1df2669591082417975367445b49d9d0b0c618e77929a3d9716788"
+    },
+    {
+      "path": "football_graph/clean_neo4j/make_report.py",
+      "bytes": 8208,
+      "sha256": "bdd974f49b80219fb0391d8ad5726a7dd4a8b2c032d50ff1e4b1f7e0524aa29c"
+    },
+    {
+      "path": "football_graph/clean_neo4j/node_metrics.csv",
+      "bytes": 210139,
+      "sha256": "591a66982055889c3819ec395d939904d1288d9a720c46da004a568f9fb6dde3"
+    },
+    {
+      "path": "football_graph/clean_neo4j/queries.cypher",
+      "bytes": 1195,
+      "sha256": "791275ae6a7c20858e143840af8dee8cecccece8065aeb23d298562317498578"
+    },
+    {
+      "path": "football_graph/clean_neo4j/rankings.png",
+      "bytes": 83725,
+      "sha256": "0145da4fed2aa39c08c4268fd937ba1050767657936560fdaf04a796690a4605"
+    },
+    {
+      "path": "football_graph/clean_neo4j/stats.json",
+      "bytes": 2819,
+      "sha256": "bb8be0352ed4c1d6fdf7c070ac321eea21eb4e9ccab825787516d1e4f3320d8e"
+    },
+    {
+      "path": "football_graph/clean_neo4j/vn_football_network.html",
+      "bytes": 2468749,
+      "sha256": "a2d1bc87605683981bdeee40f0d024764466657112c2662c942402387ac89df8"
+    },
+    {
+      "path": "football_graph/cleaned_2026_11_09/vn_football_edges_clean.csv",
+      "bytes": 2421557,
+      "sha256": "9e92bac37227edda4575233836af95b61f0d8ca77cb2dd02f789e9e9501f57b5"
+    },
+    {
+      "path": "football_graph/cleaned_2026_11_09/vn_football_nodes_clean.csv",
+      "bytes": 184321,
+      "sha256": "29da203a0057ade68954b07bde6a1e902a6db00796f6f643d122e6ee7fcbc773"
+    },
+    {
+      "path": "football_graph/collect_expanded_scope.py",
+      "bytes": 4108,
+      "sha256": "429f5c6c6e899523a1850f870501e51c3ef2764f553532a534c606575883e914"
+    },
+    {
+      "path": "football_graph/collect_wikipedia.py",
+      "bytes": 1627,
+      "sha256": "070b0637fcf657aaf67757a38f27b4dadb21e3893becb461e7e81d49360e43f6"
+    },
+    {
+      "path": "football_graph/discover_assignment_rosters.py",
+      "bytes": 2962,
+      "sha256": "ca05706717c8d636e64d5ac3e4597622620a6873747b994b9bdcf9f38c44400d"
+    },
+    {
+      "path": "football_graph/domestic_scope_reviews.json",
+      "bytes": 597,
+      "sha256": "4bfb523495cce402bc352bfd4c01b19316211a852037594cc9342b0231c654e6"
+    },
+    {
+      "path": "football_graph/evaluate_extraction.py",
+      "bytes": 2659,
+      "sha256": "51c93999c8a4c92324d955c08085a4b1a2e95721361184d808465295980c0b9e"
+    },
+    {
+      "path": "football_graph/extract_relations.py",
+      "bytes": 13254,
+      "sha256": "fbf2cac34a82e921e6ab1449d0c33eeceef3993b831fc4065477ada73c62b4a4"
+    },
+    {
+      "path": "football_graph/input_original.txt",
+      "bytes": 11470,
+      "sha256": "ea08626645c5b09fb48c27e1abf9f6069c12b74afb7a173c945f3691592bcd0e"
+    },
+    {
+      "path": "football_graph/network_analysis/README.md",
+      "bytes": 3958,
+      "sha256": "70731cf0de5de8f872cb234bf55927e39f323f64be6661e8b5b2d1fcb13180ea"
+    },
+    {
+      "path": "football_graph/network_analysis/REPORT.md",
+      "bytes": 6989,
+      "sha256": "5e0f4d04f14fecf2200329172a4e8c78294601b70fabe6d1bfccfcb03eca2f3c"
+    },
+    {
+      "path": "football_graph/network_analysis/analyze.py",
+      "bytes": 13912,
+      "sha256": "501ade5af06ab12c6c2fdfd3135652a91b50e711cde8a2244b54fcf73cbfb344"
+    },
+    {
+      "path": "football_graph/network_analysis/communities.csv",
+      "bytes": 1772,
+      "sha256": "d32924bf301cbd6de70bf3533d6d31599f509b824da6f5bd81f9b35c909e4f89"
+    },
+    {
+      "path": "football_graph/network_analysis/database_verification.json",
+      "bytes": 500,
+      "sha256": "7701e3540eedf649160cfa67fa4bae598b80db22e7070acf65b557dec5ac09b5"
+    },
+    {
+      "path": "football_graph/network_analysis/graph_data.json",
+      "bytes": 1407089,
+      "sha256": "dfab417178bf0718f663d5d634066b5a233d36a53a602c08c7f853db6f28cfa2"
+    },
+    {
+      "path": "football_graph/network_analysis/import_neo4j.py",
+      "bytes": 4344,
+      "sha256": "4b664017a2bcafb76898e5bb317f5af1edceed1a26715bfad44e5f2e2fad88a9"
+    },
+    {
+      "path": "football_graph/network_analysis/neo4j_query_results.json",
+      "bytes": 201989,
+      "sha256": "de3af12b2e6d5bf57b391b080800006339aa663e67c279c4d4c25102596313e2"
+    },
+    {
+      "path": "football_graph/network_analysis/network.graphml",
+      "bytes": 2128266,
+      "sha256": "ad6fb4daf95521bb458e42f7d1ca801d5771552c3114e5651c0aa0aa70b3aa87"
+    },
+    {
+      "path": "football_graph/network_analysis/network.html",
+      "bytes": 1416453,
+      "sha256": "4e22e335614bf6c552b39cf6b5c2af94e88dc6f1a9c2e706a4c5a36da83b60f0"
+    },
+    {
+      "path": "football_graph/network_analysis/network.png",
+      "bytes": 642108,
+      "sha256": "1fe42617f04506d069d72582d0f68f9d4401733fe73fbf9a23e0807f7a56b53b"
+    },
+    {
+      "path": "football_graph/network_analysis/node_metrics.csv",
+      "bytes": 166913,
+      "sha256": "f00c0ef0c1953b53b432a149971d4bd432e31c803bbbd6cb492f251e9d7e6c6d"
+    },
+    {
+      "path": "football_graph/network_analysis/queries.cypher",
+      "bytes": 1844,
+      "sha256": "74f3f666b21e15a00ce46ebe8fdd36655dbaac07946500e21ef927abb2851154"
+    },
+    {
+      "path": "football_graph/network_analysis/rankings.png",
+      "bytes": 109024,
+      "sha256": "671832ac99627f33ea55fd31cc93732b728146ab2fa67f9c3f4dc484bc1808a0"
+    },
+    {
+      "path": "football_graph/network_analysis/requirements.txt",
+      "bytes": 152,
+      "sha256": "a29cd669c918e46dff8effc11903c4bcea1abedd783966788f7fe19fbd2460f4"
+    },
+    {
+      "path": "football_graph/network_analysis/run_queries.py",
+      "bytes": 1654,
+      "sha256": "b7208a4a3e12c71d7406cd1ad9f9202d6730b341c98011fefcebc63d0976db41"
+    },
+    {
+      "path": "football_graph/network_analysis/start_neo4j.ps1",
+      "bytes": 456,
+      "sha256": "a3c595cb58449f4d42a0ef0da9a68534ec178b8cf77b55875f43eace4df4de9c"
+    },
+    {
+      "path": "football_graph/network_analysis/stats.json",
+      "bytes": 3411,
+      "sha256": "7c8d561cf00703f49a54c3a6b07c92f1955eff1ca4eebcdc70e497980d52738b"
+    },
+    {
+      "path": "football_graph/network_analysis/top_betweenness.csv",
+      "bytes": 5516,
+      "sha256": "c2facbcd883bf821e4d70f72bd2c3b682c00509b810a0bbd22d735ec73bbb8ac"
+    },
+    {
+      "path": "football_graph/network_analysis/top_degree.csv",
+      "bytes": 5506,
+      "sha256": "e453d0c72c0f0c45ac9e24595745c1250a4c42dfe713b12a80ea6b3d026c6087"
+    },
+    {
+      "path": "football_graph/network_analysis/top_kcore.csv",
+      "bytes": 5337,
+      "sha256": "1fde1d56fec871e7879332176316dd58413f584d5f95e75c7e1876a7854d6050"
+    },
+    {
+      "path": "football_graph/network_analysis/top_pagerank.csv",
+      "bytes": 5376,
+      "sha256": "d32994809c6abbf10333bdc87d9f6a116e3b8894e5f9faadd88966418210aa4d"
+    },
+    {
+      "path": "football_graph/network_analysis/verify_viewer.py",
+      "bytes": 2255,
+      "sha256": "a9e80e07b0c29e2418fc881ba443d704e0a4b2fc88edbc4e7a857f34d67beb67"
+    },
+    {
+      "path": "football_graph/network_analysis/viewer_desktop.png",
+      "bytes": 189335,
+      "sha256": "d1d0862f6425b97cd9e25a40492c871fdd054f9d9a8c210d009b63536b1e318a"
+    },
+    {
+      "path": "football_graph/network_analysis/viewer_mobile.png",
+      "bytes": 83227,
+      "sha256": "fe15e9bf5e96294b2afa0c9f4f2a2781f320ddd514c43129b677c49040d4b0d5"
+    },
+    {
+      "path": "football_graph/network_analysis/viewer_template.html",
+      "bytes": 9347,
+      "sha256": "eb14769222efd7eed514ff173eb5ac2b64c57c0adae71c941200b674772d99c5"
+    },
+    {
+      "path": "football_graph/network_analysis/viewer_verification.json",
+      "bytes": 286,
+      "sha256": "f01f1fd86a97f6e641544cb895b57c8220640bc191d6aaeffcde2890fdb99202"
+    },
+    {
+      "path": "football_graph/new/vn_football_edges_n.csv",
+      "bytes": 758615,
+      "sha256": "1e7a3dd747fe08a59ecbfd242aa34ebe2f47f3d3436c0f54cbea35cb67068edf"
+    },
+    {
+      "path": "football_graph/new/vn_football_nodes_n.csv",
+      "bytes": 129803,
+      "sha256": "884d5041f3095b86cd5557de9d1b0294f6b2263b55869e93839d65d3b03ac2ef"
+    },
+    {
+      "path": "football_graph/output/edges.csv",
+      "bytes": 8084,
+      "sha256": "813b1d2450c493365954102f80dc7d39d796a055adee82cfcab40657a01accf3"
+    },
+    {
+      "path": "football_graph/output/edges_review.csv",
+      "bytes": 16599,
+      "sha256": "78e7f4cfb8b6cdf778dda0c8da058a38564698532533896a91fa124589aac4ff"
+    },
+    {
+      "path": "football_graph/output/knowledge_graph_fixed.txt",
+      "bytes": 9374,
+      "sha256": "2b194f80f2120e7d979308c346bfe02693bcb62e8243f3e65d3406bb39ffd608"
+    },
+    {
+      "path": "football_graph/output/nodes.csv",
+      "bytes": 876,
+      "sha256": "8d9c3aceb21a434ca54961f615e82cfbc205371d75a60f855638f153822bcec5"
+    },
+    {
+      "path": "football_graph/output/nodes_review.csv",
+      "bytes": 13401,
+      "sha256": "d06df28abf3b31c112f69749dadfb70032fb7fc0db0e75661f90492d83778657"
+    },
+    {
+      "path": "football_graph/output/stats.json",
+      "bytes": 1293,
+      "sha256": "86738b06d7b911abe9d0da2ff0a176a44dbbc409b8428532a054565734d7cf38"
+    },
+    {
+      "path": "football_graph/pipeline.py",
+      "bytes": 903,
+      "sha256": "d65620f7af94b43baf2bb796f8a1d2dda65d8ce8baacadced556d1f166b17bdf"
+    },
+    {
+      "path": "football_graph/pipeline_data/aliases.json",
+      "bytes": 141428,
+      "sha256": "1f2445bd89f400e9a33f9c1965b87712094e1d960557c2bc0e8f1c03e6e12a4b"
+    },
+    {
+      "path": "football_graph/pipeline_data/candidates.json",
+      "bytes": 13247390,
+      "sha256": "43d6c2e8045ae875ab5febb3cededf9f7309c86e1c776ce4f3b0b8c0e5b954cb"
+    },
+    {
+      "path": "football_graph/pipeline_data/expanded_collection_plan.json",
+      "bytes": 10680,
+      "sha256": "bac5b91ad747f0bda3c1ad3df707fdb204a6b32728deffab7ebf183b13e52ead"
+    },
+    {
+      "path": "football_graph/pipeline_data/expanded_missing_titles.json",
+      "bytes": 9915,
+      "sha256": "c1b667f5675835f481583d72746e45647c95b898feac33ebff150b45316bbe4b"
+    },
+    {
+      "path": "football_graph/pipeline_data/extraction_issues.json",
+      "bytes": 389976,
+      "sha256": "31f814d0dd29f43ddff91d3dddc4de04fff0351a989c8f5977b72915f9897798"
+    },
+    {
+      "path": "football_graph/pipeline_data/extraction_manifest.json",
+      "bytes": 271797,
+      "sha256": "feb69107e7ee012dd407446a68474159e7c8c19e0607f3cc1880acdeff812ff1"
+    },
+    {
+      "path": "football_graph/pipeline_data/output/edges.csv",
+      "bytes": 1323464,
+      "sha256": "3109a67c9f1e7ff4e5d9541c4bbd37f6d2a454a1f71f08141ef2e7ee764a7865"
+    },
+    {
+      "path": "football_graph/pipeline_data/output/evidence.csv",
+      "bytes": 4352923,
+      "sha256": "57e24a487623fd2d29950e54c2626c939687a2c088c42c577ddf8ed809f72793"
+    },
+    {
+      "path": "football_graph/pipeline_data/output/manual_audit_initial_unlabeled.json",
+      "bytes": 214414,
+      "sha256": "c31b3f7136977bdff1240a75ae0e07c936ecb5ad3ab421dec414e8cadb47123a"
+    },
+    {
+      "path": "football_graph/pipeline_data/output/nlp_candidates.csv",
+      "bytes": 311164,
+      "sha256": "9a700448b41b047ba8617b42d8bc3adbc78e0ca1cd68ff8de93cbd3c07647e38"
+    },
+    {
+      "path": "football_graph/pipeline_data/output/nodes.csv",
+      "bytes": 690841,
+      "sha256": "b8957cfee61732d419dc4ae91cbab662560ce4b6c3259aec3f4c430705e6c1db"
+    },
+    {
+      "path": "football_graph/pipeline_data/output/review_queue.csv",
+      "bytes": 1199318,
+      "sha256": "d473de1f65c1a9f220f80eddec32554af4358e47e9e2c5f9e5a00599bf513d25"
+    },
+    {
+      "path": "football_graph/pipeline_data/output/stats.json",
+      "bytes": 1453,
+      "sha256": "abf6eff2444043ebe5d70270b6aeb4fa6d2164d00c87bd25019db96b1ebfb9f0"
+    },
+    {
+      "path": "football_graph/pipeline_data/resolution_manifest.json",
+      "bytes": 95,
+      "sha256": "a7e698b6962694d257b02c6052b2b3d3de7c234d26824903cac82d964caeb9e0"
+    },
+    {
+      "path": "football_graph/pipeline_data/seeds.json",
+      "bytes": 855334,
+      "sha256": "fa33f4cbc67cc2857ad1828d646d92263c7a0a0c8755a57b7f2e11617728525e"
+    },
+    {
+      "path": "football_graph/pipeline_data/type_cache_v1.json",
+      "bytes": 219288,
+      "sha256": "89455b62addfccd28c3ce26d65c5505b79242743238d5d8b21be4364411429a6"
+    },
+    {
+      "path": "football_graph/rebuild_expanded_network.py",
+      "bytes": 31735,
+      "sha256": "891be3b6d3a1b728bc66f40b6dad125a09b648aae63e45c0bd72598b67e7f439"
+    },
+    {
+      "path": "football_graph/relation_schema.json",
+      "bytes": 2621,
+      "sha256": "b14a55d5669b3dce3c7f35c60afa49638fc4f892b5cd43082cc4bd10a2995a9e"
+    },
+    {
+      "path": "football_graph/release/README.md",
+      "bytes": 8301,
+      "sha256": "3996ba79049ffbcae7d86fc6bba5c71b83538e80795cc237a5c4c7be05b462c5"
+    },
+    {
+      "path": "football_graph/release/edge_audit_100.json",
+      "bytes": 126138,
+      "sha256": "905bf896dbcf33339046ad9f7518c217ab3d8263b01bd04f8c138a6c321fb8fe"
+    },
+    {
+      "path": "football_graph/release/edge_evidence.csv",
+      "bytes": 2583061,
+      "sha256": "6d642ccdc7afe24a1d3f4e2b9ce365d54cae119ff825ac3e523ab4bd60c2d947"
+    },
+    {
+      "path": "football_graph/release/excluded_records.csv",
+      "bytes": 48778,
+      "sha256": "1d171eb480f4d61643ac1873284054073173bcfc0cd98c2161b6decc33d1a15c"
+    },
+    {
+      "path": "football_graph/release/import_neo4j.cypher",
+      "bytes": 4679,
+      "sha256": "d5e98f127013b9e2560055e1f66ba32150312171cdb0348d3b75d7f51bfc3afa"
+    },
+    {
+      "path": "football_graph/release/independent_audit_200.csv",
+      "bytes": 17335,
+      "sha256": "f5bbbc361be1b9023e05ab1a728057ccc590d516cf9f433192ca8ae8da29941c"
+    },
+    {
+      "path": "football_graph/release/nlp_review_log.json",
+      "bytes": 17417,
+      "sha256": "2230e29300ec8ef74a4e382036317029dad4538a4b2289196bee3fdc9fd07c9f"
+    },
+    {
+      "path": "football_graph/release/stats.json",
+      "bytes": 907,
+      "sha256": "0665d949cc1d3f8cc49ba9544b438c4b7eafe395aa19942127d4fb9254a69a7d"
+    },
+    {
+      "path": "football_graph/release/validation.json",
+      "bytes": 240,
+      "sha256": "bdccc30a9d029483a7dfcebd9954dc6a88ac3bef7e8f27cdccd882f2f65df56e"
+    },
+    {
+      "path": "football_graph/release/vn_football_edges.csv",
+      "bytes": 1171395,
+      "sha256": "c278f764cf92984f67646ad1ecdf17451e1e1fd26a05ec49a2b79da1209a2b5a"
+    },
+    {
+      "path": "football_graph/release/vn_football_nodes.csv",
+      "bytes": 590986,
+      "sha256": "789c367f230f9081193598720faaa18799bc0caa3f2f3199f92514016f0dae09"
+    },
+    {
+      "path": "football_graph/release_graph.py",
+      "bytes": 6497,
+      "sha256": "0aa06682ef0e4bc955f0d5b15861a382ddf1513ae2234a4b34fd6a06e259cee4"
+    },
+    {
+      "path": "football_graph/release_review_exclusions.json",
+      "bytes": 1447,
+      "sha256": "07a725e56193e580cfe4a5753a6135d85bbc4e9308d37b505a682114f21c9d9f"
+    },
+    {
+      "path": "football_graph/render_topic_network.py",
+      "bytes": 3760,
+      "sha256": "e36f885d9294d9e481dba55824bcf0451238b5fc7c5406188e042f76741b43eb"
+    },
+    {
+      "path": "football_graph/repair_graph.py",
+      "bytes": 9985,
+      "sha256": "01188f4721a83aa46827e424a7bf146f4035e2683db3baf09286879167e47f98"
+    },
+    {
+      "path": "football_graph/requirements.txt",
+      "bytes": 24,
+      "sha256": "28abddaf522d3541ccdbba525b42a5b3e534bed876b996d57a0cd5e464aee4c0"
+    },
+    {
+      "path": "football_graph/resolve_entities.py",
+      "bytes": 1587,
+      "sha256": "5c4743886d92d570b3445e8b0f2ffa4cbf8d886452366563a0b864193d5e1b0e"
+    },
+    {
+      "path": "football_graph/reviewed_competition_context.json",
+      "bytes": 1883,
+      "sha256": "b69ae0b4c42641ad7dd96f5e21dad076f7ef96ded733b0601a41f598dad8f866"
+    },
+    {
+      "path": "football_graph/reviewed_facts.json",
+      "bytes": 14415,
+      "sha256": "a6743f4f9d7ce9aec67aa9b6dfc95c57f835500acab7b253082edb0a3da51907"
+    },
+    {
+      "path": "football_graph/reviewed_nlp_release.json",
+      "bytes": 8198,
+      "sha256": "87f7b1dc80fc0da639b438b021853b8c0035f7a5ba2f8bcb6c9b979f15d29031"
+    },
+    {
+      "path": "football_graph/score_release_audit.py",
+      "bytes": 1130,
+      "sha256": "25193458d01293027893cb6e2fbb0ee2dea8f7f0949b84a5b5cedfdedcffd642"
+    },
+    {
+      "path": "football_graph/survey/BAO_CAO_KHAO_SAT.md",
+      "bytes": 8824,
+      "sha256": "deabfe4a3aff90a391b22bcb56f365668d366205c53587bec71fef814f5b1ed0"
+    },
+    {
+      "path": "football_graph/survey/article_inventory.csv",
+      "bytes": 462302,
+      "sha256": "e33b6ceafc3bcb99712666a3a3cb44512230bb6815fbc736e7a8c2b3009a41da"
+    },
+    {
+      "path": "football_graph/survey/career_sample.csv",
+      "bytes": 4595,
+      "sha256": "12f52e899edc2ee805eead91c85a67a1910707ac1b670a7262dccdf48dbc3543"
+    },
+    {
+      "path": "football_graph/survey/career_sample_summary.json",
+      "bytes": 422,
+      "sha256": "0635a3da3a190558d6e1ffb737bf51473df7d722f2d3227eaa23ad068d30fc2b"
+    },
+    {
+      "path": "football_graph/survey/category_counts.csv",
+      "bytes": 9074,
+      "sha256": "32078a2eaf1fbc1481a63447ceba2a6d9af070d005add7d2ec1c1061c9a34fe7"
+    },
+    {
+      "path": "football_graph/survey/foreign_list_entries.csv",
+      "bytes": 73386,
+      "sha256": "2d4d913e69f4edbb2b703eb4e72b58d5f6be26173784aafe902b583e1c449096"
+    },
+    {
+      "path": "football_graph/survey/foreign_players_list.wikitext",
+      "bytes": 75514,
+      "sha256": "f14f54698eb5a744396b306ecb0ca9bda913f54b9ac6c43947df3ec09f4a7753"
+    },
+    {
+      "path": "football_graph/survey/list_summary.json",
+      "bytes": 495,
+      "sha256": "3a9c80f867861a072c069757b8a4af45dc3cf49be2486a717a76551e5127872c"
+    },
+    {
+      "path": "football_graph/survey/summary.json",
+      "bytes": 836,
+      "sha256": "028b0ecfaf0aef66712a2474efb4a20dafd3f7654aee4e22fbeb82059728a808"
+    },
+    {
+      "path": "football_graph/survey_career_sample.py",
+      "bytes": 2291,
+      "sha256": "c562f9c5b47ba08b7131acd1fa56d6096378ab2c2e930e75753f1d68896fef37"
+    },
+    {
+      "path": "football_graph/survey_lists.py",
+      "bytes": 2721,
+      "sha256": "13da84d7a3dfdb3a37d741d773b6d6f382a08006d233f8fc5bcce5ed49b600c5"
+    },
+    {
+      "path": "football_graph/survey_scale.py",
+      "bytes": 7805,
+      "sha256": "12edf5b43c1ee36f86eda216f2cba621cd08030eec7edbc8d3ea77c3cfdf8ecd"
+    },
+    {
+      "path": "football_graph/test_assignment_network.py",
+      "bytes": 2056,
+      "sha256": "54426d80c1fd17a6a91e9b190a34b9f136193fb8e4076dffeb95d722c5545b6f"
+    },
+    {
+      "path": "football_graph/test_expanded_network.py",
+      "bytes": 5145,
+      "sha256": "898bf9f92906e5a24cc09132970a5a19834f30b6c2ced2cdc4785a98faeb72d8"
+    },
+    {
+      "path": "football_graph/test_extraction.py",
+      "bytes": 4840,
+      "sha256": "6a5579cdeed9fd870f954312e30606807b7cff6f3f70e6b33b707a81b74c0128"
+    },
+    {
+      "path": "football_graph/test_topic_network.py",
+      "bytes": 3377,
+      "sha256": "409a40765b5050a71e602cd9ade084a8c39faf4fb425296b5dcbb06a3b6637d8"
+    },
+    {
+      "path": "football_graph/topic_network/README.md",
+      "bytes": 8467,
+      "sha256": "ee1a3a5926a9def5df03d99ba452200bcc462090fbf2720d70ff97722d8331ff"
+    },
+    {
+      "path": "football_graph/topic_network/coach_player_context.csv",
+      "bytes": 4494,
+      "sha256": "04d6a546d0ab38c29c35e381384086c3a1689c7e635fb35bb093c0cc0afe7d19"
+    },
+    {
+      "path": "football_graph/topic_network/coach_player_network.png",
+      "bytes": 149503,
+      "sha256": "2a241638548c01f26549d24f614ab539ad0a6e3c171b552a28f99ad266dbb56c"
+    },
+    {
+      "path": "football_graph/topic_network/competition_evidence.csv",
+      "bytes": 1048,
+      "sha256": "f044b639a50c6864cadd002dbca9ca520b7c57a0a52d496dc8df88462535076a"
+    },
+    {
+      "path": "football_graph/topic_network/edges.csv",
+      "bytes": 642710,
+      "sha256": "ff8ff6712e0e6f0e71924d164fab6a2279b0306ef40bd737038248b8c78fff6c"
+    },
+    {
+      "path": "football_graph/topic_network/evidence.csv",
+      "bytes": 1059688,
+      "sha256": "331feeaf4f55ed28b676960c155ed03db66812da52c66e897ed75f2ef88ed9b5"
+    },
+    {
+      "path": "football_graph/topic_network/movement_events.csv",
+      "bytes": 99440,
+      "sha256": "0774c6bf17e8fa280cf0c420c28d0d3c18b1cbaaa5dc6d36efe5f3eee734ec6d"
+    },
+    {
+      "path": "football_graph/topic_network/network.graphml",
+      "bytes": 1015685,
+      "sha256": "fee3be368198383479fe6e4655501ad91e847d3b9f7a533612efcf412a826698"
+    },
+    {
+      "path": "football_graph/topic_network/nodes.csv",
+      "bytes": 133742,
+      "sha256": "030d751832944a0680d422f2de2a74781fa353f944b4a8bc20aa745ba88ae965"
+    },
+    {
+      "path": "football_graph/topic_network/people_edges.csv",
+      "bytes": 3656,
+      "sha256": "b6a3e4ba7005621d3c7d5114ee79490dca56eac703a10020809714e98e4b2bfb"
+    },
+    {
+      "path": "football_graph/topic_network/people_network.graphml",
+      "bytes": 105196,
+      "sha256": "002b86541c2f8f31db3e71056aa98ec321c6e8ead6923588cd291f90f95fce68"
+    },
+    {
+      "path": "football_graph/topic_network/people_nodes.csv",
+      "bytes": 93467,
+      "sha256": "bc4bb7452c00db8887d3058a098fa9eda3fd3cc4e5b53b31e69d1bda7d9ef91a"
+    },
+    {
+      "path": "football_graph/topic_network/scope_review.csv",
+      "bytes": 257329,
+      "sha256": "76f363b7060886c53cdc94931c7ef2ee1aa6eee77b4403d08dd05bc603986fcc"
+    },
+    {
+      "path": "football_graph/topic_network/stats.json",
+      "bytes": 1119,
+      "sha256": "74bb957f34e9178e2d76dfaf1d86757855e994d36d36a9ec2ff572e69c558858"
+    },
+    {
+      "path": "football_graph/vn_football_edges.csv",
+      "bytes": 556549,
+      "sha256": "80ab300d7d990aabf8f9a440d6538247e16482deec6e84d3249fda36751cbd63"
+    },
+    {
+      "path": "football_graph/vn_football_nodes.csv",
+      "bytes": 92762,
+      "sha256": "054282adea737281d30176536b49f5e6d1b512a4f2de1864bd3701165655f350"
+    },
+    {
+      "path": "football_graph/wiki_client.py",
+      "bytes": 3470,
+      "sha256": "78f1c2a66c8ff4d18c325b925a8707e4b99880288e9b5d7b7e8e1d87b4cb20f8"
+    },
+    {
+      "path": "football_graph/write_run_report.py",
+      "bytes": 4375,
+      "sha256": "854a16bea5e1123535a9f845622c6e667b98ce7e441ed8accd12c53c7f0f9d73"
+    },
+    {
+      "path": "requirements-analysis.txt",
+      "bytes": 123,
+      "sha256": "dff0add5557aa6958d1ffd4f80c8c2373958cb094df9dcb410e8e4a9aafc3bfe"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 81,
+      "sha256": "bb27c08b0d1a8abbf42e9d2b3761129e3cd083cb08363bcad5dbe70c823a67c6"
+    },
+    {
+      "path": "scripts/export_github.py",
+      "bytes": 3928,
+      "sha256": "d91187f31786c4b924bad0c57c78e588c5e8e0554b78946a4869c72cf95086ec"
+    }
+  ]
+}

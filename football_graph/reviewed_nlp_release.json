@@ -1,0 +1,222 @@
+[
+  {
+    "candidate_id": "c_6601c799eabb64af9e37",
+    "decision": "accept",
+    "event_year": "2017",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_cad7de3345936510252a",
+    "decision": "accept",
+    "event_year": "2012",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_bcaecc72d38479b3c650",
+    "decision": "accept",
+    "event_year": "2017",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_320894d7ae3d21ecd0d6",
+    "decision": "accept",
+    "event_year": "2013",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_febca7493c90b5da72f9",
+    "decision": "accept",
+    "event_year": "2017",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_2a8c1fecb53079e9724f",
+    "decision": "accept",
+    "event_year": "2019",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_eabaaf7e4e92590c5d99",
+    "decision": "accept",
+    "event_year": "2020",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_5587163dee4504525737",
+    "decision": "accept",
+    "event_year": "2022",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_9f7861635eff85d55762",
+    "decision": "accept",
+    "event_year": "2018",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_668b205755777eb79022",
+    "decision": "accept",
+    "event_year": "2010",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_c0b606a40cb4722eed3e",
+    "decision": "accept",
+    "event_year": "2023",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_8cdf15b7c8e907e71d8b",
+    "decision": "accept",
+    "event_year": "2023",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_b8ad215cc855d6903dba",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_f3d0f59b2a020b869e50",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_d8244f5dd1bdcb7a773a",
+    "decision": "accept",
+    "event_year": "2021",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_e6fc00a1a6b7a3e727f6",
+    "decision": "accept",
+    "event_year": "2025",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_46359be08b09f259c2a9",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_58a4765e519fcbcd0f52",
+    "decision": "accept",
+    "event_year": "2016",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_2fdbb3a01b4a86eb4f2e",
+    "decision": "accept",
+    "event_year": "2005",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_bfed86f8ce14e8bacc36",
+    "decision": "accept",
+    "event_year": "2023",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_c425abedd7956ce0b0b1",
+    "decision": "accept",
+    "event_year": "2024",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_34870305d9b39797beaf",
+    "decision": "accept",
+    "event_year": "2021",
+    "reviewer": "assistant_source_review",
+    "notes": "Explicit actor, action and target in cached Wikipedia sentence; event year checked. Not independent human annotation."
+  },
+  {
+    "candidate_id": "c_79b8a5a9b568459836e6",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Opponent coach"
+  },
+  {
+    "candidate_id": "c_03d2ef5552cb91a44d60",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Coach replacement"
+  },
+  {
+    "candidate_id": "c_ae40b7630e146bacef55",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Coach replacement"
+  },
+  {
+    "candidate_id": "c_d50a1409a60e8c98c180",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Loan, not permanent transfer"
+  },
+  {
+    "candidate_id": "c_c7cc181ac8a1547b6bde",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Historical club mismatch"
+  },
+  {
+    "candidate_id": "c_1d3bccd1b517a6854f0a",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Reserve team mismatch"
+  },
+  {
+    "candidate_id": "c_93665421dd2a85699697",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Youth academy move"
+  },
+  {
+    "candidate_id": "c_d367d0868cc542d53a52",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Youth academy move"
+  },
+  {
+    "candidate_id": "c_796572854046a1c3a750",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Youth academy move"
+  },
+  {
+    "candidate_id": "c_e8c2c95eaddfb10fa828",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "Wrong event year"
+  },
+  {
+    "candidate_id": "c_86c547d4cb615ce4bf87",
+    "decision": "reject",
+    "reviewer": "assistant_source_review",
+    "notes": "2026 outside scope"
+  }
+]

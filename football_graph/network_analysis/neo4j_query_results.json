@@ -1,0 +1,5223 @@
+{
+  "status": "passed",
+  "queries_executed": 9,
+  "results": [
+    {
+      "query": "MATCH (n:VNFootball {dataset:'vn_football_original_csv'}) RETURN count(n) AS nodes",
+      "rows": [
+        {
+          "nodes": 746
+        }
+      ]
+    },
+    {
+      "query": "MATCH (:VNFootball {dataset:'vn_football_original_csv'})-[r {dataset:'vn_football_original_csv'}]->(:VNFootball {dataset:'vn_football_original_csv'})\nRETURN type(r) AS relation_type, r.relation_vi AS relationship, count(*) AS edges ORDER BY edges DESC",
+      "rows": [
+        {
+          "relation_type": "COACHED_BY",
+          "relationship": "Chịu sự chỉ đạo của HLV",
+          "edges": 2604
+        },
+        {
+          "relation_type": "PLAYED_FOR",
+          "relationship": "Thi đấu tại CLB",
+          "edges": 1487
+        },
+        {
+          "relation_type": "CALLED_UP",
+          "relationship": "Triệu tập đội tuyển quốc gia",
+          "edges": 1461
+        },
+        {
+          "relation_type": "TEAMMATE",
+          "relationship": "Đồng đội tại CLB",
+          "edges": 1029
+        },
+        {
+          "relation_type": "FAVORED_NATIONAL",
+          "relationship": "Trọng dụng đội tuyển quốc gia",
+          "edges": 956
+        },
+        {
+          "relation_type": "TRANSFERRED_TO",
+          "relationship": "Chuyển nhượng giữa các CLB",
+          "edges": 814
+        },
+        {
+          "relation_type": "LOANED_TO",
+          "relationship": "Cho mượn giữa các CLB",
+          "edges": 430
+        },
+        {
+          "relation_type": "YOUTH_TRAINED_AT",
+          "relationship": "Đào tạo trẻ tại CLB",
+          "edges": 367
+        },
+        {
+          "relation_type": "PROMOTED",
+          "relationship": "Đôn lên đội 1",
+          "edges": 184
+        },
+        {
+          "relation_type": "COACHED_CLUB",
+          "relationship": "Huấn luyện tại CLB",
+          "edges": 177
+        },
+        {
+          "relation_type": "COACHED_NATIONAL",
+          "relationship": "Huấn luyện đội tuyển quốc gia",
+          "edges": 44
+        },
+        {
+          "relation_type": "ASSISTANT_CLUB",
+          "relationship": "Trợ lý huấn luyện tại CLB",
+          "edges": 35
+        },
+        {
+          "relation_type": "ASSISTANT_NATIONAL",
+          "relationship": "Trợ lý huấn luyện đội tuyển quốc gia",
+          "edges": 13
+        },
+        {
+          "relation_type": "FAVORED_CLUB",
+          "relationship": "Trọng dụng tại CLB",
+          "edges": 2
+        }
+      ]
+    },
+    {
+      "query": "MATCH (n:VNFootball {dataset:'vn_football_original_csv'}) RETURN n.kind AS kind,count(*) AS nodes ORDER BY nodes DESC",
+      "rows": [
+        {
+          "kind": "Cầu thủ",
+          "nodes": 501
+        },
+        {
+          "kind": "Câu lạc bộ",
+          "nodes": 132
+        },
+        {
+          "kind": "Cầu thủ & Huấn luyện viên",
+          "nodes": 93
+        },
+        {
+          "kind": "Đội tuyển quốc gia",
+          "nodes": 13
+        },
+        {
+          "kind": "Huấn luyện viên",
+          "nodes": 7
+        }
+      ]
+    },
+    {
+      "query": "MATCH (n:VNFootball {dataset:'vn_football_original_csv'}) RETURN n.id,n.name,n.kind,n.pagerank ORDER BY n.pagerank DESC,n.id LIMIT 20",
+      "rows": [
+        {
+          "n.id": "CLB00120",
+          "n.name": "Thành phố Hồ Chí Minh",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.03667336903342956
+        },
+        {
+          "n.id": "CLB00098",
+          "n.name": "Xi măng Xuân Thành Sài Gòn",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.03326963029562638
+        },
+        {
+          "n.id": "CLB00038",
+          "n.name": "Hà Nội",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.031120818671440818
+        },
+        {
+          "n.id": "CLB00114",
+          "n.name": "Lam Sơn Thanh Hóa",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.02926140387839252
+        },
+        {
+          "n.id": "CLB00100",
+          "n.name": "SHB Đà Nẵng",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.02795148913442253
+        },
+        {
+          "n.id": "CLB00046",
+          "n.name": "Hải Phòng",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.02626342449074135
+        },
+        {
+          "n.id": "CLB00007",
+          "n.name": "Bình Dương",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.025821150740821096
+        },
+        {
+          "n.id": "CLB00020",
+          "n.name": "Công an Hà Nội",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.025238432839227096
+        },
+        {
+          "n.id": "CLB00033",
+          "n.name": "Thành phố Đồng Nai",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.024594015331034082
+        },
+        {
+          "n.id": "CLB00054",
+          "n.name": "Hồng Lĩnh Hà Tĩnh",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.024355234196532915
+        },
+        {
+          "n.id": "CLB00023",
+          "n.name": "Công an nhân dân",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.022032824070741475
+        },
+        {
+          "n.id": "CLB00052",
+          "n.name": "Hoàng Anh Gia Lai",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.021735829599704354
+        },
+        {
+          "n.id": "CLB00060",
+          "n.name": "Khatoco Khánh Hòa",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.021436483723293546
+        },
+        {
+          "n.id": "CLB00071",
+          "n.name": "Thép Xanh Nam Định",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.020241189797823876
+        },
+        {
+          "n.id": "CLB00016",
+          "n.name": "Cần Thơ",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.01883446257082176
+        },
+        {
+          "n.id": "CLB00122",
+          "n.name": "Thể Công – Viettel",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.017743074153324843
+        },
+        {
+          "n.id": "CLB00094",
+          "n.name": "Quảng Nam",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.01729395623447968
+        },
+        {
+          "n.id": "CLB00003",
+          "n.name": "Bắc Ninh",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.017245315258603938
+        },
+        {
+          "n.id": "CLB00006",
+          "n.name": "Bình Định",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.01708459703251926
+        },
+        {
+          "n.id": "CLB00113",
+          "n.name": "Than Quảng Ninh",
+          "n.kind": "Câu lạc bộ",
+          "n.pagerank": 0.016698515300338102
+        }
+      ]
+    },
+    {
+      "query": "MATCH (n:VNFootball {dataset:'vn_football_original_csv'}) RETURN n.id,n.name,n.betweenness,n.degree,n.kcore ORDER BY n.betweenness DESC,n.id LIMIT 20",
+      "rows": [
+        {
+          "n.id": "DTQG00002",
+          "n.name": "Đội tuyển bóng đá quốc gia Việt Nam",
+          "n.betweenness": 0.10487046277492584,
+          "n.degree": 275,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "DTQG00005",
+          "n.name": "Đội tuyển bóng đá U-23 quốc gia Việt Nam",
+          "n.betweenness": 0.06707253828795917,
+          "n.degree": 252,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00055",
+          "n.name": "Huế",
+          "n.betweenness": 0.038778214231422824,
+          "n.degree": 45,
+          "n.kcore": 16
+        },
+        {
+          "n.id": "CLB00122",
+          "n.name": "Thể Công – Viettel",
+          "n.betweenness": 0.032917434817002635,
+          "n.degree": 119,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00046",
+          "n.name": "Hải Phòng",
+          "n.betweenness": 0.03215363723570792,
+          "n.degree": 123,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00038",
+          "n.name": "Hà Nội",
+          "n.betweenness": 0.03206127300078572,
+          "n.degree": 148,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00120",
+          "n.name": "Thành phố Hồ Chí Minh",
+          "n.betweenness": 0.029617497294629237,
+          "n.degree": 138,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00052",
+          "n.name": "Hoàng Anh Gia Lai",
+          "n.betweenness": 0.028840845717376294,
+          "n.degree": 116,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "PHLV00016",
+          "n.name": "Hoàng Văn Phúc",
+          "n.betweenness": 0.027347489225653682,
+          "n.degree": 174,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "PHLV00013",
+          "n.name": "Hoàng Anh Tuấn",
+          "n.betweenness": 0.02405865564056116,
+          "n.degree": 152,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "PHLV00039",
+          "n.name": "Nguyễn Hữu Thắng",
+          "n.betweenness": 0.02345601195120649,
+          "n.degree": 158,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00098",
+          "n.name": "Xi măng Xuân Thành Sài Gòn",
+          "n.betweenness": 0.021960723127135234,
+          "n.degree": 133,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "PHLV00076",
+          "n.name": "Trương Việt Hoàng",
+          "n.betweenness": 0.020642182775307206,
+          "n.degree": 141,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00114",
+          "n.name": "Lam Sơn Thanh Hóa",
+          "n.betweenness": 0.0206205838601585,
+          "n.degree": 120,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00100",
+          "n.name": "SHB Đà Nẵng",
+          "n.betweenness": 0.02002327233695564,
+          "n.degree": 112,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00071",
+          "n.name": "Thép Xanh Nam Định",
+          "n.betweenness": 0.019956111274804275,
+          "n.degree": 101,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00020",
+          "n.name": "Công an Hà Nội",
+          "n.betweenness": 0.019643320762778308,
+          "n.degree": 96,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00007",
+          "n.name": "Bình Dương",
+          "n.betweenness": 0.018493058029784265,
+          "n.degree": 111,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "CLB00105",
+          "n.name": "Sông Lam Nghệ Tĩnh",
+          "n.betweenness": 0.018222125087046334,
+          "n.degree": 93,
+          "n.kcore": 19
+        },
+        {
+          "n.id": "PHLV00023",
+          "n.name": "Lê Huỳnh Đức",
+          "n.betweenness": 0.018095744770754336,
+          "n.degree": 121,
+          "n.kcore": 19
+        }
+      ]
+    },
+    {
+      "query": "MATCH (n:VNFootball {dataset:'vn_football_original_csv'}) RETURN n.community AS community,count(*) AS nodes ORDER BY nodes DESC",
+      "rows": [
+        {
+          "community": 0,
+          "nodes": 191
+        },
+        {
+          "community": 1,
+          "nodes": 140
+        },
+        {
+          "community": 2,
+          "nodes": 123
+        },
+        {
+          "community": 3,
+          "nodes": 96
+        },
+        {
+          "community": 4,
+          "nodes": 75
+        },
+        {
+          "community": 5,
+          "nodes": 69
+        },
+        {
+          "community": 6,
+          "nodes": 17
+        },
+        {
+          "community": 28,
+          "nodes": 1
+        },
+        {
+          "community": 29,
+          "nodes": 1
+        },
+        {
+          "community": 30,
+          "nodes": 1
+        },
+        {
+          "community": 31,
+          "nodes": 1
+        },
+        {
+          "community": 32,
+          "nodes": 1
+        },
+        {
+          "community": 33,
+          "nodes": 1
+        },
+        {
+          "community": 34,
+          "nodes": 1
+        },
+        {
+          "community": 35,
+          "nodes": 1
+        },
+        {
+          "community": 36,
+          "nodes": 1
+        },
+        {
+          "community": 37,
+          "nodes": 1
+        },
+        {
+          "community": 38,
+          "nodes": 1
+        },
+        {
+          "community": 39,
+          "nodes": 1
+        },
+        {
+          "community": 40,
+          "nodes": 1
+        },
+        {
+          "community": 27,
+          "nodes": 1
+        },
+        {
+          "community": 41,
+          "nodes": 1
+        },
+        {
+          "community": 7,
+          "nodes": 1
+        },
+        {
+          "community": 8,
+          "nodes": 1
+        },
+        {
+          "community": 9,
+          "nodes": 1
+        },
+        {
+          "community": 10,
+          "nodes": 1
+        },
+        {
+          "community": 11,
+          "nodes": 1
+        },
+        {
+          "community": 12,
+          "nodes": 1
+        },
+        {
+          "community": 13,
+          "nodes": 1
+        },
+        {
+          "community": 14,
+          "nodes": 1
+        },
+        {
+          "community": 15,
+          "nodes": 1
+        },
+        {
+          "community": 16,
+          "nodes": 1
+        },
+        {
+          "community": 17,
+          "nodes": 1
+        },
+        {
+          "community": 18,
+          "nodes": 1
+        },
+        {
+          "community": 19,
+          "nodes": 1
+        },
+        {
+          "community": 20,
+          "nodes": 1
+        },
+        {
+          "community": 21,
+          "nodes": 1
+        },
+        {
+          "community": 22,
+          "nodes": 1
+        },
+        {
+          "community": 23,
+          "nodes": 1
+        },
+        {
+          "community": 24,
+          "nodes": 1
+        },
+        {
+          "community": 25,
+          "nodes": 1
+        },
+        {
+          "community": 26,
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "query": "MATCH (n:VNFootball {dataset:'vn_football_original_csv'}) RETURN n.component AS component,count(*) AS nodes ORDER BY nodes DESC",
+      "rows": [
+        {
+          "component": 0,
+          "nodes": 711
+        },
+        {
+          "component": 22,
+          "nodes": 1
+        },
+        {
+          "component": 23,
+          "nodes": 1
+        },
+        {
+          "component": 24,
+          "nodes": 1
+        },
+        {
+          "component": 25,
+          "nodes": 1
+        },
+        {
+          "component": 26,
+          "nodes": 1
+        },
+        {
+          "component": 27,
+          "nodes": 1
+        },
+        {
+          "component": 28,
+          "nodes": 1
+        },
+        {
+          "component": 29,
+          "nodes": 1
+        },
+        {
+          "component": 30,
+          "nodes": 1
+        },
+        {
+          "component": 31,
+          "nodes": 1
+        },
+        {
+          "component": 32,
+          "nodes": 1
+        },
+        {
+          "component": 33,
+          "nodes": 1
+        },
+        {
+          "component": 34,
+          "nodes": 1
+        },
+        {
+          "component": 21,
+          "nodes": 1
+        },
+        {
+          "component": 35,
+          "nodes": 1
+        },
+        {
+          "component": 1,
+          "nodes": 1
+        },
+        {
+          "component": 2,
+          "nodes": 1
+        },
+        {
+          "component": 3,
+          "nodes": 1
+        },
+        {
+          "component": 4,
+          "nodes": 1
+        },
+        {
+          "component": 5,
+          "nodes": 1
+        },
+        {
+          "component": 6,
+          "nodes": 1
+        },
+        {
+          "component": 7,
+          "nodes": 1
+        },
+        {
+          "component": 8,
+          "nodes": 1
+        },
+        {
+          "component": 9,
+          "nodes": 1
+        },
+        {
+          "component": 10,
+          "nodes": 1
+        },
+        {
+          "component": 11,
+          "nodes": 1
+        },
+        {
+          "component": 12,
+          "nodes": 1
+        },
+        {
+          "component": 13,
+          "nodes": 1
+        },
+        {
+          "component": 14,
+          "nodes": 1
+        },
+        {
+          "component": 15,
+          "nodes": 1
+        },
+        {
+          "component": 16,
+          "nodes": 1
+        },
+        {
+          "component": 17,
+          "nodes": 1
+        },
+        {
+          "component": 18,
+          "nodes": 1
+        },
+        {
+          "component": 19,
+          "nodes": 1
+        },
+        {
+          "component": 20,
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "query": "MATCH p=(n:VNFootball {dataset:'vn_football_original_csv',id:'DTQG00002'})-[r {dataset:'vn_football_original_csv'}]-(m:VNFootball {dataset:'vn_football_original_csv'}) RETURN p LIMIT 100",
+      "rows": [
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 22,
+              "raw_out_degree": 22,
+              "closeness": 0.44196230914566514,
+              "out_degree": 20,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 42,
+              "degree_centrality": 0.056375838926174496,
+              "community": 0,
+              "raw_in_degree": 26,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Phan Văn Tài Em",
+              "betweenness": 0.0016802153005312627,
+              "id": "PHLV00063",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Phan_V%C4%83n_T%C3%A0i_Em",
+              "pagerank": 0.0005126251858422015,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 19,
+              "raw_out_degree": 7,
+              "out_degree": 7,
+              "closeness": 0.435701413587903,
+              "kind": "Cầu thủ",
+              "degree": 26,
+              "degree_centrality": 0.0348993288590604,
+              "community": 1,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Nguyễn Công Phượng",
+              "betweenness": 0.0003020279659140048,
+              "id": "P00166",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng",
+              "pagerank": 0.0004806213474275973,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 5,
+              "raw_out_degree": 5,
+              "closeness": 0.3918032978008184,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 9,
+              "degree_centrality": 0.012080536912751677,
+              "community": 0,
+              "raw_in_degree": 5,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 9,
+              "name": "Michael Olaha",
+              "betweenness": 3.77610962631561e-05,
+              "id": "P00318",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Olaha_M%E1%BA%A1nh_%C4%90%E1%BB%A9c",
+              "pagerank": 0.00026954638400404635,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 12,
+              "raw_out_degree": 11,
+              "closeness": 0.4343031420423706,
+              "out_degree": 8,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 20,
+              "degree_centrality": 0.026845637583892617,
+              "community": 1,
+              "raw_in_degree": 12,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Huỳnh Kesley Alves",
+              "betweenness": 0.0014601276893797099,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Kesley_Alves",
+              "id": "PHLV00017",
+              "pagerank": 0.00027977472080513985,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 4,
+              "closeness": 0.4244945390853283,
+              "out_degree": 3,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 14,
+              "degree_centrality": 0.01879194630872483,
+              "community": 0,
+              "raw_in_degree": 13,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Hoàng Văn Bình",
+              "betweenness": 8.850802774945882e-05,
+              "id": "PHLV00015",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%83n_B%C3%ACnh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.0002724778365444902,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 17,
+              "raw_out_degree": 8,
+              "closeness": 0.44722028770787403,
+              "out_degree": 7,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 24,
+              "degree_centrality": 0.032214765100671144,
+              "community": 0,
+              "raw_in_degree": 21,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Nguyễn Quang Hải",
+              "betweenness": 0.00042809310136806536,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Quang_H%E1%BA%A3i_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1985%29",
+              "id": "PHLV00045",
+              "pagerank": 0.00033232854213821345,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 3,
+              "closeness": 0.4020465212727352,
+              "out_degree": 2,
+              "kind": "Cầu thủ",
+              "degree": 13,
+              "degree_centrality": 0.0174496644295302,
+              "community": 0,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 11,
+              "name": "Vũ Minh Hiếu",
+              "betweenness": 0.000392633563135846,
+              "id": "P00442",
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C5%A9_Minh_Hi%E1%BA%BFu",
+              "pagerank": 0.0003059640713619627,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 5,
+              "closeness": 0.4221112260149803,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 18,
+              "degree_centrality": 0.024161073825503355,
+              "community": 1,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 13,
+              "name": "Đinh Quang Kiệt",
+              "betweenness": 0.0007330861749832806,
+              "id": "P00462",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90inh_Quang_Ki%E1%BB%87t",
+              "pagerank": 0.0006360605863180694,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 13,
+              "raw_out_degree": 6,
+              "closeness": 0.4207986911082173,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 18,
+              "degree_centrality": 0.024161073825503355,
+              "community": 3,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 16,
+              "name": "Phạm Tuấn Hải",
+              "betweenness": 0.0005331622386235133,
+              "id": "P00341",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Tu%E1%BA%A5n_H%E1%BA%A3i_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.00033615603973918113,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 15,
+              "raw_out_degree": 5,
+              "closeness": 0.43374634314231625,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 20,
+              "degree_centrality": 0.026845637583892617,
+              "community": 4,
+              "raw_in_degree": 16,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Đỗ Văn Thuận",
+              "betweenness": 0.0005153004636986463,
+              "id": "P00501",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_V%C4%83n_Thu%E1%BA%ADn",
+              "pagerank": 0.00047769320049216655,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 1,
+              "raw_out_degree": 155,
+              "closeness": 0.463454996782201,
+              "out_degree": 105,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 106,
+              "degree_centrality": 0.14228187919463087,
+              "community": 2,
+              "raw_in_degree": 1,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đinh Thế Nam",
+              "betweenness": 0.008437610051287682,
+              "id": "PHLV00091",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90inh_Th%E1%BA%BF_Nam",
+              "pagerank": 0.00023870401600228458,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 24,
+              "raw_out_degree": 3,
+              "closeness": 0.4368265302143405,
+              "out_degree": 2,
+              "kind": "Cầu thủ",
+              "degree": 26,
+              "degree_centrality": 0.0348993288590604,
+              "community": 5,
+              "raw_in_degree": 29,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đoàn Văn Hậu",
+              "betweenness": 0.00042589909780900225,
+              "id": "P00473",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90o%C3%A0n_V%C4%83n_H%E1%BA%ADu",
+              "pagerank": 0.0006465293049881031,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 8,
+              "raw_out_degree": 7,
+              "closeness": 0.3980260560600079,
+              "out_degree": 6,
+              "kind": "Cầu thủ",
+              "degree": 14,
+              "degree_centrality": 0.01879194630872483,
+              "community": 5,
+              "raw_in_degree": 8,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 13,
+              "name": "Nguyễn Filip",
+              "betweenness": 0.00025244148885688407,
+              "id": "P00170",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Filip",
+              "pagerank": 0.00030304609426168565,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 18,
+              "raw_out_degree": 11,
+              "closeness": 0.4439923197519773,
+              "out_degree": 10,
+              "kind": "Cầu thủ",
+              "degree": 28,
+              "degree_centrality": 0.03758389261744966,
+              "community": 0,
+              "raw_in_degree": 21,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Hoàng Đình Tùng",
+              "betweenness": 0.0005428587340189145,
+              "id": "P00062",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_%C4%90%C3%ACnh_T%C3%B9ng",
+              "pagerank": 0.00028305435193538066,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 12,
+              "raw_out_degree": 6,
+              "out_degree": 6,
+              "closeness": 0.4146104750625082,
+              "kind": "Cầu thủ",
+              "degree": 18,
+              "degree_centrality": 0.024161073825503355,
+              "community": 2,
+              "raw_in_degree": 13,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Nguyễn Thanh Nhàn",
+              "betweenness": 0.0003063518668927849,
+              "id": "P00235",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Nh%C3%A0n",
+              "pagerank": 0.0003408135345836491,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 21,
+              "raw_out_degree": 18,
+              "closeness": 0.44692489782167333,
+              "out_degree": 15,
+              "kind": "Cầu thủ",
+              "degree": 36,
+              "degree_centrality": 0.04832214765100671,
+              "community": 0,
+              "raw_in_degree": 26,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Lê Quang Hùng",
+              "betweenness": 0.001112028633593982,
+              "id": "P00107",
+              "wikipedia": "https://vi.wikipedia.org/wiki/L%C3%AA_Quang_H%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.00038991487677433813,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 22,
+              "raw_out_degree": 4,
+              "out_degree": 3,
+              "closeness": 0.44138571122114373,
+              "kind": "Cầu thủ",
+              "degree": 25,
+              "degree_centrality": 0.03355704697986577,
+              "community": 1,
+              "raw_in_degree": 24,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 18,
+              "name": "Trần Đình Khương",
+              "betweenness": 0.0007600150189584828,
+              "id": "P00404",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_Kh%C6%B0%C6%A1ng",
+              "pagerank": 0.0007175885864091202,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 12,
+              "raw_out_degree": 33,
+              "closeness": 0.43937941253377494,
+              "out_degree": 30,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 42,
+              "degree_centrality": 0.056375838926174496,
+              "community": 0,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Dương Hồng Sơn",
+              "betweenness": 0.002177383581411647,
+              "id": "PHLV00007",
+              "wikipedia": "https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_H%E1%BB%93ng_S%C6%A1n",
+              "pagerank": 0.0003202609341657659,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 21,
+              "raw_out_degree": 8,
+              "closeness": 0.4396649092280788,
+              "out_degree": 7,
+              "kind": "Cầu thủ",
+              "degree": 28,
+              "degree_centrality": 0.03758389261744966,
+              "community": 2,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 18,
+              "name": "Đặng Quang Huy",
+              "betweenness": 0.0008317284070191071,
+              "id": "P00484",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Quang_Huy",
+              "pagerank": 0.0009369866217575873,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 6,
+              "raw_out_degree": 11,
+              "closeness": 0.38687495443225467,
+              "out_degree": 7,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 11,
+              "degree_centrality": 0.01476510067114094,
+              "community": 0,
+              "raw_in_degree": 6,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 10,
+              "name": "Nguyễn Văn Cường",
+              "betweenness": 0.00017631863690955972,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "id": "PHLV00051",
+              "pagerank": 0.00041383733108574423,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 9,
+              "raw_out_degree": 6,
+              "closeness": 0.4143565800992121,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 14,
+              "degree_centrality": 0.01879194630872483,
+              "community": 5,
+              "raw_in_degree": 9,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 12,
+              "name": "Phan Du Học",
+              "betweenness": 0.00022811010745766574,
+              "id": "P00320",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Phan_Du_H%E1%BB%8Dc",
+              "pagerank": 0.00038115064665820574,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 21,
+              "raw_out_degree": 7,
+              "closeness": 0.4507956664237264,
+              "out_degree": 7,
+              "kind": "Cầu thủ",
+              "degree": 28,
+              "degree_centrality": 0.03758389261744966,
+              "community": 1,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đinh Thanh Bình",
+              "betweenness": 0.0005816651439317348,
+              "id": "P00463",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90inh_Thanh_B%C3%ACnh",
+              "pagerank": 0.0004514453741738171,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 21,
+              "raw_out_degree": 9,
+              "closeness": 0.4501958052574939,
+              "out_degree": 8,
+              "kind": "Cầu thủ",
+              "degree": 29,
+              "degree_centrality": 0.038926174496644296,
+              "community": 4,
+              "raw_in_degree": 24,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Nguyễn Huy Hùng",
+              "betweenness": 0.0011862942971433287,
+              "id": "P00180",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Huy_H%C3%B9ng",
+              "pagerank": 0.0003942187518824067,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 15,
+              "raw_out_degree": 4,
+              "closeness": 0.4218480644027515,
+              "out_degree": 3,
+              "kind": "Cầu thủ",
+              "degree": 18,
+              "degree_centrality": 0.024161073825503355,
+              "community": 2,
+              "raw_in_degree": 21,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 16,
+              "name": "Nguyễn Văn Tùng",
+              "betweenness": 0.0006521361755722608,
+              "id": "P00285",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_T%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_2001%29",
+              "pagerank": 0.0003506185960152467,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 9,
+              "raw_out_degree": 3,
+              "closeness": 0.4218480644027515,
+              "out_degree": 3,
+              "kind": "Cầu thủ",
+              "degree": 12,
+              "degree_centrality": 0.016107382550335572,
+              "community": 2,
+              "raw_in_degree": 10,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 11,
+              "name": "Trần Trung Kiên",
+              "betweenness": 0.00012293045081760608,
+              "id": "P00395",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Trung_Ki%C3%AAn",
+              "pagerank": 0.0004236212640987561,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 16,
+              "raw_out_degree": 6,
+              "out_degree": 5,
+              "closeness": 0.4318087398225995,
+              "kind": "Cầu thủ",
+              "degree": 21,
+              "degree_centrality": 0.028187919463087248,
+              "community": 3,
+              "raw_in_degree": 19,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 16,
+              "name": "Triệu Việt Hưng",
+              "betweenness": 0.0007259046429664388,
+              "id": "P00360",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tri%E1%BB%87u_Vi%E1%BB%87t_H%C6%B0ng",
+              "pagerank": 0.0005113752103129691,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 7,
+              "raw_out_degree": 22,
+              "closeness": 0.4315333515956718,
+              "out_degree": 21,
+              "kind": "Cầu thủ",
+              "degree": 28,
+              "degree_centrality": 0.03758389261744966,
+              "community": 4,
+              "raw_in_degree": 7,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Huỳnh Tuấn Linh",
+              "betweenness": 0.000730712683471199,
+              "id": "P00070",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Tu%E1%BA%A5n_Linh",
+              "pagerank": 0.0002534079790110964,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 8,
+              "raw_out_degree": 6,
+              "out_degree": 6,
+              "closeness": 0.40909570453567917,
+              "kind": "Cầu thủ",
+              "degree": 14,
+              "degree_centrality": 0.01879194630872483,
+              "community": 2,
+              "raw_in_degree": 9,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 13,
+              "name": "Nguyễn Hiểu Minh",
+              "betweenness": 0.00010014954011651192,
+              "id": "P00174",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Hi%E1%BB%83u_Minh",
+              "pagerank": 0.0002890307879164479,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 6,
+              "closeness": 0.4179396512056908,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 16,
+              "degree_centrality": 0.021476510067114093,
+              "community": 2,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Nguyễn Thái Sơn",
+              "betweenness": 0.00028153792802204327,
+              "id": "P00245",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A1i_S%C6%A1n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.00029827892663095016,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 6,
+              "closeness": 0.4290705740659565,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 18,
+              "degree_centrality": 0.024161073825503355,
+              "community": 0,
+              "raw_in_degree": 16,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 16,
+              "name": "Nguyễn Vũ Phong",
+              "betweenness": 0.0012723777143132358,
+              "id": "P00291",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C5%A9_Phong",
+              "pagerank": 0.00033420327556606957,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 17,
+              "raw_out_degree": 6,
+              "out_degree": 5,
+              "closeness": 0.43824112390026776,
+              "kind": "Cầu thủ",
+              "degree": 22,
+              "degree_centrality": 0.02953020134228188,
+              "community": 2,
+              "raw_in_degree": 21,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 18,
+              "name": "Nguyễn Hoàng Đức",
+              "betweenness": 0.00029571857994735874,
+              "id": "P00178",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ho%C3%A0ng_%C4%90%E1%BB%A9c",
+              "pagerank": 0.00031752532034189595,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 1,
+              "raw_out_degree": 2,
+              "closeness": 0.355007500158454,
+              "out_degree": 1,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 2,
+              "degree_centrality": 0.0026845637583892616,
+              "community": 0,
+              "raw_in_degree": 1,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 1,
+              "name": "Lưu Ngọc Mai",
+              "betweenness": 0.0025582737966370795,
+              "id": "PHLV00029",
+              "wikipedia": "https://vi.wikipedia.org/wiki/L%C6%B0u_Ng%E1%BB%8Dc_Mai",
+              "pagerank": 0.00023870401600228458,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 17,
+              "raw_out_degree": 7,
+              "out_degree": 6,
+              "closeness": 0.4379574726873873,
+              "kind": "Cầu thủ",
+              "degree": 23,
+              "degree_centrality": 0.03087248322147651,
+              "community": 5,
+              "raw_in_degree": 22,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Bùi Hoàng Việt Anh",
+              "betweenness": 0.0002999102510321714,
+              "id": "P00006",
+              "wikipedia": "https://vi.wikipedia.org/wiki/B%C3%B9i_Ho%C3%A0ng_Vi%E1%BB%87t_Anh",
+              "pagerank": 0.00028051475329948425,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 3,
+              "closeness": 0.4153740302652016,
+              "out_degree": 2,
+              "kind": "Cầu thủ",
+              "degree": 13,
+              "degree_centrality": 0.0174496644295302,
+              "community": 3,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 12,
+              "name": "Nguyễn Tuấn Anh",
+              "betweenness": 0.0008281823814318903,
+              "id": "P00261",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tu%E1%BA%A5n_Anh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.0002665095602430534,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 12,
+              "closeness": 0.40469156417584534,
+              "out_degree": 10,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 20,
+              "degree_centrality": 0.026845637583892617,
+              "community": 0,
+              "raw_in_degree": 11,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 13,
+              "name": "Nguyễn Hồng Sơn",
+              "betweenness": 0.0010421379870896915,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%93ng_S%C6%A1n",
+              "id": "PHLV00038",
+              "pagerank": 0.0004019576089728821,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 3,
+              "raw_out_degree": 7,
+              "closeness": 0.38977205950576804,
+              "out_degree": 6,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 9,
+              "degree_centrality": 0.012080536912751677,
+              "community": 0,
+              "raw_in_degree": 3,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 6,
+              "name": "Văn Sỹ Hùng",
+              "betweenness": 0.0031321857280682333,
+              "id": "PHLV00084",
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C4%83n_S%E1%BB%B9_H%C3%B9ng",
+              "pagerank": 0.0002545087137362328,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 2,
+              "closeness": 0.426635747353098,
+              "out_degree": 1,
+              "kind": "Cầu thủ",
+              "degree": 15,
+              "degree_centrality": 0.020134228187919462,
+              "community": 2,
+              "raw_in_degree": 20,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Khuất Văn Khang",
+              "betweenness": 0.0007897068650529145,
+              "id": "P00085",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Khu%E1%BA%A5t_V%C4%83n_Khang",
+              "pagerank": 0.00038537559849084746,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 24,
+              "raw_out_degree": 8,
+              "closeness": 0.44722028770787403,
+              "out_degree": 7,
+              "kind": "Cầu thủ",
+              "degree": 31,
+              "degree_centrality": 0.04161073825503356,
+              "community": 3,
+              "raw_in_degree": 31,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Âu Văn Hoàn",
+              "betweenness": 0.001181622341090149,
+              "id": "P00459",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C3%82u_V%C4%83n_Ho%C3%A0n",
+              "pagerank": 0.0006543063723380125,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 8,
+              "raw_out_degree": 11,
+              "closeness": 0.4315333515956718,
+              "out_degree": 8,
+              "kind": "Cầu thủ",
+              "degree": 16,
+              "degree_centrality": 0.021476510067114093,
+              "community": 2,
+              "raw_in_degree": 8,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 15,
+              "name": "Phạm Lý Đức",
+              "betweenness": 0.00030234225978154847,
+              "id": "P00336",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_L%C3%BD_%C4%90%E1%BB%A9c",
+              "pagerank": 0.0002540260506599138,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 2,
+              "closeness": 0.41511919957178733,
+              "out_degree": 2,
+              "kind": "Cầu thủ",
+              "degree": 13,
+              "degree_centrality": 0.0174496644295302,
+              "community": 5,
+              "raw_in_degree": 15,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 13,
+              "name": "Hoàng Văn Toản",
+              "betweenness": 0.0001066568802946669,
+              "id": "P00058",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%83n_To%E1%BA%A3n",
+              "pagerank": 0.00027657278672956197,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 12,
+              "closeness": 0.44486804424852955,
+              "out_degree": 12,
+              "kind": "Cầu thủ",
+              "degree": 26,
+              "degree_centrality": 0.0348993288590604,
+              "community": 1,
+              "raw_in_degree": 16,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Dương Thanh Hào",
+              "betweenness": 0.001486946112246835,
+              "id": "P00036",
+              "wikipedia": "https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_Thanh_H%C3%A0o",
+              "pagerank": 0.00029375426874338374,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 7,
+              "closeness": 0.4315333515956718,
+              "out_degree": 6,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 20,
+              "degree_centrality": 0.026845637583892617,
+              "community": 0,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Mai Tiến Thành",
+              "betweenness": 0.00033691275319443366,
+              "id": "PHLV00031",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Mai_Ti%E1%BA%BFn_Th%C3%A0nh",
+              "pagerank": 0.00027589887743212344,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 19,
+              "raw_out_degree": 5,
+              "closeness": 0.42027595981491517,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 23,
+              "degree_centrality": 0.03087248322147651,
+              "community": 3,
+              "raw_in_degree": 19,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Đào Văn Nam",
+              "betweenness": 0.00034214574449467936,
+              "id": "P00477",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_V%C4%83n_Nam",
+              "pagerank": 0.0006814820930796812,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 26,
+              "closeness": 0.4163964894166236,
+              "out_degree": 20,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 31,
+              "degree_centrality": 0.04161073825503356,
+              "community": 0,
+              "raw_in_degree": 15,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 15,
+              "name": "Võ Hoàng Bửu",
+              "betweenness": 0.001891366750080487,
+              "id": "PHLV00082",
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C3%B5_Ho%C3%A0ng_B%E1%BB%ADu",
+              "pagerank": 0.0006108877055358724,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 3,
+              "raw_out_degree": 71,
+              "closeness": 0.45351494323191244,
+              "out_degree": 58,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 61,
+              "degree_centrality": 0.08187919463087248,
+              "community": 0,
+              "raw_in_degree": 3,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Vương Tiến Dũng",
+              "betweenness": 0.00767103780214521,
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C6%B0%C6%A1ng_Ti%E1%BA%BFn_D%C5%A9ng",
+              "id": "PHLV00090",
+              "pagerank": 0.00041666356002567314,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 23,
+              "raw_out_degree": 7,
+              "closeness": 0.4365447066464603,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 28,
+              "degree_centrality": 0.03758389261744966,
+              "community": 5,
+              "raw_in_degree": 27,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Võ Minh Trọng",
+              "betweenness": 0.0019693202253100697,
+              "id": "P00430",
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C3%B5_Minh_Tr%E1%BB%8Dng",
+              "pagerank": 0.000784295460924799,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 13,
+              "raw_out_degree": 4,
+              "closeness": 0.4207986911082173,
+              "out_degree": 3,
+              "kind": "Cầu thủ",
+              "degree": 16,
+              "degree_centrality": 0.021476510067114093,
+              "community": 4,
+              "raw_in_degree": 15,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 15,
+              "name": "Vũ Xuân Cường",
+              "betweenness": 0.0002115010637404467,
+              "id": "P00453",
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C5%A9_Xu%C3%A2n_C%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.00041111949752616034,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 12,
+              "raw_out_degree": 63,
+              "closeness": 0.45139712828686684,
+              "out_degree": 56,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 68,
+              "degree_centrality": 0.0912751677852349,
+              "community": 4,
+              "raw_in_degree": 16,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Huỳnh Quốc Anh",
+              "betweenness": 0.0044980050036743805,
+              "id": "PHLV00018",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Qu%E1%BB%91c_Anh",
+              "pagerank": 0.00032684183451100004,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 19,
+              "raw_out_degree": 5,
+              "closeness": 0.43542103944788507,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 23,
+              "degree_centrality": 0.03087248322147651,
+              "community": 4,
+              "raw_in_degree": 24,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Phạm Nguyên Sa",
+              "betweenness": 0.00019477666246588978,
+              "id": "P00339",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Nguy%C3%AAn_Sa",
+              "pagerank": 0.0003934427903139596,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 16,
+              "raw_out_degree": 53,
+              "closeness": 0.44341041631848843,
+              "out_degree": 38,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 52,
+              "degree_centrality": 0.0697986577181208,
+              "community": 0,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Nguyễn Huy Hoàng",
+              "betweenness": 0.0038101612958172442,
+              "id": "PHLV00037",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Huy_Ho%C3%A0ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.00039591134759539077,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 3,
+              "closeness": 0.4329138165719855,
+              "out_degree": 3,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 17,
+              "degree_centrality": 0.022818791946308724,
+              "community": 0,
+              "raw_in_degree": 17,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 16,
+              "name": "Nguyễn Văn Biển",
+              "betweenness": 0.0004948739172203642,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Bi%E1%BB%83n",
+              "id": "PHLV00050",
+              "pagerank": 0.0002898258981985487,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 5,
+              "raw_out_degree": 1,
+              "closeness": 0.385772118188149,
+              "out_degree": 1,
+              "kind": "Cầu thủ",
+              "degree": 6,
+              "degree_centrality": 0.008053691275167786,
+              "community": 0,
+              "raw_in_degree": 6,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 6,
+              "name": "Phạm Hải Nam",
+              "betweenness": 1.5309499488513703e-05,
+              "id": "P00335",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_H%E1%BA%A3i_Nam",
+              "pagerank": 0.0002514461893238019,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 12,
+              "raw_out_degree": 23,
+              "closeness": 0.43236057207796386,
+              "out_degree": 18,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 30,
+              "degree_centrality": 0.040268456375838924,
+              "community": 0,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Phạm Văn Quyến",
+              "betweenness": 0.0019715220452300956,
+              "id": "PHLV00071",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_V%C4%83n_Quy%E1%BA%BFn",
+              "pagerank": 0.00029591532671401685,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 19,
+              "raw_out_degree": 4,
+              "closeness": 0.43824112390026776,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 23,
+              "degree_centrality": 0.03087248322147651,
+              "community": 4,
+              "raw_in_degree": 24,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Liễu Quang Vinh",
+              "betweenness": 0.0002340489197992417,
+              "id": "P00087",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Li%E1%BB%85u_Quang_Vinh",
+              "pagerank": 0.00029060164207735795,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 24,
+              "raw_out_degree": 8,
+              "closeness": 0.43909428637379194,
+              "out_degree": 8,
+              "kind": "Cầu thủ",
+              "degree": 32,
+              "degree_centrality": 0.042953020134228186,
+              "community": 5,
+              "raw_in_degree": 27,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đặng Văn Lâm",
+              "betweenness": 0.0023835895911096614,
+              "id": "P00486",
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_V%C4%83n_L%C3%A2m",
+              "pagerank": 0.0009258577498456973,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 17,
+              "raw_out_degree": 9,
+              "closeness": 0.43458207790752307,
+              "out_degree": 8,
+              "kind": "Cầu thủ",
+              "degree": 25,
+              "degree_centrality": 0.03355704697986577,
+              "community": 2,
+              "raw_in_degree": 21,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 18,
+              "name": "Trần Phi Sơn",
+              "betweenness": 0.0006271481775268959,
+              "id": "P00388",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Phi_S%C6%A1n",
+              "pagerank": 0.00042092381947513794,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 2,
+              "out_degree": 1,
+              "closeness": 0.41716664321949043,
+              "kind": "Cầu thủ",
+              "degree": 12,
+              "degree_centrality": 0.016107382550335572,
+              "community": 2,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 12,
+              "name": "Nguyễn Văn Trường",
+              "betweenness": 9.248625199816749e-05,
+              "id": "P00283",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Tr%C6%B0%E1%BB%9Dng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_th%C3%A1ng_9_n%C4%83m_2003%29",
+              "pagerank": 0.0002652065049692597,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 23,
+              "raw_out_degree": 18,
+              "out_degree": 17,
+              "closeness": 0.45412368812215664,
+              "kind": "Cầu thủ",
+              "degree": 40,
+              "degree_centrality": 0.053691275167785234,
+              "community": 1,
+              "raw_in_degree": 28,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Bùi Tấn Trường",
+              "betweenness": 0.0014300185844242212,
+              "id": "P00016",
+              "wikipedia": "https://vi.wikipedia.org/wiki/B%C3%B9i_T%E1%BA%A5n_Tr%C6%B0%E1%BB%9Dng",
+              "pagerank": 0.00034557817126852793,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 5,
+              "raw_out_degree": 4,
+              "closeness": 0.37675072121492953,
+              "out_degree": 3,
+              "kind": "Cầu thủ",
+              "degree": 8,
+              "degree_centrality": 0.010738255033557046,
+              "community": 1,
+              "raw_in_degree": 5,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 8,
+              "name": "Nguyễn Quý Sửu",
+              "betweenness": 1.5180874199246597e-05,
+              "id": "P00223",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Qu%C3%BD_S%E1%BB%ADu",
+              "pagerank": 0.00030533461293605335,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 7,
+              "closeness": 0.4187155292710479,
+              "out_degree": 6,
+              "kind": "Cầu thủ",
+              "degree": 17,
+              "degree_centrality": 0.022818791946308724,
+              "community": 2,
+              "raw_in_degree": 15,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Bùi Vĩ Hào",
+              "betweenness": 0.00040839588756028783,
+              "id": "P00021",
+              "wikipedia": "https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%A9_H%C3%A0o",
+              "pagerank": 0.0002936299426575743,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 4,
+              "out_degree": 2,
+              "closeness": 0.42001508088268985,
+              "kind": "Cầu thủ",
+              "degree": 13,
+              "degree_centrality": 0.0174496644295302,
+              "community": 2,
+              "raw_in_degree": 13,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 13,
+              "name": "Nguyễn Văn Việt",
+              "betweenness": 0.00011588032966996325,
+              "id": "P00287",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Vi%E1%BB%87t_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_2002%29",
+              "pagerank": 0.00028735734397882483,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 20,
+              "raw_out_degree": 7,
+              "closeness": 0.435701413587903,
+              "out_degree": 5,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 24,
+              "degree_centrality": 0.032214765100671144,
+              "community": 0,
+              "raw_in_degree": 22,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 18,
+              "name": "Nguyễn Anh Đức",
+              "betweenness": 0.000653435914672496,
+              "id": "PHLV00034",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Anh_%C4%90%E1%BB%A9c",
+              "pagerank": 0.0005518855675714807,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 11,
+              "raw_out_degree": 4,
+              "out_degree": 4,
+              "closeness": 0.4213227243474554,
+              "kind": "Cầu thủ",
+              "degree": 15,
+              "degree_centrality": 0.020134228187919462,
+              "community": 1,
+              "raw_in_degree": 13,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Nguyễn Thanh Hiền",
+              "betweenness": 0.00022946507575396418,
+              "id": "P00231",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Hi%E1%BB%81n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.00035759170952640864,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 8,
+              "raw_out_degree": 7,
+              "out_degree": 6,
+              "closeness": 0.4298883705857773,
+              "kind": "Cầu thủ",
+              "degree": 14,
+              "degree_centrality": 0.01879194630872483,
+              "community": 0,
+              "raw_in_degree": 8,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Nguyễn Việt Phong",
+              "betweenness": 0.00014464965026735304,
+              "id": "P00267",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Vi%E1%BB%87t_Phong",
+              "pagerank": 0.00026126331954303875,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 13,
+              "raw_out_degree": 3,
+              "closeness": 0.4179396512056908,
+              "out_degree": 3,
+              "kind": "Cầu thủ",
+              "degree": 16,
+              "degree_centrality": 0.021476510067114093,
+              "community": 3,
+              "raw_in_degree": 16,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 15,
+              "name": "Nguyễn Văn Toàn",
+              "betweenness": 0.0005271593860293082,
+              "id": "P00279",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_To%C3%A0n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.0003074760871695806,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 30,
+              "raw_out_degree": 9,
+              "closeness": 0.4460410648002725,
+              "out_degree": 7,
+              "kind": "Cầu thủ",
+              "degree": 37,
+              "degree_centrality": 0.049664429530201344,
+              "community": 4,
+              "raw_in_degree": 30,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Võ Hoàng Quảng",
+              "betweenness": 0.0014183474418354163,
+              "id": "P00427",
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C3%B5_Ho%C3%A0ng_Qu%E1%BA%A3ng",
+              "pagerank": 0.0011468737808328613,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 1,
+              "raw_out_degree": 185,
+              "closeness": 0.4748381019663252,
+              "out_degree": 141,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 141,
+              "degree_centrality": 0.18926174496644296,
+              "community": 4,
+              "raw_in_degree": 1,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Phan Thanh Hùng",
+              "betweenness": 0.01438952143164951,
+              "id": "PHLV00061",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Phan_Thanh_H%C3%B9ng",
+              "pagerank": 0.00023870401600228458,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 10,
+              "closeness": 0.4399507771794625,
+              "out_degree": 9,
+              "kind": "Cầu thủ",
+              "degree": 23,
+              "degree_centrality": 0.03087248322147651,
+              "community": 4,
+              "raw_in_degree": 17,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Hà Đức Chinh",
+              "betweenness": 0.0004089960472170817,
+              "id": "P00074",
+              "wikipedia": "https://vi.wikipedia.org/wiki/H%C3%A0_%C4%90%E1%BB%A9c_Chinh",
+              "pagerank": 0.0002786629569971725,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 21,
+              "raw_out_degree": 6,
+              "closeness": 0.44341041631848843,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 26,
+              "degree_centrality": 0.0348993288590604,
+              "community": 4,
+              "raw_in_degree": 26,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Quế Ngọc Hải",
+              "betweenness": 0.00041750462361909074,
+              "id": "P00353",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Qu%E1%BA%BF_Ng%E1%BB%8Dc_H%E1%BA%A3i",
+              "pagerank": 0.00030562421743054113,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 4,
+              "raw_out_degree": 6,
+              "closeness": 0.3667448755024463,
+              "out_degree": 6,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 10,
+              "degree_centrality": 0.013422818791946308,
+              "community": 0,
+              "raw_in_degree": 4,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 9,
+              "name": "Hà Vương Ngầu Nại",
+              "betweenness": 0.0003727511621314074,
+              "wikipedia": "https://vi.wikipedia.org/wiki/H%C3%A0_V%C6%B0%C6%A1ng_Ng%E1%BA%A7u_N%E1%BA%A1i",
+              "id": "PHLV00019",
+              "pagerank": 0.00038393960733904394,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 4,
+              "raw_out_degree": 10,
+              "closeness": 0.4022855501201031,
+              "out_degree": 9,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 13,
+              "degree_centrality": 0.0174496644295302,
+              "community": 2,
+              "raw_in_degree": 4,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 10,
+              "name": "Quản Trọng Hùng",
+              "betweenness": 0.00033064024100003833,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A3n_Tr%E1%BB%8Dng_H%C3%B9ng",
+              "id": "PHLV00072",
+              "pagerank": 0.0003600716262672526,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 16,
+              "raw_out_degree": 3,
+              "closeness": 0.4279850065161375,
+              "out_degree": 2,
+              "kind": "Cầu thủ",
+              "degree": 18,
+              "degree_centrality": 0.024161073825503355,
+              "community": 2,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 15,
+              "name": "Trương Tiến Anh",
+              "betweenness": 0.0003032760108377492,
+              "id": "P00363",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Ti%E1%BA%BFn_Anh",
+              "pagerank": 0.0005688377851100532,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 10,
+              "closeness": 0.44052362975391496,
+              "out_degree": 9,
+              "kind": "Cầu thủ",
+              "degree": 23,
+              "degree_centrality": 0.03087248322147651,
+              "community": 2,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 18,
+              "name": "Bùi Tiến Dũng",
+              "betweenness": 0.00040400583100345895,
+              "id": "P00010",
+              "wikipedia": "https://vi.wikipedia.org/wiki/B%C3%B9i_Ti%E1%BA%BFn_D%C5%A9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1995%29",
+              "pagerank": 0.0002685513481774678,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 7,
+              "raw_out_degree": 3,
+              "out_degree": 3,
+              "closeness": 0.4071265314693221,
+              "kind": "Cầu thủ",
+              "degree": 10,
+              "degree_centrality": 0.013422818791946308,
+              "community": 2,
+              "raw_in_degree": 8,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 10,
+              "name": "Nguyễn Thanh Nhân",
+              "betweenness": 8.33608615712877e-05,
+              "id": "P00236",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Nh%C3%A2n",
+              "pagerank": 0.0002767314249859388,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 21,
+              "raw_out_degree": 29,
+              "closeness": 0.45351494323191244,
+              "out_degree": 28,
+              "kind": "Cầu thủ",
+              "degree": 49,
+              "degree_centrality": 0.06577181208053691,
+              "community": 4,
+              "raw_in_degree": 26,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Mạc Hồng Quân",
+              "betweenness": 0.0022780132670470105,
+              "id": "P00154",
+              "wikipedia": "https://vi.wikipedia.org/wiki/M%E1%BA%A1c_H%E1%BB%93ng_Qu%C3%A2n",
+              "pagerank": 0.0004211804430990573,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 10,
+              "raw_out_degree": 8,
+              "closeness": 0.4226385354790839,
+              "out_degree": 6,
+              "kind": "Cầu thủ",
+              "degree": 16,
+              "degree_centrality": 0.021476510067114093,
+              "community": 2,
+              "raw_in_degree": 10,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Nguyễn Thái Quốc Cường",
+              "betweenness": 0.0002531405752612496,
+              "id": "P00243",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A1i_Qu%E1%BB%91c_C%C6%B0%E1%BB%9Dng",
+              "pagerank": 0.0003042284444236215,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 13,
+              "raw_out_degree": 9,
+              "out_degree": 9,
+              "closeness": 0.43319097010372176,
+              "kind": "Cầu thủ",
+              "degree": 22,
+              "degree_centrality": 0.02953020134228188,
+              "community": 1,
+              "raw_in_degree": 13,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Nguyễn Hữu Tuấn",
+              "betweenness": 0.0002206359113373095,
+              "id": "P00197",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Tu%E1%BA%A5n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1992%29",
+              "pagerank": 0.00040800522241058357,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 13,
+              "raw_out_degree": 5,
+              "closeness": 0.4293428269682826,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 17,
+              "degree_centrality": 0.022818791946308724,
+              "community": 0,
+              "raw_in_degree": 14,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 16,
+              "name": "Nguyễn Minh Châu",
+              "betweenness": 0.00011280375627440627,
+              "id": "P00203",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Minh_Ch%C3%A2u_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "pagerank": 0.00027151943986570583,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 8,
+              "raw_out_degree": 6,
+              "closeness": 0.4329138165719855,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 13,
+              "degree_centrality": 0.0174496644295302,
+              "community": 0,
+              "raw_in_degree": 9,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 13,
+              "name": "Nguyễn Công Huy",
+              "betweenness": 6.069088856831424e-05,
+              "id": "P00163",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Huy",
+              "pagerank": 0.00025724731654366167,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 6,
+              "raw_out_degree": 8,
+              "closeness": 0.37157841587150653,
+              "out_degree": 7,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 11,
+              "degree_centrality": 0.01476510067114094,
+              "community": 0,
+              "raw_in_degree": 6,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 9,
+              "name": "Đặng Trần Chỉnh",
+              "betweenness": 0.00012818437922869501,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Tr%E1%BA%A7n_Ch%E1%BB%89nh",
+              "id": "PHLV00093",
+              "pagerank": 0.00046429377920082534,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 4,
+              "raw_out_degree": 0,
+              "out_degree": 0,
+              "closeness": 0.3814229398545735,
+              "kind": "Cầu thủ",
+              "degree": 4,
+              "degree_centrality": 0.005369127516778523,
+              "community": 1,
+              "raw_in_degree": 6,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 4,
+              "name": "Nguyễn Huy Cường",
+              "betweenness": 1.1246731906157198e-06,
+              "id": "P00179",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Huy_C%C6%B0%E1%BB%9Dng",
+              "pagerank": 0.00024344866129479025,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 7,
+              "raw_out_degree": 115,
+              "closeness": 0.4559597677237287,
+              "out_degree": 109,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 116,
+              "degree_centrality": 0.15570469798657718,
+              "community": 2,
+              "raw_in_degree": 7,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Nguyễn Đức Thắng",
+              "betweenness": 0.015006107931369948,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1976%29",
+              "id": "PHLV00055",
+              "pagerank": 0.00039207082744120107,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 22,
+              "raw_out_degree": 10,
+              "closeness": 0.4425404155016438,
+              "out_degree": 9,
+              "kind": "Cầu thủ",
+              "degree": 31,
+              "degree_centrality": 0.04161073825503356,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Ngân Văn Đại",
+              "betweenness": 0.0006978972847895576,
+              "id": "P00310",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_V%C4%83n_%C4%90%E1%BA%A1i",
+              "pagerank": 0.0005121753802165072,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 13,
+              "raw_out_degree": 47,
+              "closeness": 0.40884851679879963,
+              "out_degree": 43,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 55,
+              "degree_centrality": 0.0738255033557047,
+              "community": 3,
+              "raw_in_degree": 17,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Nguyễn Trung Kiên",
+              "betweenness": 0.003677192072557115,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Trung_Ki%C3%AAn_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "id": "PHLV00048",
+              "pagerank": 0.0004740372295291409,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 9,
+              "raw_out_degree": 7,
+              "out_degree": 7,
+              "closeness": 0.40835503639228327,
+              "kind": "Cầu thủ",
+              "degree": 16,
+              "degree_centrality": 0.021476510067114093,
+              "community": 0,
+              "raw_in_degree": 10,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 14,
+              "name": "Nguyễn Thanh Diệp",
+              "betweenness": 0.00042958682413179994,
+              "id": "P00230",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Di%E1%BB%87p",
+              "pagerank": 0.0003447595316100447,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 7,
+              "raw_out_degree": 3,
+              "closeness": 0.41233656020841764,
+              "out_degree": 2,
+              "kind": "Cầu thủ",
+              "degree": 9,
+              "degree_centrality": 0.012080536912751677,
+              "community": 0,
+              "raw_in_degree": 8,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 9,
+              "name": "Hồ Khắc Ngọc",
+              "betweenness": 3.256880143325905e-05,
+              "id": "P00075",
+              "wikipedia": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Kh%E1%BA%AFc_Ng%E1%BB%8Dc",
+              "pagerank": 0.0002646769875587032,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 4,
+              "raw_out_degree": 1,
+              "closeness": 0.39569841830527097,
+              "out_degree": 1,
+              "kind": "Cầu thủ",
+              "degree": 5,
+              "degree_centrality": 0.006711409395973154,
+              "community": 0,
+              "raw_in_degree": 4,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 5,
+              "name": "Michal Nguyễn",
+              "betweenness": 3.2052687064270425e-06,
+              "id": "P00152",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Michal_Nguy%E1%BB%85n",
+              "pagerank": 0.00024480664790339524,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 17,
+              "raw_out_degree": 49,
+              "closeness": 0.46250464477239467,
+              "out_degree": 48,
+              "kind": "Cầu thủ & Huấn luyện viên",
+              "degree": 65,
+              "degree_centrality": 0.087248322147651,
+              "community": 1,
+              "raw_in_degree": 19,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Nguyễn Việt Thắng",
+              "betweenness": 0.006742816267929991,
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Vi%E1%BB%87t_Th%E1%BA%AFng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29",
+              "id": "PHLV00049",
+              "pagerank": 0.0005022457200807737,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 24,
+              "raw_out_degree": 10,
+              "out_degree": 8,
+              "closeness": 0.4371087178953575,
+              "kind": "Cầu thủ",
+              "degree": 32,
+              "degree_centrality": 0.042953020134228186,
+              "community": 5,
+              "raw_in_degree": 25,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Trương Văn Thiết",
+              "betweenness": 0.0008408952372983414,
+              "id": "P00364",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_V%C4%83n_Thi%E1%BA%BFt",
+              "pagerank": 0.0006883251951771787,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 12,
+              "raw_out_degree": 6,
+              "closeness": 0.41742399463418467,
+              "out_degree": 6,
+              "kind": "Cầu thủ",
+              "degree": 18,
+              "degree_centrality": 0.024161073825503355,
+              "community": 4,
+              "raw_in_degree": 12,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Bùi Văn Long",
+              "betweenness": 4.7383659321893634e-05,
+              "id": "P00019",
+              "wikipedia": "https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%83n_Long",
+              "pagerank": 0.00028544174444707006,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 16,
+              "raw_out_degree": 8,
+              "out_degree": 8,
+              "closeness": 0.4348613723020652,
+              "kind": "Cầu thủ",
+              "degree": 24,
+              "degree_centrality": 0.032214765100671144,
+              "community": 3,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Trương Văn Thái Quý",
+              "betweenness": 0.0010179485917693404,
+              "id": "P00365",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_V%C4%83n_Th%C3%A1i_Qu%C3%BD",
+              "pagerank": 0.00036984261577385264,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 19,
+              "raw_out_degree": 7,
+              "closeness": 0.4410979760769318,
+              "out_degree": 6,
+              "kind": "Cầu thủ",
+              "degree": 25,
+              "degree_centrality": 0.03355704697986577,
+              "community": 5,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Phí Minh Long",
+              "betweenness": 0.00041497005496583545,
+              "id": "P00329",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ph%C3%AD_Minh_Long",
+              "pagerank": 0.00034730363313405395,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 14,
+              "raw_out_degree": 9,
+              "closeness": 0.4365447066464603,
+              "out_degree": 8,
+              "kind": "Cầu thủ",
+              "degree": 22,
+              "degree_centrality": 0.02953020134228188,
+              "community": 0,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 18,
+              "name": "Cao Sỹ Cường",
+              "betweenness": 0.001469170758033748,
+              "id": "P00026",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Cao_S%E1%BB%B9_C%C6%B0%E1%BB%9Dng",
+              "pagerank": 0.00027825334568443746,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 13,
+              "raw_out_degree": 12,
+              "closeness": 0.43236057207796386,
+              "out_degree": 12,
+              "kind": "Cầu thủ",
+              "degree": 25,
+              "degree_centrality": 0.03355704697986577,
+              "community": 0,
+              "raw_in_degree": 15,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Huỳnh Quang Thanh",
+              "betweenness": 0.0004175322643224355,
+              "id": "P00067",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Quang_Thanh",
+              "pagerank": 0.0002712834561557053,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 8,
+              "raw_out_degree": 7,
+              "closeness": 0.4161404030147684,
+              "out_degree": 7,
+              "kind": "Cầu thủ",
+              "degree": 15,
+              "degree_centrality": 0.020134228187919462,
+              "community": 3,
+              "raw_in_degree": 8,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 15,
+              "name": "Rafaelson",
+              "betweenness": 0.00014640665766601528,
+              "id": "P00296",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Xu%C3%A2n_Son",
+              "pagerank": 0.0002654791781078372,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 16,
+              "raw_out_degree": 5,
+              "closeness": 0.4312583144053622,
+              "out_degree": 4,
+              "kind": "Cầu thủ",
+              "degree": 20,
+              "degree_centrality": 0.026845637583892617,
+              "community": 1,
+              "raw_in_degree": 21,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Võ Hoàng Minh Khoa",
+              "betweenness": 0.00015695547234653815,
+              "id": "P00426",
+              "wikipedia": "https://vi.wikipedia.org/wiki/V%C3%B5_Ho%C3%A0ng_Minh_Khoa",
+              "pagerank": 0.0004310272100891306,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 16,
+              "raw_out_degree": 5,
+              "closeness": 0.4365447066464603,
+              "out_degree": 5,
+              "kind": "Cầu thủ",
+              "degree": 21,
+              "degree_centrality": 0.028187919463087248,
+              "community": 0,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Phùng Văn Nhiên",
+              "betweenness": 0.0008433914068677042,
+              "id": "P00331",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Ph%C3%B9ng_V%C4%83n_Nhi%C3%AAn",
+              "pagerank": 0.0003528934355683726,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 15,
+              "raw_out_degree": 8,
+              "out_degree": 7,
+              "closeness": 0.4247610140000084,
+              "kind": "Cầu thủ",
+              "degree": 22,
+              "degree_centrality": 0.02953020134228188,
+              "community": 2,
+              "raw_in_degree": 18,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 15,
+              "name": "Nguyễn Tiến Linh",
+              "betweenness": 0.00045179002404083127,
+              "id": "P00250",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ti%E1%BA%BFn_Linh",
+              "pagerank": 0.0003832782981461343,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 8,
+              "raw_out_degree": 3,
+              "closeness": 0.419234383706328,
+              "out_degree": 2,
+              "kind": "Cầu thủ",
+              "degree": 10,
+              "degree_centrality": 0.013422818791946308,
+              "community": 4,
+              "raw_in_degree": 9,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 10,
+              "name": "Lục Xuân Hưng",
+              "betweenness": 7.169172569349613e-05,
+              "id": "P00147",
+              "wikipedia": "https://vi.wikipedia.org/wiki/L%E1%BB%A5c_Xu%C3%A2n_H%C6%B0ng",
+              "pagerank": 0.0002589202302650118,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        },
+        {
+          "p": [
+            {
+              "in_degree": 21,
+              "raw_out_degree": 260,
+              "closeness": 0.5643405298598944,
+              "out_degree": 260,
+              "kind": "Đội tuyển quốc gia",
+              "degree": 275,
+              "degree_centrality": 0.3691275167785235,
+              "community": 0,
+              "raw_in_degree": 23,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 19,
+              "name": "Đội tuyển bóng đá quốc gia Việt Nam",
+              "betweenness": 0.10487046277492584,
+              "wikipedia": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam",
+              "id": "DTQG00002",
+              "pagerank": 0.00041646422049596536,
+              "dataset": "vn_football_original_csv"
+            },
+            "CALLED_UP",
+            {
+              "in_degree": 24,
+              "raw_out_degree": 4,
+              "out_degree": 2,
+              "closeness": 0.4410979760769318,
+              "kind": "Cầu thủ",
+              "degree": 26,
+              "degree_centrality": 0.0348993288590604,
+              "community": 2,
+              "raw_in_degree": 26,
+              "component": 0,
+              "algorithm_engine": "NetworkX; see REPORT.md",
+              "kcore": 17,
+              "name": "Trần Đình Đồng",
+              "betweenness": 0.0008299049981137937,
+              "id": "P00408",
+              "wikipedia": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%C3%ACnh_%C4%90%E1%BB%93ng",
+              "pagerank": 0.0008497941817553049,
+              "dataset": "vn_football_original_csv"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "MATCH (a:VNFootball {dataset:'vn_football_original_csv',id:'CLB00038'}), (b:VNFootball {dataset:'vn_football_original_csv',id:'CLB00120'}),\n      p=shortestPath((a)-[*..10]-(b))\nWHERE all(r IN relationships(p) WHERE r.dataset='vn_football_original_csv')\nRETURN [n IN nodes(p) | n.name] AS names,length(p) AS hops",
+      "rows": [
+        {
+          "names": [
+            "Hà Nội",
+            "Thành phố Hồ Chí Minh"
+          ],
+          "hops": 1
+        }
+      ]
+    }
+  ]
+}

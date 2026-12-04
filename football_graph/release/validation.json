@@ -1,0 +1,10 @@
+{
+  "unique_nodes": 4361,
+  "unique_edges": 9568,
+  "duplicate_triples": 0,
+  "dangling_edges": 0,
+  "self_loops": 0,
+  "edges_with_wikipedia_revision_evidence": 9568,
+  "regression_tests_passed": 19,
+  "accuracy_measured": false
+}

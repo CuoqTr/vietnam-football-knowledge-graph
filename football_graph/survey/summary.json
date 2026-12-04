@@ -1,0 +1,20 @@
+{
+  "survey_date": "2026-11-06",
+  "raw_unique_language_pages": 2447,
+  "excluded_list_or_disambiguation_pages": 6,
+  "candidate_entities_after_redirect_and_langlink_merge": 1653,
+  "people_candidates": 1558,
+  "domestic_people_candidates": 855,
+  "club_only_candidates": 95,
+  "group_counts_non_additive": {
+    "clubs": 95,
+    "league_players": 982,
+    "domestic_men": 710,
+    "foreign_players": 652,
+    "domestic_coaches": 107,
+    "domestic_women": 123,
+    "foreign_coaches": 85
+  },
+  "remaining_to_2000_candidates": 347,
+  "note": "Selected direct categories only, not an exhaustive census. Candidate counts are not verified entities. Missing language links can leave duplicates; article types and club renamings need review. Teams/academies and people only mentioned in lists are not fully inventoried."
+}

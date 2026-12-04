@@ -1,0 +1,32 @@
+{
+  "nodes": 4361,
+  "edges": 9568,
+  "node_types": {
+    "Club": 2992,
+    "Person": 1328,
+    "NationalTeam": 41
+  },
+  "relation_types": 10,
+  "relation_counts": {
+    "PLAYED_FOR": 7216,
+    "LOANED_TO": 1052,
+    "HEAD_COACH_OF": 174,
+    "NATIONAL_TEAM_MEMBER": 606,
+    "ASSISTANT_COACH_OF": 48,
+    "YOUTH_TRAINED_AT": 449,
+    "YOUTH_COACH_OF": 1,
+    "CALLED_UP_PLAYER": 10,
+    "PROMOTED_PLAYER": 3,
+    "TRANSFERRED_TO": 9
+  },
+  "evidence_records": 12147,
+  "nlp_reviewed_accepted": 22,
+  "nlp_reviewed_rejected": 11,
+  "min_nodes_met": true,
+  "min_edges_met": true,
+  "min_relation_types_met": true,
+  "source_only": "Wikipedia en/vi",
+  "scope": "Vietnam-connected people and worldwide career teams; known intervals overlapping 2000–2025",
+  "precision": null,
+  "precision_note": "Requires source-consistency audit; no independent-human evaluation claim."
+}

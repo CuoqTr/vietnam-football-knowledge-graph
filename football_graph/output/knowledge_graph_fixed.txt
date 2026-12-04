@@ -1,0 +1,138 @@
+BẢN SỬA CÓ ĐỐI CHIẾU WIKIPEDIA — TẬP MẪU
+Nút: 19 | Cạnh: 22 | Loại quan hệ thực có: 6
+Chưa đạt quy mô đề tài; chưa đánh giá precision/recall độc lập.
+Các dòng cũ chưa xác minh nằm trong nodes_review.csv và edges_review.csv.
+Bằng chứng dưới đây là diễn giải, không phải trích dẫn nguyên văn.
+
+NÚT:
+person:le_quoc_vuong_1982 | Person | Lê Quốc Vượng
+club:slna | Club | Sông Lam Nghệ An
+club:hagl | Club | Hoàng Anh Gia Lai
+club:xuan_thanh_ha_tinh | Club | Xuân Thành Hà Tĩnh
+club:thanh_hoa | Club | Thanh Hóa
+national:vietnam_u23 | NationalTeam | Việt Nam U23
+national:vietnam_senior | NationalTeam | Đội tuyển quốc gia Việt Nam
+club:hai_phong | Club | Hải Phòng
+club:hoa_binh | Club | Hòa Bình
+club:hong_linh_ha_tinh | Club | Hồng Lĩnh Hà Tĩnh
+person:nguyen_cong_phuong_1995 | Person | Nguyễn Công Phượng
+academy:hagl_arsenal_jmg | Academy | HAGL – Arsenal JMG Academy
+club:mito | Club | Mito HollyHock
+club:incheon | Club | Incheon United
+club:sint_truiden | Club | Sint-Truiden
+club:hcm_city | Club | Hồ Chí Minh City
+club:yokohama | Club | Yokohama FC
+national:vietnam_u19 | NationalTeam | Việt Nam U19
+person:tran_minh_chien_1974 | Person | Trần Minh Chiến
+
+CẠNH:
+Lê Quốc Vượng --[YOUTH_TRAINED_AT]--> Sông Lam Nghệ An
+  Thời gian: 1996 — 2003
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Infobox / Youth career
+  Bằng chứng diễn giải: Đào tạo trẻ ở SLNA, 1996–2003.
+  Ghi chú: 
+Lê Quốc Vượng --[LOANED_TO]--> Hoàng Anh Gia Lai
+  Thời gian: 2003 — 2003
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Club career / Hoang Anh Gia Lai (loan)
+  Bằng chứng diễn giải: SLNA cho HAGL mượn Vượng năm 2003.
+  Ghi chú: Sửa cách phân loại chuyển nhượng trong bản gốc.
+Lê Quốc Vượng --[PLAYED_FOR]--> Sông Lam Nghệ An
+  Thời gian: 2004 — 2005
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Infobox / Senior career
+  Bằng chứng diễn giải: Thi đấu cho SLNA, 2004–2005.
+  Ghi chú: 
+Lê Quốc Vượng --[PLAYED_FOR]--> Xuân Thành Hà Tĩnh
+  Thời gian: 2010 — 2011
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Infobox / Senior career
+  Bằng chứng diễn giải: Thi đấu ở Xuân Thành Hà Tĩnh, 2010–2011.
+  Ghi chú: 
+Lê Quốc Vượng --[PLAYED_FOR]--> Thanh Hóa
+  Thời gian: 2012 — 2012
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Infobox / Senior career
+  Bằng chứng diễn giải: Thi đấu cho Thanh Hóa năm 2012.
+  Ghi chú: 
+Lê Quốc Vượng --[REPRESENTED_NATIONAL_TEAM]--> Việt Nam U23
+  Thời gian: 2003 — 2005
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Infobox / International career
+  Bằng chứng diễn giải: Khoác áo U23 Việt Nam, 2003–2005.
+  Ghi chú: 
+Lê Quốc Vượng --[REPRESENTED_NATIONAL_TEAM]--> Đội tuyển quốc gia Việt Nam
+  Thời gian: 2003 — 2004
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Infobox / International career
+  Bằng chứng diễn giải: Khoác áo tuyển Việt Nam, 2003–2004.
+  Ghi chú: 
+Lê Quốc Vượng --[ASSISTANT_COACH_OF]--> Hải Phòng
+  Thời gian: 2020 — 2020
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Managerial career
+  Bằng chứng diễn giải: Làm trợ lý tại Hải Phòng năm 2020.
+  Ghi chú: 
+Lê Quốc Vượng --[HEAD_COACH_OF]--> Hòa Bình
+  Thời gian: 2021 — 
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Managerial career
+  Bằng chứng diễn giải: Được bổ nhiệm dẫn dắt Hòa Bình đầu 2021.
+  Ghi chú: Để trống kết thúc: Infobox ghi 2022, nội dung nhắc mùa 2023; cần đối chiếu.
+Lê Quốc Vượng --[ASSISTANT_COACH_OF]--> Hồng Lĩnh Hà Tĩnh
+  Thời gian: 2023 — 
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Managerial career
+  Bằng chứng diễn giải: Chuyển sang làm trợ lý ở Hà Tĩnh.
+  Ghi chú: Để trống kết thúc vì chưa xác định chính xác.
+Lê Quốc Vượng --[HEAD_COACH_OF]--> Hòa Bình
+  Thời gian: 2024 — 
+  Nguồn: https://en.wikipedia.org/w/index.php?title=L%C3%AA_Qu%E1%BB%91c_V%C6%B0%E1%BB%A3ng&oldid=1370780190 | Managerial career
+  Bằng chứng diễn giải: Trở lại dẫn dắt Hòa Bình năm 2024.
+  Ghi chú: Tách nhiệm kỳ; kết thúc chưa xác minh.
+Nguyễn Công Phượng --[YOUTH_TRAINED_AT]--> HAGL – Arsenal JMG Academy
+  Thời gian: 2007 — 2014
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / Youth career; Lead
+  Bằng chứng diễn giải: Học tại học viện HAGL, 2007–2014.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[PLAYED_FOR]--> Hoàng Anh Gia Lai
+  Thời gian: 2015 — 2023
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / Senior career
+  Bằng chứng diễn giải: Thuộc HAGL, 2015–2023, có các đợt cho mượn.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[LOANED_TO]--> Mito HollyHock
+  Thời gian: 2016 — 2016
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / Senior career
+  Bằng chứng diễn giải: Được Mito mượn năm 2016.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[LOANED_TO]--> Incheon United
+  Thời gian: 2019 — 2019
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / Senior career
+  Bằng chứng diễn giải: Được Incheon mượn năm 2019.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[LOANED_TO]--> Sint-Truiden
+  Thời gian: 2019 — 2019
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / Senior career
+  Bằng chứng diễn giải: Được Sint-Truiden mượn năm 2019.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[LOANED_TO]--> Hồ Chí Minh City
+  Thời gian: 2020 — 2020
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / Senior career
+  Bằng chứng diễn giải: Được CLB Thành phố Hồ Chí Minh mượn năm 2020.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[PLAYED_FOR]--> Yokohama FC
+  Thời gian: 2023 — 2024
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / Senior career; Club career / Yokohama FC
+  Bằng chứng diễn giải: Thuộc Yokohama, 2023–2024; có ra sân ở cúp.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[REPRESENTED_NATIONAL_TEAM]--> Việt Nam U19
+  Thời gian: 2013 — 2014
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / International career
+  Bằng chứng diễn giải: Khoác áo U19 Việt Nam, 2013–2014.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[REPRESENTED_NATIONAL_TEAM]--> Việt Nam U23
+  Thời gian: 2015 — 2018
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / International career
+  Bằng chứng diễn giải: Khoác áo U23 Việt Nam, 2015–2018.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Nguyễn Công Phượng --[REPRESENTED_NATIONAL_TEAM]--> Đội tuyển quốc gia Việt Nam
+  Thời gian: 2015 — 2023
+  Nguồn: https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_C%C3%B4ng_Ph%C6%B0%E1%BB%A3ng | Infobox / International career
+  Bằng chứng diễn giải: Lịch sử đội tuyển ghi 2015–2023.
+  Ghi chú: Chưa lưu revision_id; nên chụp phiên bản nguồn khi thu thập lại.
+Trần Minh Chiến --[REPRESENTED_NATIONAL_TEAM]--> Đội tuyển quốc gia Việt Nam
+  Thời gian:  — 
+  Nguồn: https://en.wikipedia.org/w/index.php?title=Tr%E1%BA%A7n_Minh_Chi%E1%BA%BFn&oldid=1356883440 | Career
+  Bằng chứng diễn giải: Đã thi đấu cho đội tuyển Việt Nam.
+  Ghi chú: Nguồn không nêu thời gian; không suy ra lịch sử CLB từ nghề HLV.

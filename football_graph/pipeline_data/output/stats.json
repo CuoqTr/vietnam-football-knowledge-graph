@@ -1,0 +1,49 @@
+{
+  "source_pages": 5649,
+  "seed_language_pages": 2105,
+  "nodes": 4416,
+  "edges": 10930,
+  "node_types": {
+    "Club": 3033,
+    "Person": 1341,
+    "NationalTeam": 42
+  },
+  "relation_counts": {
+    "PLAYED_FOR": 8366,
+    "LOANED_TO": 1137,
+    "HEAD_COACH_OF": 227,
+    "REPRESENTED_NATIONAL_TEAM": 615,
+    "YOUTH_TRAINED_AT": 532,
+    "ASSISTANT_COACH_OF": 52,
+    "YOUTH_COACH_OF": 1
+  },
+  "observed_relation_types": 7,
+  "unique_relationship_triples": 9946,
+  "nlp_candidates": 845,
+  "nlp_relation_counts": {
+    "JOINED_CLUB": 553,
+    "TRAINED_PLAYER": 19,
+    "TRANSFERRED_TO": 109,
+    "LOANED_TO": 94,
+    "RETURNED_TO": 49,
+    "CALLED_UP_PLAYER": 15,
+    "PROMOTED_PLAYER": 5,
+    "DISCOVERED_PLAYER": 1
+  },
+  "review_reasons": {
+    "nlp_requires_manual_validation": 542,
+    "ends_before_2000": 523,
+    "unresolved_wikipedia_endpoint": 1634,
+    "endpoint_type_mismatch_or_unknown": 403,
+    "starts_after_2025": 478,
+    "invalid_source_date_interval": 1,
+    "national_team_age_label_conflicts_with_linked_page": 128
+  },
+  "nodes_target_met": true,
+  "edges_target_met": true,
+  "ten_relations_target_met": false,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "caveat": "Automatic extraction, NOT >90% verified. 2000–2025 overlap; unknown dates retained and flagged. Worldwide career-context clubs included. NLP candidates are separate, not counted in graph totals."
+}

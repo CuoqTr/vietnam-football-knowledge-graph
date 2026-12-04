@@ -1,0 +1,6 @@
+__pycache__/
+vendor/
+pipeline_data/cache/
+pipeline_data/pages/
+survey/cache/
+*.tmp
