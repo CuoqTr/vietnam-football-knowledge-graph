@@ -11,6 +11,7 @@ Sinh viên làm bài cuối kỳ theo nhóm:
 - (0.5đ) Chứng minh khái niệm thế giới nhỏ (trung bình khoảng cách ngắn nhất toàn mạng)
 - (0.5đ) Xếp hạng các node bằng thuật toán xếp hạng đồ thị (ví dụ PageRank)
 - (0.5đ) Phát hiện cộng đồng và tìm hạt nhân trong mạng xã hội đã xây dựng
+
 (4.5 điểm) Lựa chọn 1 trong các ứng dụng sau để áp dụng đồ thị tri thức
 - (1 điểm) Lựa chọn một mô hình ngôn ngữ nhỏ với số lượng tham số nhỏ hơn hoặc bằng 9 tỷ tham số cho việc phân tích và xử lý dữ liệu 
 - (0.5 điểm) Biểu diễn mạng xã hội đã xây dựng được dưới hình thức đồ thị tri thức và áp dụng kỹ thuật RAG (ưu tiên các nhóm RAG dùng biểu diễn trên đồ thị như GraphRAG)
