@@ -5,9 +5,10 @@ Dự án cuối kỳ về mạng lưới cầu thủ, huấn luyện viên, câu
 ## Bắt đầu tại đây
 
 1. Đọc [hướng dẫn bàn giao](docs/HANDOFF.md) để biết phần đã có và việc cần làm tiếp.
-2. Dùng [dữ liệu đã làm sạch](football_graph/cleaned_2026_11_09/) làm dữ liệu chính: **1.130 nút, 13.380 cạnh, 15 loại quan hệ**. Đây là bộ đã nhập Neo4j và được sử dụng trong các phần báo cáo chuẩn hóa/Neo4j.
-3. Đọc [danh mục dữ liệu](docs/DATASETS.md) trước khi sử dụng kết quả phân tích của một phiên bản khác.
-4. Xem [hướng dẫn đưa lên GitHub](docs/GITHUB.md) để tạo bản chia sẻ đã lọc.
+2. Xem [tiến độ theo rubric](Progress.md) để biết hạng mục đã làm và phần còn thiếu.
+3. Dùng [dữ liệu đã làm sạch](football_graph/cleaned_2026_11_09/) làm dữ liệu chính: **1.130 nút, 13.380 cạnh, 15 loại quan hệ**. Đây là bộ đã nhập Neo4j và được sử dụng trong các phần báo cáo chuẩn hóa/Neo4j.
+4. Đọc [danh mục dữ liệu](docs/DATASETS.md) trước khi sử dụng kết quả phân tích của một phiên bản khác.
+5. Xem [hướng dẫn đưa lên GitHub](docs/GITHUB.md) để tạo bản chia sẻ đã lọc.
 
 Số lượng không chứng minh độ chính xác: bộ chính có 2.319 cạnh mang trạng thái `infobox_source_supported`, không phải toàn bộ cạnh đã được xác minh. Đã có chatbot hỏi đáp văn bản dùng các truy vấn Neo4j cố định; chưa có chatbot GraphRAG/vector search hoặc đánh giá chất lượng trả lời. Hai thư mục `assignment_network/` và `assignment_network_v2/` là các lượt dựng khác, chỉ giữ trên máy gốc và không đưa vào bản GitHub.
 
