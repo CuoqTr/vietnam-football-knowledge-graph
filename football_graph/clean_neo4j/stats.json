@@ -32,18 +32,19 @@
   "transitivity": 0.11707969319416568,
   "largest_component_diameter": 7,
   "largest_component_mean_distance": 2.7132112385373364,
-  "louvain_communities": 28,
+  "louvain_communities": 29,
   "community_sizes": [
-    202,
-    141,
-    139,
-    137,
-    128,
-    92,
-    86,
+    193,
+    156,
+    155,
+    125,
+    104,
+    85,
     77,
-    58,
-    49,
+    65,
+    60,
+    54,
+    35,
     3,
     2,
     1,
@@ -63,7 +64,7 @@
     1,
     1
   ],
-  "modularity": 0.3346119067507826,
+  "modularity": 0.3326732410701117,
   "max_kcore": 19,
   "node_types": {
     "CLB": 104,
@@ -84,8 +85,8 @@
     "PROMOTED_PLAYER": 184,
     "YOUTH_TRAINED_AT": 364,
     "PLAYED_FOR": 1483,
-    "TEAMMATE_AT_CLUB": 3682,
     "NATIONAL_TEAM_AFFILIATION": 782,
+    "TEAMMATE_AT_CLUB": 3682,
     "LOANED_TO": 260,
     "FAVORED_AT_CLUB": 1
   },
@@ -100,9 +101,9 @@
   "supported_components": 2,
   "supported_largest": 624,
   "neo4j": {
-    "version": "5.26.0",
-    "edition": "community",
-    "mode": "embedded"
+    "version": "2026.10.2",
+    "edition": "enterprise",
+    "mode": "bolt"
   },
   "cypher_relationship_counts": {
     "TRANSFER_BETWEEN_CLUBS": 598,
@@ -116,23 +117,23 @@
     "PROMOTED_PLAYER": 184,
     "YOUTH_TRAINED_AT": 364,
     "PLAYED_FOR": 1483,
-    "TEAMMATE_AT_CLUB": 3682,
     "NATIONAL_TEAM_AFFILIATION": 782,
+    "TEAMMATE_AT_CLUB": 3682,
     "LOANED_TO": 260,
     "FAVORED_AT_CLUB": 1
   },
   "neo4j_shortest_path": [
     {
-      "relations": [
-        "COACHED_PLAYER",
-        "COACHED_PLAYER"
-      ],
-      "hops": 2,
       "nodes": [
         "A Hoàng",
-        "Phạm Minh Đức",
+        "Park Hang-seo",
         "Bùi Hoàng Việt Anh"
-      ]
+      ],
+      "relations": [
+        "CALLED_UP_PLAYER",
+        "CALLED_UP_PLAYER"
+      ],
+      "hops": 2
     }
   ],
   "algorithm_engine": "NetworkX 3.7",

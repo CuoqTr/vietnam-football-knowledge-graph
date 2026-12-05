@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Vietnam Football Graph Assistant</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #10131b;
+      color: #eef1f8;
+      font-synthesis: none;
+      --panel: #171b26;
+      --muted: #9aa4b6;
+      --line: #2a3040;
+      --accent: #87e0c1;
+    }
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; }
+    body { margin: 0; }
+    button, textarea { font: inherit; }
+    .app { display: grid; grid-template-columns: 280px minmax(0, 1fr); width: 100%; height: 100vh; height: 100dvh; overflow: hidden; }
+    aside { min-height: 0; overflow-y: auto; padding: 24px 18px; border-right: 1px solid var(--line); background: #131722; }
+    .brand { display: flex; gap: 12px; align-items: center; margin: 3px 4px 28px; }
+    .brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 12px; background: #203c38; color: var(--accent); font-weight: 800; }
+    .brand strong { display: block; font-size: 14px; }
+    .brand small, .eyebrow { color: var(--muted); font-size: 11px; }
+    .new-chat, .suggestion { width: 100%; color: #e7ebf3; text-align: left; border: 1px solid var(--line); background: transparent; border-radius: 10px; cursor: pointer; }
+    .new-chat { padding: 11px 12px; }
+    .new-chat:hover, .suggestion:hover { border-color: #68768b; background: #1b2130; }
+    .section-label { margin: 28px 4px 10px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .12em; }
+    .suggestion { padding: 10px 11px; margin: 4px 0; font-size: 13px; line-height: 1.4; }
+    .sidebar-note { margin: 28px 4px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    main { display: flex; flex-direction: column; min-width: 0; min-height: 0; height: 100%; overflow: hidden; }
+    header { flex: 0 0 64px; height: 64px; padding: 0 30px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    header strong { font-size: 13px; font-weight: 600; }
+    .status { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #e0ad63; }
+    .dot.online { background: var(--accent); }
+    .conversation { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; width: min(840px, 100%); margin: 0 auto; padding: 36px 24px 24px; }
+    .welcome { margin: 8vh auto 34px; max-width: 620px; text-align: center; }
+    .welcome .brand-mark { margin: 0 auto 18px; width: 48px; height: 48px; font-size: 20px; }
+    h1 { margin: 0 0 12px; font-size: clamp(26px, 4vw, 38px); letter-spacing: -.04em; }
+    .welcome p { color: var(--muted); line-height: 1.6; font-size: 14px; }
+    .messages { display: flex; flex-direction: column; gap: 24px; }
+    .message { display: flex; gap: 12px; align-items: flex-start; }
+    .avatar { flex: 0 0 30px; height: 30px; display: grid; place-items: center; border-radius: 9px; background: #203c38; color: var(--accent); font-size: 12px; font-weight: 700; }
+    .message.user { flex-direction: row-reverse; }
+    .message.user .avatar { background: #2b3142; color: #d7dded; }
+    .bubble { max-width: min(680px, calc(100% - 45px)); padding: 13px 15px; border: 1px solid var(--line); border-radius: 4px 14px 14px; background: var(--panel); font-size: 14px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .message.user .bubble { border-radius: 14px 4px 14px 14px; background: #242a39; }
+    .sources { display: flex; flex-wrap: wrap; gap: 8px; margin: 9px 0 0 42px; }
+    .sources a, .fact, .choice { border: 1px solid var(--line); border-radius: 8px; color: #c8d2df; background: #151a25; text-decoration: none; font-size: 11px; }
+    .sources a { padding: 6px 9px; }
+    .sources a:hover { border-color: var(--accent); color: var(--accent); }
+    .choice { padding: 8px 10px; text-align: left; cursor: pointer; }
+    .choice:hover { border-color: var(--accent); }
+    .facts { margin: 10px 0 0 42px; display: grid; gap: 6px; }
+    .fact { padding: 8px 10px; color: var(--muted); }
+    .fact strong { color: #e5eaf2; font-weight: 600; }
+    .composer-wrap { flex: 0 0 auto; padding: 16px 24px 24px; background: linear-gradient(transparent, #10131b 18%); }
+    form { width: min(790px, 100%); margin: 0 auto; padding: 10px; border: 1px solid #394154; border-radius: 15px; background: #191e2a; box-shadow: 0 14px 44px #0004; }
+    textarea { display: block; width: 100%; min-height: 44px; max-height: 150px; resize: vertical; padding: 6px 8px; border: 0; outline: 0; color: #eef1f8; background: transparent; line-height: 1.5; }
+    textarea::placeholder { color: #828da0; }
+    .composer-bottom { display: flex; align-items: center; justify-content: space-between; padding: 4px 2px 0 8px; color: var(--muted); font-size: 11px; }
+    .send { border: 0; border-radius: 9px; padding: 8px 14px; color: #11221e; background: var(--accent); font-weight: 700; cursor: pointer; }
+    .send:disabled { opacity: .5; cursor: wait; }
+    .footnote { width: min(790px, 100%); margin: 8px auto 0; text-align: center; color: #7e899b; font-size: 10px; }
+    .error { color: #ffb1a8; }
+    .empty { color: var(--muted); font-size: 12px; }
+    @media (max-width: 720px) {
+      .app { display: block; }
+      aside { display: none; }
+      header { height: 56px; padding: 0 16px; }
+      .conversation { padding: 20px 14px 10px; }
+      .welcome { margin-top: 11vh; }
+      .composer-wrap { padding: 10px 12px 16px; }
+      .bubble { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside>
+      <div class="brand">
+        <div class="brand-mark">V</div>
+        <div><strong>Football Graph</strong><small>Vietnam knowledge assistant</small></div>
+      </div>
+      <button class="new-chat" id="new-chat">＋ &nbsp; New conversation</button>
+      <div class="section-label">Try asking</div>
+      <button class="suggestion">What clubs has Nguyễn Quang Hải played for?</button>
+      <button class="suggestion">Who coached Hà Nội FC?</button>
+      <button class="suggestion">Which clubs did two players share?</button>
+      <button class="suggestion">How are two people connected?</button>
+      <div class="sidebar-note">Answers are retrieved from the football graph. Evidence status and Wikipedia source links are shown when available.</div>
+    </aside>
+    <main>
+      <header>
+        <strong>Vietnam Football Knowledge Graph</strong>
+        <div class="status"><span class="dot" id="health-dot"></span><span id="health-text">Checking database…</span></div>
+      </header>
+      <section class="conversation" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="brand-mark">V</div>
+          <h1>Explore Vietnam football</h1>
+          <p>Ask about players, coaches, clubs, national teams, careers, and connections in the Neo4j graph.</p>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+      <div class="composer-wrap">
+        <form id="chat-form">
+          <textarea id="question" rows="1" maxlength="1000" placeholder="Ask a question about Vietnamese football…" aria-label="Your question"></textarea>
+          <div class="composer-bottom">
+            <span>Text-only · grounded in Neo4j graph evidence</span>
+            <button class="send" id="send" type="submit">Ask&nbsp; ↑</button>
+          </div>
+        </form>
+        <div class="footnote">Graph data can be incomplete or unreviewed; check cited evidence before relying on a claim.</div>
+      </div>
+    </main>
+  </div>
+  <script>
+    const form = document.getElementById("chat-form");
+    const input = document.getElementById("question");
+    const messages = document.getElementById("messages");
+    const conversation = document.querySelector(".conversation");
+    const welcome = document.getElementById("welcome");
+    const send = document.getElementById("send");
+    const history = [];
+
+    function addMessage(role, text, response, originalQuestion) {
+      welcome.hidden = true;
+      const wrapper = document.createElement("div");
+      wrapper.className = `message ${role}`;
+      const avatar = document.createElement("div");
+      avatar.className = "avatar";
+      avatar.textContent = role === "user" ? "You" : "V";
+      const bubble = document.createElement("div");
+      bubble.className = "bubble";
+      if (response?.error) bubble.classList.add("error");
+      bubble.textContent = text;
+      wrapper.append(avatar, bubble);
+      messages.append(wrapper);
+
+      if (response?.suggestions?.length) {
+        const choices = document.createElement("div");
+        choices.className = "facts";
+        response.suggestions.forEach((node) => {
+          const item = document.createElement("button");
+          item.className = "choice";
+          item.type = "button";
+          item.textContent = `${node.name} · ${node.entity_type} · ${node.id}`;
+          item.addEventListener("click", () => {
+            const selection = response.suggestions_for === "second_entity"
+              ? { selected_second_entity_id: node.id }
+              : { selected_entity_id: node.id };
+            submitQuestion(originalQuestion, selection);
+          });
+          choices.append(item);
+        });
+        messages.append(choices);
+      }
+
+      if (response?.evidence?.length) {
+        const facts = document.createElement("div");
+        facts.className = "facts";
+        response.evidence.slice(0, 12).forEach((item) => {
+          const fact = document.createElement("div");
+          fact.className = "fact";
+          if (item.kind === "relationship") {
+            const source = document.createElement("strong");
+            source.textContent = item.source?.name || "Unknown";
+            const target = document.createElement("strong");
+            target.textContent = item.target?.name || "Unknown";
+            fact.append(source, document.createTextNode(` — ${item.relation} → `), target);
+            if (item.relationship?.evidence_status) {
+              fact.append(document.createTextNode(` · ${item.relationship.evidence_status}`));
+            }
+          } else if (item.kind === "shared_club") {
+            fact.textContent = `${item.first?.name} and ${item.second?.name} · ${item.club?.name}`;
+          } else if (item.kind === "path") {
+            fact.textContent = (item.nodes || []).map((node) => node.name).join(" → ");
+          } else {
+            fact.textContent = `${item.entity?.name} · ${item.entity?.entity_type || "Entity"}`;
+          }
+          facts.append(fact);
+        });
+        messages.append(facts);
+      }
+
+      if (response?.sources?.length) {
+        const sourceList = document.createElement("div");
+        sourceList.className = "sources";
+        response.sources.slice(0, 10).forEach((source) => {
+          const link = document.createElement("a");
+          link.href = source.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = `↗ ${source.label || "Source"}`;
+          sourceList.append(link);
+        });
+        messages.append(sourceList);
+      }
+      conversation.scrollTo({ top: conversation.scrollHeight, behavior: "smooth" });
+    }
+
+    async function checkHealth() {
+      const dot = document.getElementById("health-dot");
+      const label = document.getElementById("health-text");
+      try {
+        const response = await fetch("/api/health");
+        if (!response.ok) throw new Error("offline");
+        const health = await response.json();
+        if (health.status === "ok") {
+          dot.classList.add("online");
+          label.textContent = `Neo4j connected · ${health.nodes.toLocaleString()} nodes`;
+        } else {
+          label.textContent = "Football graph not loaded";
+        }
+      } catch {
+        label.textContent = "Neo4j not connected";
+      }
+    }
+
+    async function submitQuestion(question, selection = {}) {
+      if (!question || send.disabled) return;
+      const past = [...history];
+      history.push({ role: "user", content: question });
+      addMessage("user", question);
+      input.value = "";
+      send.disabled = true;
+      send.textContent = "Thinking…";
+      try {
+        const response = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question, history: past.slice(-8), ...selection }),
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || "The request failed.");
+        addMessage("assistant", data.answer, data, question);
+        history.push({ role: "assistant", content: data.answer });
+      } catch (error) {
+        addMessage("assistant", error.message, { error: true }, question);
+      } finally {
+        send.disabled = false;
+        send.textContent = "Ask ↑";
+        input.focus();
+      }
+    }
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      await submitQuestion(input.value.trim());
+    });
+
+    input.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        form.requestSubmit();
+      }
+    });
+    document.getElementById("new-chat").addEventListener("click", () => {
+      history.splice(0, history.length);
+      messages.replaceChildren();
+      welcome.hidden = false;
+      input.focus();
+    });
+    document.querySelectorAll(".suggestion").forEach((button) => {
+      button.addEventListener("click", () => {
+        input.value = button.textContent.trim();
+        input.focus();
+      });
+    });
+    checkHealth();
+  </script>
+</body>
+</html>

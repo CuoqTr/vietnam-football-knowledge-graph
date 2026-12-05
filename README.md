@@ -9,7 +9,7 @@ Dự án cuối kỳ về mạng lưới cầu thủ, huấn luyện viên, câu
 3. Đọc [danh mục dữ liệu](docs/DATASETS.md) trước khi sử dụng kết quả phân tích của một phiên bản khác.
 4. Xem [hướng dẫn đưa lên GitHub](docs/GITHUB.md) để tạo bản chia sẻ đã lọc.
 
-Số lượng không chứng minh độ chính xác: bộ chính có 2.319 cạnh mang trạng thái `infobox_source_supported`, không phải toàn bộ cạnh đã được xác minh. Chưa có phần tích hợp SLM, GraphRAG và chatbot Multi-hop trong mã nguồn bàn giao. Hai thư mục `assignment_network/` và `assignment_network_v2/` là các lượt dựng khác, chỉ giữ trên máy gốc và không đưa vào bản GitHub.
+Số lượng không chứng minh độ chính xác: bộ chính có 2.319 cạnh mang trạng thái `infobox_source_supported`, không phải toàn bộ cạnh đã được xác minh. Đã có chatbot hỏi đáp văn bản dùng các truy vấn Neo4j cố định; chưa có chatbot GraphRAG/vector search hoặc đánh giá chất lượng trả lời. Hai thư mục `assignment_network/` và `assignment_network_v2/` là các lượt dựng khác, chỉ giữ trên máy gốc và không đưa vào bản GitHub.
 
 ## Cấu trúc
 
@@ -25,6 +25,7 @@ football_graph/
   PIPELINE.md                Chi tiết trích xuất Infobox/NLP theo luật
   cleaned_2026_11_09/        Dữ liệu chính: đã làm sạch và nhập Neo4j
   clean_neo4j/               Script nhập/kiểm tra Neo4j và kết quả phân tích bộ chính
+  chatbot/                   Chat UI văn bản hỏi đáp trên Neo4j
   pipeline_data/output/      Kết quả của pipeline cơ sở
   network_analysis/          Phân tích cũ trên hai CSV bóng đá gốc
   bao_cao_typst/             Báo cáo, hình và PDF
@@ -49,7 +50,7 @@ Cài thêm khi làm phần phân tích/Neo4j:
 .\.venv\Scripts\python.exe -m pip install -r requirements-analysis.txt
 ```
 
-Có thể bắt đầu bằng CSV/GraphML đã xuất mà không cần chạy lại crawler hoặc cài Neo4j. Bản chia sẻ không kèm thư viện cài sẵn, bộ cài Java/Neo4j, database đang chạy hay cache Wikipedia.
+Có thể bắt đầu bằng CSV/GraphML đã xuất mà không cần chạy lại crawler hoặc cài Neo4j. Bản chia sẻ không kèm thư viện cài sẵn, bộ cài Java/Neo4j, database đang chạy hay cache Wikipedia. Hướng dẫn chạy chatbot nằm tại [football_graph/chatbot/README.md](football_graph/chatbot/README.md).
 
 ## Nguồn và tái lập
 
@@ -60,4 +61,4 @@ Có thể bắt đầu bằng CSV/GraphML đã xuất mà không cần chạy l�
 
 ## Việc tiếp theo
 
-Chốt bộ dữ liệu → đánh giá trích xuất → chọn và đo SLM ≤9B → truy xuất đồ thị kèm bằng chứng → chatbot Multi-hop có đồ thị con → đánh giá với bộ câu hỏi cố định. Chi tiết nằm trong [docs/HANDOFF.md](docs/HANDOFF.md).
+Đánh giá trích xuất và chatbot → chọn/đo SLM ≤9B → mở rộng truy xuất Multi-hop có đồ thị con → đánh giá với bộ câu hỏi cố định. Chi tiết nằm trong [docs/HANDOFF.md](docs/HANDOFF.md).

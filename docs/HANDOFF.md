@@ -27,7 +27,7 @@ Báo cáo tương ứng: `bao_cao_typst/chuong-5-neo4j.typ`, `chuong-6-7-neo4j.t
 - PageRank, Louvain, k-core, đường đi và sơ đồ trên bộ CSV gốc; có một lượt phân tích riêng trên dữ liệu đã làm sạch.
 - Các phần báo cáo Typst và PDF.
 
-Chưa có tích hợp SLM ≤9B, GraphRAG hoặc chatbot. Kiểm tra cấu trúc thành công không thay thế đánh giá precision/recall/F1.
+Đã có chatbot hỏi đáp văn bản tại `football_graph/chatbot/`: truy vấn Neo4j theo intent được giới hạn, trả lời kèm link Wikipedia và trạng thái bằng chứng. Chưa có vector GraphRAG, và chưa đánh giá độ đúng câu trả lời. Kiểm tra cấu trúc thành công không thay thế đánh giá precision/recall/F1.
 
 ## Thứ tự hoàn thành
 
@@ -62,9 +62,10 @@ Chưa có tích hợp SLM ≤9B, GraphRAG hoặc chatbot. Kiểm tra cấu trúc
 - Giữ nguồn đến từng cạnh; xử lý tên khác, trùng tên, quan hệ ngược hướng và ràng buộc thời gian.
 - Nếu dùng Neo4j, đặt URI/tài khoản trong biến môi trường. Không đưa mật khẩu hoặc database đang chạy vào Git.
 
-### 5. Chatbot Multi-hop và hiển thị đồ thị
+### 5. Mở rộng và đánh giá chatbot Multi-hop
 
-- Làm trước câu hỏi 2-hop, sau đó mở rộng 3-hop.
+- Chatbot hiện hỗ trợ truy vấn liên kết, sự nghiệp, CLB chung và đường đi ngắn nhất tối đa 4 cạnh. Hướng dẫn cài đặt/chạy nằm tại `football_graph/chatbot/README.md`.
+- Đánh giá trước câu hỏi 2-hop, sau đó mở rộng 3-hop.
 - Ví dụ: cầu thủ nào từng thuộc cả CLB A và CLB B? Đường đi CLB–cầu thủ–CLB đủ để thử bộ lọc chung.
 - Ví dụ HLV–cầu thủ–CLB: chỉ dùng quan hệ HLV–cầu thủ có bằng chứng trực tiếp; không suy triệu tập/đào tạo chỉ từ cùng CLB hoặc nhiệm kỳ.
 - Hiển thị đáp án, thực thể trung gian, loại quan hệ, nguồn và đồ thị con được sử dụng.
