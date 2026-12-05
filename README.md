@@ -50,7 +50,7 @@ Cài thêm khi làm phần phân tích/Neo4j:
 .\.venv\Scripts\python.exe -m pip install -r requirements-analysis.txt
 ```
 
-Có thể bắt đầu bằng CSV/GraphML đã xuất mà không cần chạy lại crawler hoặc cài Neo4j. Bản chia sẻ không kèm thư viện cài sẵn, bộ cài Java/Neo4j, database đang chạy hay cache Wikipedia. Hướng dẫn chạy chatbot nằm tại [football_graph/chatbot/README.md](football_graph/chatbot/README.md).
+Có thể bắt đầu bằng CSV/GraphML đã xuất mà không cần chạy lại crawler hoặc cài Neo4j. Bản chia sẻ không kèm thư viện cài sẵn, bộ cài Java/Neo4j, database đang chạy hay cache Wikipedia. Xem [mô tả chatbot tiếng Việt](docs/CHATBOT.md) và [hướng dẫn chạy chi tiết](football_graph/chatbot/README.md).
 
 ## Nguồn và tái lập
 
