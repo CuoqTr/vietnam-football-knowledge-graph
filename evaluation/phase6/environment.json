@@ -1,0 +1,39 @@
+{
+  "cpu": {
+    "Name": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "physical_ram_mib": 7913.31,
+  "gpu_snapshot": [
+    {
+      "name": "NVIDIA GeForce RTX 2050",
+      "capacity_mib": 4096,
+      "used_mib": 2360,
+      "driver": "592.00"
+    }
+  ],
+  "process_snapshot": [
+    {
+      "port": 7688,
+      "process_name": "java",
+      "working_set_mib": 18.36,
+      "peak_working_set_mib": 365.96
+    },
+    {
+      "port": 8012,
+      "process_name": "python",
+      "working_set_mib": 8.44,
+      "peak_working_set_mib": 721.25
+    },
+    {
+      "port": 11434,
+      "process_name": "llama-server",
+      "working_set_mib": 790.39,
+      "peak_working_set_mib": 1909.25
+    }
+  ],
+  "timestamp_utc": "2026-12-06T07:17:35.9060374Z",
+  "qa_model_context": 4096,
+  "qa_model_parallel_slots": 1
+}

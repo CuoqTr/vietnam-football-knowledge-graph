@@ -4,6 +4,8 @@ from urllib.parse import urlparse
 
 from neo4j import GraphDatabase
 
+from .temporal import timeline_statement
+
 
 DATASET = "vn_football_clean_20261109"
 CAREER_RELATIONS = [
@@ -18,6 +20,9 @@ CAREER_RELATIONS = [
 ]
 PLAYER_RELATIONS = ["PLAYED_FOR", "LOANED_TO"]
 COACH_RELATIONS = ["HEAD_COACH_OF", "ASSISTANT_COACH_OF", "YOUTH_COACH_OF"]
+VIETNAM_TEAM_ALIASES = {
+    "vietnam", "dtvietnam", "dtqgvietnam", "doituyenvietnam", "doituyenquocgiavietnam", "doituyenbongdavietnam",
+}
 
 
 def compact_node(node):
@@ -40,6 +45,7 @@ def compact_relationship(properties):
 def render_graph_answer(intent, evidence, visible_limit=12):
     if not evidence:
         messages = {
+            "players_for_both_clubs": "Chưa có hồ sơ kèm nguồn cho thấy cùng một cầu thủ từng thi đấu cho hai CLB trong phạm vi được hỏi.",
             "path": "No path of four relationships or fewer was found between those graph entries.",
             "shared_clubs": "No shared-club records were found for those two graph entries.",
             "players_at_club": "No player or loan records were found for that club in the graph.",
@@ -50,6 +56,15 @@ def render_graph_answer(intent, evidence, visible_limit=12):
             "entity": "No matching graph entry was found. Try a fuller name.",
         }
         return messages.get(intent, "No matching graph records were found.")
+
+    if intent == "players_for_both_clubs":
+        names = list(dict.fromkeys(item["nodes"][1]["name"] for item in evidence))
+        left, _, right = evidence[0]["nodes"]
+        shown = ", ".join(names[:visible_limit])
+        return (
+            f"Một số cầu thủ có hồ sơ thi đấu cho cả {left['name']} và {right['name']}: {shown}. "
+            "Kết quả dựa trên các bản ghi Neo4j có liên kết tới Wikipedia."
+        )
 
     if intent == "entity":
         entity = evidence[0]["entity"]
@@ -196,6 +211,7 @@ class GraphRepository:
 
     def retrieve(self, plan):
         intent = plan["intent"]
+        entity = plan["entity"]
         required_type = None
         if intent in {"career", "played_for", "shared_clubs"}:
             required_type = "Person"
@@ -203,8 +219,10 @@ class GraphRepository:
             required_type = "Club"
         elif intent == "coaches_for":
             required_type = {"Club", "NationalTeam"}
+            if normalize_entity_name(entity) in VIETNAM_TEAM_ALIASES:
+                entity = "Đội tuyển bóng đá quốc gia Việt Nam"
 
-        first_candidates = self._find(plan["entity"])
+        first_candidates = self._find(entity)
         first, options = self._choose(first_candidates, required_type)
         if not first:
             return {
@@ -313,6 +331,87 @@ class GraphRepository:
             "suggestions": [],
         }
 
+    def timeline(self, question):
+        ids = {}
+        for name, mention, entity_type in (
+            ("person", question.person, "Person"), ("club", question.club, "Club"),
+        ):
+            if not mention:
+                continue
+            chosen, options = self._choose(self._find(mention), entity_type)
+            if not chosen:
+                return {
+                    "evidence": [], "suggestions": [item["node"] for item in options],
+                    "suggestions_for": "entity" if name == "person" else "second_entity",
+                    "missing_entity": True,
+                }
+            ids[name] = chosen["node"]["id"]
+        rows = self._read(
+            """
+            MATCH (p:VNFootballClean {dataset:$dataset,entity_type:'Person'})-[r]->
+                  (c:VNFootballClean {dataset:$dataset,entity_type:'Club'})
+            WHERE r.dataset=$dataset AND type(r) IN $roles
+              AND ($person IS NULL OR p.id=$person) AND ($club IS NULL OR c.id=$club)
+              AND ($year IS NULL OR (toIntegerOrNull(r.start_time)<=$year AND toIntegerOrNull(r.end_time)>=$year))
+            RETURN properties(p) AS source, properties(c) AS target,
+                   type(r) AS relation, properties(r) AS relationship
+            ORDER BY toIntegerOrNull(r.start_time) IS NULL, toIntegerOrNull(r.start_time), p.name,c.name,r.id
+            LIMIT 13
+            """,
+            person=ids.get("person"), club=ids.get("club"), roles=list(question.roles), year=question.year,
+        )
+        evidence = [{
+            "kind": "relationship", "source": compact_node(row["source"]), "target": compact_node(row["target"]),
+            "relation": row["relation"], "relationship": compact_relationship(row["relationship"]),
+        } for row in rows[:12]]
+        return {"evidence": evidence, "suggestions": [], "suggestions_for": None, "truncated": len(rows) > 12}
+
+    @staticmethod
+    def render_timeline(result, year):
+        if result.get("missing_entity"):
+            return "Hãy chọn hoặc ghi rõ tên cầu thủ, HLV hay CLB cần tra cứu."
+        if not result["evidence"]:
+            if year:
+                return f"Chưa có hồ sơ có đủ hai mốc thời gian bao gồm năm {year} cho câu hỏi này."
+            return "Chưa có hồ sơ phù hợp với CLB và vai trò được hỏi."
+        lines = [
+            timeline_statement(item["source"]["name"], item["relation"], item["target"]["name"],
+                               item["relationship"].get("start_time"), item["relationship"].get("end_time"))
+            for item in result["evidence"]
+        ]
+        suffix = "\nKết quả hiển thị 12 bản ghi đầu." if result.get("truncated") else ""
+        return "Theo hồ sơ trong Neo4j:\n" + "\n".join(dict.fromkeys(lines)) + suffix
+
+    def players_for_both_clubs(self, first_id, second_id, year):
+        rows = self._read(
+            """
+            MATCH (a:VNFootballClean {dataset: $dataset, id: $first_id, entity_type: 'Club'})
+                  <-[ra:PLAYED_FOR]-(p:VNFootballClean {dataset: $dataset, entity_type: 'Person'})
+                  -[rb:PLAYED_FOR]->(b:VNFootballClean {dataset: $dataset, id: $second_id, entity_type: 'Club'})
+            WHERE a <> b AND all(r IN [ra, rb] WHERE r.dataset = $dataset
+                AND r.evidence_status = 'infobox_source_supported'
+                AND r.evidence_url =~ 'https://(vi|en)[.]wikipedia[.]org/w/index[.]php[?]oldid=[0-9]+'
+                AND ($year IS NULL OR (toIntegerOrNull(r.start_time) <= $year AND toIntegerOrNull(r.end_time) >= $year)))
+            WITH a, p, b, ra, rb ORDER BY ra.id, rb.id
+            WITH a, p, b, head(collect([properties(ra), properties(rb)])) AS edges
+            RETURN [properties(a), properties(p), properties(b)] AS nodes, edges,
+                   ['PLAYED_FOR', 'PLAYED_FOR'] AS relations
+            ORDER BY p.name, p.id
+            LIMIT 12
+            """,
+            first_id=first_id, second_id=second_id, year=year,
+        )
+        return [self._compact_path(row) for row in rows]
+
+    @staticmethod
+    def _compact_path(row):
+        return {
+            "kind": "path",
+            "nodes": [compact_node(node) for node in row["nodes"]],
+            "edges": [compact_relationship(edge) for edge in row["edges"]],
+            "relations": row["relations"],
+        }
+
     def _retrieve_pair(self, intent, first, second):
         if intent == "shared_clubs":
             rows = self._read(
@@ -359,12 +458,7 @@ class GraphRepository:
                 first_id=first["id"],
                 second_id=second["id"],
             )
-            evidence = [{
-                "kind": "path",
-                "nodes": [compact_node(node) for node in row["nodes"]],
-                "edges": [compact_relationship(edge) for edge in row["edges"]],
-                "relations": row["relations"],
-            } for row in rows]
+            evidence = [self._compact_path(row) for row in rows]
         return {"evidence": evidence, "suggestions": [], "suggestions_for": None}
 
 

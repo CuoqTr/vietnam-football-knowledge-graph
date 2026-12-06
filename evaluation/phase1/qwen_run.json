@@ -1,0 +1,665 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.0",
+  "baseline_sha256": {
+    "vn_football_nodes_clean.csv": "29da203a0057ade68954b07bde6a1e902a6db00796f6f643d122e6ee7fcbc773",
+    "vn_football_edges_clean.csv": "9e92bac37227edda4575233836af95b61f0d8ca77cb2dd02f789e9e9501f57b5"
+  },
+  "development_cases_sha256": "529def15faa85bf52995dd197614375968c11ed6c49701cf0197cefa570ed919",
+  "development_cases": 20,
+  "qwen": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "weights_revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+    "weights_sha256": "a0fc885ff014d73c02dcc4ad093f110c6dd4e0e308f84efe1accf078d364a87a",
+    "quantization": "Q2_K",
+    "runtime": "version: 1.1.1-dev (build 13004, commit a105b1924)\nbuilt with Clang 22.1.8 for Windows x86_64",
+    "configuration": {
+      "device": "Vulkan1",
+      "gpu_layers": 29,
+      "context": 1024,
+      "batch_size": 128,
+      "max_tokens": 160,
+      "temperature": 0,
+      "seed": 42
+    },
+    "prompt_sha256": "c6497a966e701f6f57d7a19264d294cfb8513978bb97f1bc7af896c53ff7ae79",
+    "load_ms": 14308.27,
+    "peak_working_set_mib": 1560.65,
+    "vram_samples": {
+      "before_load": [
+        {
+          "name": "NVIDIA GeForce RTX 2050",
+          "used_mib": 0,
+          "total_mib": 4096
+        }
+      ],
+      "after_load": [
+        {
+          "name": "NVIDIA GeForce RTX 2050",
+          "used_mib": 2801,
+          "total_mib": 4096
+        }
+      ],
+      "after_batch": [
+        {
+          "name": "NVIDIA GeForce RTX 2050",
+          "used_mib": 2810,
+          "total_mib": 4096
+        }
+      ]
+    },
+    "valid_json_object": 20,
+    "exact_match": 20,
+    "first_request_ms": 2201.92,
+    "latency": {
+      "median_ms": 1687.18,
+      "p95_ms": 1896.13
+    },
+    "latency_after_first_request": {
+      "median_ms": 1686.21,
+      "p95_ms": 1896.13
+    },
+    "cases": [
+      {
+        "edge_id": "E000013",
+        "expected": {
+          "person": "Adriano Schmidt",
+          "club": "Hải Phòng",
+          "relation": "PLAYED_FOR",
+          "start_year": 2018,
+          "end_year": 2021
+        },
+        "raw_output": "{\n  \"person\": \"Adriano Schmidt\",\n  \"club\": \"Hải Phòng\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2018,\n  \"end_year\": 2021\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 2201.92,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 173,
+          "total_tokens": 226,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "edge_id": "E000026",
+        "expected": {
+          "person": "Bùi Duy Thường",
+          "club": "Viettel",
+          "relation": "PLAYED_FOR",
+          "start_year": 2015,
+          "end_year": 2023
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Duy Thường\",\n  \"club\": \"Viettel\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2015,\n  \"end_year\": 2023\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1763.49,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 175,
+          "total_tokens": 229,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        }
+      },
+      {
+        "edge_id": "E000031",
+        "expected": {
+          "person": "Bùi Hoàng Việt Anh",
+          "club": "Hà Nội",
+          "relation": "PLAYED_FOR",
+          "start_year": 2020,
+          "end_year": 2023
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Hoàng Việt Anh\",\n  \"club\": \"Hà Nội\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2020,\n  \"end_year\": 2023\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1714.32,
+        "usage": {
+          "completion_tokens": 56,
+          "prompt_tokens": 182,
+          "total_tokens": 238,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000042",
+        "expected": {
+          "person": "Bùi Ngọc Long",
+          "club": "Than Quảng Ninh",
+          "relation": "PLAYED_FOR",
+          "start_year": 2021,
+          "end_year": 2021
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Ngọc Long\",\n  \"club\": \"Than Quảng Ninh\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2021,\n  \"end_year\": 2021\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1674.23,
+        "usage": {
+          "completion_tokens": 55,
+          "prompt_tokens": 173,
+          "total_tokens": 228,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000053",
+        "expected": {
+          "person": "Bùi Quang Huy",
+          "club": "Nam Định",
+          "relation": "PLAYED_FOR",
+          "start_year": 2001,
+          "end_year": 2009
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Quang Huy\",\n  \"club\": \"Nam Định\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2001,\n  \"end_year\": 2009\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1688.14,
+        "usage": {
+          "completion_tokens": 55,
+          "prompt_tokens": 182,
+          "total_tokens": 237,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000071",
+        "expected": {
+          "person": "Bùi Tiến Dũng",
+          "club": "Thanh Hóa",
+          "relation": "PLAYED_FOR",
+          "start_year": 2017,
+          "end_year": 2019
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Tiến Dũng\",\n  \"club\": \"Thanh Hóa\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2017,\n  \"end_year\": 2019\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1648.2,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 191,
+          "total_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000115",
+        "expected": {
+          "person": "Bùi Trần Vũ",
+          "club": "Hoàng Anh Gia Lai",
+          "relation": "PLAYED_FOR",
+          "start_year": 2012,
+          "end_year": 2016
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Trần Vũ\",\n  \"club\": \"Hoàng Anh Gia Lai\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2012,\n  \"end_year\": 2016\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1783.18,
+        "usage": {
+          "completion_tokens": 59,
+          "prompt_tokens": 185,
+          "total_tokens": 244,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000126",
+        "expected": {
+          "person": "Bùi Tấn Trường",
+          "club": "Hà Nội",
+          "relation": "PLAYED_FOR",
+          "start_year": 2020,
+          "end_year": 2024
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Tấn Trường\",\n  \"club\": \"Hà Nội\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2020,\n  \"end_year\": 2024\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1689.37,
+        "usage": {
+          "completion_tokens": 55,
+          "prompt_tokens": 181,
+          "total_tokens": 236,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000135",
+        "expected": {
+          "person": "Bùi Văn Bình",
+          "club": "Bà Rịa – Vũng Tàu",
+          "relation": "PLAYED_FOR",
+          "start_year": 2023,
+          "end_year": 2025
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Văn Bình\",\n  \"club\": \"Bà Rịa – Vũng Tàu\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2023,\n  \"end_year\": 2025\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1896.13,
+        "usage": {
+          "completion_tokens": 61,
+          "prompt_tokens": 189,
+          "total_tokens": 250,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000144",
+        "expected": {
+          "person": "Bùi Văn Hiếu",
+          "club": "Hà Nội",
+          "relation": "PLAYED_FOR",
+          "start_year": 2011,
+          "end_year": 2015
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Văn Hiếu\",\n  \"club\": \"Hà Nội\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2011,\n  \"end_year\": 2015\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1686.21,
+        "usage": {
+          "completion_tokens": 55,
+          "prompt_tokens": 181,
+          "total_tokens": 236,
+          "prompt_tokens_details": {
+            "cached_tokens": 135
+          }
+        }
+      },
+      {
+        "edge_id": "E000165",
+        "expected": {
+          "person": "Bùi Văn Đức",
+          "club": "Hồng Lĩnh Hà Tĩnh",
+          "relation": "PLAYED_FOR",
+          "start_year": 2023,
+          "end_year": 2024
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Văn Đức\",\n  \"club\": \"Hồng Lĩnh Hà Tĩnh\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2023,\n  \"end_year\": 2024\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1756.95,
+        "usage": {
+          "completion_tokens": 58,
+          "prompt_tokens": 185,
+          "total_tokens": 243,
+          "prompt_tokens_details": {
+            "cached_tokens": 135
+          }
+        }
+      },
+      {
+        "edge_id": "E000174",
+        "expected": {
+          "person": "Bùi Xuân Lộc",
+          "club": "Huế",
+          "relation": "PLAYED_FOR",
+          "start_year": 2017,
+          "end_year": 2022
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Xuân Lộc\",\n  \"club\": \"Huế\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2017,\n  \"end_year\": 2022\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1652.78,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 175,
+          "total_tokens": 229,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000190",
+        "expected": {
+          "person": "Bùi Đình Châu",
+          "club": "Tây Ninh",
+          "relation": "PLAYED_FOR",
+          "start_year": 2019,
+          "end_year": 2019
+        },
+        "raw_output": "{\n  \"person\": \"Bùi Đình Châu\",\n  \"club\": \"Tây Ninh\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2019,\n  \"end_year\": 2019\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1668.5,
+        "usage": {
+          "completion_tokens": 55,
+          "prompt_tokens": 172,
+          "total_tokens": 227,
+          "prompt_tokens_details": {
+            "cached_tokens": 134
+          }
+        }
+      },
+      {
+        "edge_id": "E000202",
+        "expected": {
+          "person": "Cao Sỹ Cường",
+          "club": "Hà Nội ACB",
+          "relation": "PLAYED_FOR",
+          "start_year": 2004,
+          "end_year": 2007
+        },
+        "raw_output": "{\n  \"person\": \"Cao Sỹ Cường\",\n  \"club\": \"Hà Nội ACB\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2004,\n  \"end_year\": 2007\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1740.67,
+        "usage": {
+          "completion_tokens": 57,
+          "prompt_tokens": 180,
+          "total_tokens": 237,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        }
+      },
+      {
+        "edge_id": "E000220",
+        "expected": {
+          "person": "Cao Văn Triền",
+          "club": "Sài Gòn",
+          "relation": "PLAYED_FOR",
+          "start_year": 2017,
+          "end_year": 2022
+        },
+        "raw_output": "{\n  \"person\": \"Cao Văn Triền\",\n  \"club\": \"Sài Gòn\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2017,\n  \"end_year\": 2022\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1663.94,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 175,
+          "total_tokens": 229,
+          "prompt_tokens_details": {
+            "cached_tokens": 133
+          }
+        }
+      },
+      {
+        "edge_id": "E000231",
+        "expected": {
+          "person": "Chu Đình Nghiêm",
+          "club": "Nam Định",
+          "relation": "PLAYED_FOR",
+          "start_year": 1994,
+          "end_year": 2001
+        },
+        "raw_output": "{\n  \"person\": \"Chu Đình Nghiêm\",\n  \"club\": \"Nam Định\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 1994,\n  \"end_year\": 2001\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1657.37,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 174,
+          "total_tokens": 228,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        }
+      },
+      {
+        "edge_id": "E000248",
+        "expected": {
+          "person": "Châu Ngọc Quang",
+          "club": "Hoàng Anh Gia Lai",
+          "relation": "PLAYED_FOR",
+          "start_year": 2016,
+          "end_year": 2025
+        },
+        "raw_output": "{\n  \"person\": \"Châu Ngọc Quang\",\n  \"club\": \"Hoàng Anh Gia Lai\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2016,\n  \"end_year\": 2025\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1796.81,
+        "usage": {
+          "completion_tokens": 59,
+          "prompt_tokens": 184,
+          "total_tokens": 243,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        }
+      },
+      {
+        "edge_id": "E000278",
+        "expected": {
+          "person": "Doãn Ngọc Tân",
+          "club": "Hải Phòng",
+          "relation": "PLAYED_FOR",
+          "start_year": 2015,
+          "end_year": 2021
+        },
+        "raw_output": "{\n  \"person\": \"Doãn Ngọc Tân\",\n  \"club\": \"Hải Phòng\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2015,\n  \"end_year\": 2021\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1625.32,
+        "usage": {
+          "completion_tokens": 53,
+          "prompt_tokens": 174,
+          "total_tokens": 227,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        }
+      },
+      {
+        "edge_id": "E000285",
+        "expected": {
+          "person": "Dương Hồng Sơn",
+          "club": "Sông Lam Nghệ An",
+          "relation": "PLAYED_FOR",
+          "start_year": 2001,
+          "end_year": 2008
+        },
+        "raw_output": "{\n  \"person\": \"Dương Hồng Sơn\",\n  \"club\": \"Sông Lam Nghệ An\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2001,\n  \"end_year\": 2008\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1676.04,
+        "usage": {
+          "completion_tokens": 55,
+          "prompt_tokens": 178,
+          "total_tokens": 233,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        }
+      },
+      {
+        "edge_id": "E003545",
+        "expected": {
+          "person": "Vũ Văn Quyết",
+          "club": "Huế",
+          "relation": "PLAYED_FOR",
+          "start_year": 2020,
+          "end_year": 2022
+        },
+        "raw_output": "{\n  \"person\": \"Vũ Văn Quyết\",\n  \"club\": \"Huế\",\n  \"relation\": \"PLAYED_FOR\",\n  \"start_year\": 2020,\n  \"end_year\": 2022\n}",
+        "valid_json_object": true,
+        "fields_correct": {
+          "person": true,
+          "club": true,
+          "relation": true,
+          "start_year": true,
+          "end_year": true
+        },
+        "exact_match": true,
+        "finish_reason": "stop",
+        "elapsed_ms": 1650.91,
+        "usage": {
+          "completion_tokens": 54,
+          "prompt_tokens": 174,
+          "total_tokens": 228,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        }
+      }
+    ]
+  }
+}

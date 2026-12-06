@@ -1,0 +1,29 @@
+{
+  "mock": true,
+  "request": {
+    "question": "Vũ Văn Quyết thi đấu cho CLB nào năm 2010?",
+    "max_hops": 1,
+    "year": 2010
+  },
+  "response": {
+    "schema_version": "1.0",
+    "request_id": "mock-insufficient-evidence",
+    "status": "insufficient_evidence",
+    "answer": "Các nguồn trong phạm vi dữ liệu hiện tại chưa đủ để xác định CLB của Vũ Văn Quyết vào năm 2010.",
+    "entities": [
+      { "mention": "Vũ Văn Quyết", "status": "resolved", "id": "P00451", "entity_type": "Person", "candidates": [] }
+    ],
+    "nodes": [],
+    "edges": [],
+    "paths": [],
+    "sources": [],
+    "claims": [],
+    "scope": {
+      "dataset": "vn_football_clean_20261109", "corpus_id": "vnfootball_rag_pilot_mock",
+      "evidence_policy": "source_supported", "max_hops": 1, "top_k": 8,
+      "year": 2010, "completeness": "unknown", "truncated": false
+    },
+    "warnings": ["Nguồn hiện có chưa ghi nhận giai đoạn thi đấu bao gồm năm 2010."],
+    "timings": { "total_ms": 0, "resolve_ms": null, "retrieve_ms": null, "generate_ms": null }
+  }
+}

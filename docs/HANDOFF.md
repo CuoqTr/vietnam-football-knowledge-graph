@@ -1,5 +1,7 @@
 # Bàn giao phần cuối kỳ
 
+Quy trình mở chatbot và duyệt các giai đoạn nằm trong [hướng dẫn SLM–GraphRAG tổng hợp](SLM_GRAPHRAG.md).
+
 ## Dữ liệu bắt đầu
 
 Dùng **`football_graph/cleaned_2026_11_09/`** làm bộ dữ liệu chính để tiếp tục đúng phần đã làm sạch, nhập Neo4j và viết báo cáo: **1.130 nút, 13.380 cạnh, 15 loại quan hệ**. `assignment_network/` và `assignment_network_v2/` là các lượt dựng khác, chỉ giữ trên máy gốc và không nằm trong bản GitHub.
@@ -27,7 +29,7 @@ Báo cáo tương ứng: `bao_cao_typst/chuong-5-neo4j.typ`, `chuong-6-7-neo4j.t
 - PageRank, Louvain, k-core, đường đi và sơ đồ trên bộ CSV gốc; có một lượt phân tích riêng trên dữ liệu đã làm sạch.
 - Các phần báo cáo Typst và PDF.
 
-Đã có chatbot hỏi đáp văn bản tại `football_graph/chatbot/`: truy vấn Neo4j theo intent được giới hạn, trả lời kèm link Wikipedia và trạng thái bằng chứng. Đọc [mô tả chatbot](CHATBOT.md) để biết luồng xử lý, cách chạy và giới hạn. Chưa có vector GraphRAG, và chưa đánh giá độ đúng câu trả lời. Kiểm tra cấu trúc thành công không thay thế đánh giá precision/recall/F1.
+Chatbot đã có chế độ Neo4j và chế độ thử nghiệm 2-hop với hai đoạn Infobox đã đối chiếu. Bộ corpus giai đoạn 2 gồm 555 tài liệu và 5.698 đoạn. Kết quả thử SLM và corpus được ghi trong tài liệu riêng. [Hướng dẫn chatbot](CHATBOT.md) · [Thử mô hình](SLM_GRAPHRAG_PHASE1.md) · [Corpus](SLM_GRAPHRAG_PHASE2.md)
 
 ## Thứ tự hoàn thành
 
@@ -57,15 +59,15 @@ Báo cáo tương ứng: `bao_cao_typst/chuong-5-neo4j.typ`, `chuong-6-7-neo4j.t
 
 - Nạp hai CSV sạch bằng `clean_neo4j/analyze_clean.py` vào Neo4j đã cài trên máy nhận, hoặc dùng CSV/NetworkX cho bản thử nghiệm.
 - Liên kết câu hỏi với node, lấy đường đi theo loại quan hệ và kiểm tra `evidence_status`, `evidence_url` của từng cạnh.
-- Hiện có 2.319/13.380 cạnh mang trạng thái `infobox_source_supported`. Cần bổ sung văn bản nguồn nếu muốn RAG trích dẫn câu chứng minh; không coi mọi cạnh chuẩn hóa là sự thật đã kiểm định.
+- Hiện có 2.319/13.380 cạnh mang trạng thái `infobox_source_supported`. Corpus đã truy ngược được cả 2.319 cạnh đến đúng phiên bản Wikipedia. Hai cạnh thử nghiệm đã đối chiếu trực tiếp đến từng trường Infobox.
 - Không nối `evidence.csv` của v2 vào bộ chính chỉ theo mã cạnh; hai phiên bản dùng schema và định danh khác nhau, cần đối chiếu thực thể–quan hệ–nguồn trước.
 - Giữ nguồn đến từng cạnh; xử lý tên khác, trùng tên, quan hệ ngược hướng và ràng buộc thời gian.
+- Giai đoạn 3 đã có batch Qwen để tạo hàng chờ thực thể và quan hệ. [Hướng dẫn trích xuất](SLM_GRAPHRAG_PHASE3.md)
 - Nếu dùng Neo4j, đặt URI/tài khoản trong biến môi trường. Không đưa mật khẩu hoặc database đang chạy vào Git.
 
-### 5. Mở rộng và đánh giá chatbot Multi-hop
+### 5. Chatbot Multi-hop và hiển thị đồ thị
 
-- Chatbot hiện hỗ trợ truy vấn liên kết, sự nghiệp, CLB chung và đường đi ngắn nhất tối đa 4 cạnh. Hướng dẫn cài đặt/chạy nằm tại `docs/CHATBOT.md` và `football_graph/chatbot/README.md`.
-- Đánh giá trước câu hỏi 2-hop, sau đó mở rộng 3-hop.
+- Mẫu 2-hop Huế–Vũ Văn Quyết–Thể Công Viettel đã chạy bằng corpus cục bộ. Các mẫu 3-hop cần thêm đối chiếu bằng chứng.
 - Ví dụ: cầu thủ nào từng thuộc cả CLB A và CLB B? Đường đi CLB–cầu thủ–CLB đủ để thử bộ lọc chung.
 - Ví dụ HLV–cầu thủ–CLB: chỉ dùng quan hệ HLV–cầu thủ có bằng chứng trực tiếp; không suy triệu tập/đào tạo chỉ từ cùng CLB hoặc nhiệm kỳ.
 - Hiển thị đáp án, thực thể trung gian, loại quan hệ, nguồn và đồ thị con được sử dụng.

@@ -1,0 +1,48 @@
+{
+  "corpus_id": "vnfootball_rag_v1",
+  "dataset": "vn_football_clean_20261109",
+  "baseline_sha256": {
+    "vn_football_nodes_clean.csv": "29da203a0057ade68954b07bde6a1e902a6db00796f6f643d122e6ee7fcbc773",
+    "vn_football_edges_clean.csv": "9e92bac37227edda4575233836af95b61f0d8ca77cb2dd02f789e9e9501f57b5"
+  },
+  "selection": "all_baseline_infobox_source_supported_edges",
+  "source_policy": "exact_local_revision",
+  "processor": {
+    "version": "wikitext-v1",
+    "mwparserfromhell": "0.7.2"
+  },
+  "chunking": {
+    "version": "e5-320-50-v1",
+    "model": "intfloat/multilingual-e5-base",
+    "tokenizer_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "tokenizer_sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+    "tokenizers": "0.23.3",
+    "target_total_tokens": 320,
+    "overlap_content_tokens": 50,
+    "embedding_hard_limit": 512,
+    "offset_unit": "unicode_code_point"
+  },
+  "counts": {
+    "documents": 555,
+    "documents_by_language": {
+      "vi": 555
+    },
+    "documents_without_prose": 0,
+    "documents_without_infobox": 0,
+    "documents_without_chunks": 0,
+    "chunks": 5698,
+    "chunks_by_kind": {
+      "infobox": 3874,
+      "passage": 1824
+    },
+    "max_embedding_tokens": 320,
+    "edges_with_revision_match": 2319,
+    "edges_with_pilot_chunk": 2
+  },
+  "files_sha256": {
+    "documents.jsonl": "4567bae90a584e84ac6d0a68afaab0477e0c63fff9db84df49a2fe3dad98e6d1",
+    "chunks.jsonl": "b8713a00b681209a717c2879db82e7e560f7608640b0fbb37f5549142da5a071",
+    "edge_source_documents.jsonl": "64465a263c635fd8460e57e0a29f0d4bdd506b70c9876f14a54a5b02002b576a",
+    "pilot_evidence.jsonl": "e1a8c798e6fbb78ca7ea7578a6a36241605830a3d11155b0468f7d94ceda6586"
+  }
+}

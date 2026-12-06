@@ -1,8 +1,12 @@
 # Vietnam Football Graph Chatbot
 
+Use the [integrated GraphRAG guide](../../docs/SLM_GRAPHRAG.md) to start the project on port 8000 and review all six phases. The standalone configuration below describes the base Neo4j chat flow.
+
 A text-only question-answering app for the cleaned Neo4j dataset. It uses a small web chat interface, an OpenAI-compatible language model endpoint to interpret questions, and fixed read-only Cypher queries. Answers are rendered from graph records rather than generated freely, to avoid adding facts that are not in the database. It does not use images, vector indexes, uploaded documents, or arbitrary model-generated Cypher.
 
 The app is scoped to dataset `vn_football_clean_20261109` and the `VNFootballClean` label in the existing Neo4j database.
+
+The integrated interface also supports source-checked club timelines and 2–3-hop paths. See the [chatbot API and modes](../../docs/CHATBOT.md).
 
 ## Requirements
 
@@ -35,7 +39,7 @@ If Neo4j authentication is disabled, leave `NEO4J_PASSWORD` unset. Defaults targ
 python -m uvicorn football_graph.chatbot.app:app --host 127.0.0.1 --port 8000
 ```
 
-Open <http://127.0.0.1:8000>. The health indicator checks the Neo4j connection. Model settings can be overridden with `LLM_BASE_URL`, `LLM_API_KEY`, and `LLM_MODEL`, for example an OpenAI-compatible endpoint:
+Open <http://127.0.0.1:8000/>. The health indicator checks the Neo4j connection. Model settings can be overridden with `LLM_BASE_URL`, `LLM_API_KEY`, and `LLM_MODEL`, for example an OpenAI-compatible endpoint:
 
 ```powershell
 $env:LLM_BASE_URL = "https://api.openai.com/v1"

@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vietnam Football GraphRAG QA v1",
+  "description": "Select the request, response, or error definition for the specific HTTP message.",
+  "oneOf": [
+    { "$ref": "#/$defs/request" },
+    { "$ref": "#/$defs/response" },
+    { "$ref": "#/$defs/error" }
+  ],
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" },
+    "id": { "type": "string", "minLength": 1, "not": { "pattern": "\\s" } },
+    "ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/id" }
+    },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "entity_type": { "enum": ["Person", "Club", "NationalTeam"] },
+    "year": { "type": ["integer", "null"], "minimum": 1000, "maximum": 9999 },
+    "max_hops": { "type": "integer", "minimum": 1, "maximum": 3, "default": 3 },
+    "top_k": { "type": "integer", "minimum": 1, "maximum": 20, "default": 8 },
+    "evidence_policy": { "const": "source_supported", "default": "source_supported" },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["question"],
+      "properties": {
+        "question": { "type": "string", "pattern": "\\S", "maxLength": 1000 },
+        "max_hops": { "$ref": "#/$defs/max_hops" },
+        "top_k": { "$ref": "#/$defs/top_k" },
+        "evidence_policy": { "$ref": "#/$defs/evidence_policy" },
+        "year": { "$ref": "#/$defs/year", "default": null }
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "entity_type", "context"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/text" },
+        "entity_type": { "$ref": "#/$defs/entity_type" },
+        "context": { "$ref": "#/$defs/text" }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mention", "status", "id", "entity_type", "candidates"],
+      "properties": {
+        "mention": { "$ref": "#/$defs/text" },
+        "status": { "enum": ["resolved", "ambiguous", "unresolved"] },
+        "id": { "anyOf": [{ "$ref": "#/$defs/id" }, { "type": "null" }] },
+        "entity_type": { "anyOf": [{ "$ref": "#/$defs/entity_type" }, { "type": "null" }] },
+        "candidates": { "type": "array", "items": { "$ref": "#/$defs/candidate" }, "uniqueItems": true }
+      },
+      "oneOf": [
+        { "properties": { "status": { "const": "resolved" }, "id": { "type": "string" }, "entity_type": { "type": "string" }, "candidates": { "maxItems": 0 } } },
+        { "properties": { "status": { "const": "ambiguous" }, "id": { "type": "null" }, "candidates": { "minItems": 2 } } },
+        { "properties": { "status": { "const": "unresolved" }, "id": { "type": "null" }, "candidates": { "maxItems": 0 } } }
+      ]
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "dataset", "name", "entity_type", "labels"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "dataset": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/text" },
+        "entity_type": { "$ref": "#/$defs/entity_type" },
+        "labels": { "$ref": "#/$defs/ids" }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "dataset", "source", "target", "relation", "directed",
+        "evidence_status", "start_year", "end_year", "source_ids"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "dataset": { "$ref": "#/$defs/id" },
+        "source": { "$ref": "#/$defs/id" },
+        "target": { "$ref": "#/$defs/id" },
+        "relation": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]*$" },
+        "directed": { "type": "boolean" },
+        "evidence_status": { "enum": ["infobox_source_supported", "reviewed_source_supported"] },
+        "start_year": { "$ref": "#/$defs/year" },
+        "end_year": { "$ref": "#/$defs/year" },
+        "source_ids": { "$ref": "#/$defs/ids" }
+      }
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["edge_id", "traversal"],
+      "properties": {
+        "edge_id": { "$ref": "#/$defs/id" },
+        "traversal": { "enum": ["forward", "reverse"] }
+      }
+    },
+    "path": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "hops", "node_ids", "steps", "source_ids"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "hops": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "node_ids": { "type": "array", "items": { "$ref": "#/$defs/id" }, "minItems": 2, "maxItems": 4 },
+        "steps": { "type": "array", "items": { "$ref": "#/$defs/step" }, "minItems": 1, "maxItems": 3 },
+        "source_ids": { "$ref": "#/$defs/ids" }
+      },
+      "allOf": [
+        { "if": { "properties": { "hops": { "const": 1 } } }, "then": { "properties": { "node_ids": { "maxItems": 2 }, "steps": { "maxItems": 1 } } } },
+        { "if": { "properties": { "hops": { "const": 2 } } }, "then": { "properties": { "node_ids": { "minItems": 3, "maxItems": 3 }, "steps": { "minItems": 2, "maxItems": 2 } } } },
+        { "if": { "properties": { "hops": { "const": 3 } } }, "then": { "properties": { "node_ids": { "minItems": 4 }, "steps": { "minItems": 3 } } } }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "document_id", "chunk_id", "title", "language", "revision_id",
+        "section", "kind", "text", "url"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "document_id": { "$ref": "#/$defs/id" },
+        "chunk_id": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/text" },
+        "language": { "enum": ["vi", "en"] },
+        "revision_id": { "type": "string", "pattern": "^[1-9][0-9]*$" },
+        "section": { "$ref": "#/$defs/text" },
+        "kind": { "enum": ["passage", "infobox"] },
+        "text": { "$ref": "#/$defs/text" },
+        "url": { "$ref": "#/$defs/url" }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "source_ids", "path_ids", "edge_ids"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "text": { "$ref": "#/$defs/text" },
+        "source_ids": { "$ref": "#/$defs/ids" },
+        "path_ids": { "$ref": "#/$defs/ids" },
+        "edge_ids": { "$ref": "#/$defs/ids" }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dataset", "corpus_id", "evidence_policy", "max_hops", "top_k", "year", "completeness", "truncated"],
+      "properties": {
+        "dataset": { "$ref": "#/$defs/id" },
+        "corpus_id": { "$ref": "#/$defs/id" },
+        "evidence_policy": { "$ref": "#/$defs/evidence_policy" },
+        "max_hops": { "$ref": "#/$defs/max_hops" },
+        "top_k": { "$ref": "#/$defs/top_k" },
+        "year": { "$ref": "#/$defs/year" },
+        "completeness": { "enum": ["complete_in_scope", "partial", "unknown"] },
+        "truncated": { "type": "boolean" }
+      },
+      "if": { "properties": { "truncated": { "const": true } } },
+      "then": { "properties": { "completeness": { "const": "partial" } } }
+    },
+    "millis": { "type": "number", "minimum": 0 },
+    "timings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_ms", "resolve_ms", "retrieve_ms", "generate_ms"],
+      "properties": {
+        "total_ms": { "$ref": "#/$defs/millis" },
+        "resolve_ms": { "anyOf": [{ "$ref": "#/$defs/millis" }, { "type": "null" }] },
+        "retrieve_ms": { "anyOf": [{ "$ref": "#/$defs/millis" }, { "type": "null" }] },
+        "generate_ms": { "anyOf": [{ "$ref": "#/$defs/millis" }, { "type": "null" }] }
+      }
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version", "request_id", "status", "answer", "entities",
+        "nodes", "edges", "paths", "sources", "claims", "scope", "warnings", "timings"
+      ],
+      "properties": {
+        "schema_version": { "const": "1.0" },
+        "request_id": { "$ref": "#/$defs/id" },
+        "status": { "enum": ["answered", "needs_clarification", "insufficient_evidence"] },
+        "answer": { "$ref": "#/$defs/text" },
+        "entities": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "nodes": { "type": "array", "items": { "$ref": "#/$defs/node" } },
+        "edges": { "type": "array", "items": { "$ref": "#/$defs/edge" } },
+        "paths": { "type": "array", "items": { "$ref": "#/$defs/path" } },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "claims": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+        "scope": { "$ref": "#/$defs/scope" },
+        "warnings": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+        "timings": { "$ref": "#/$defs/timings" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "answered" } } },
+          "then": { "properties": { "nodes": { "minItems": 2 }, "edges": { "minItems": 1 }, "paths": { "minItems": 1 }, "sources": { "minItems": 1 }, "claims": { "minItems": 1 } } },
+          "else": { "properties": { "nodes": { "maxItems": 0 }, "edges": { "maxItems": 0 }, "paths": { "maxItems": 0 }, "sources": { "maxItems": 0 }, "claims": { "maxItems": 0 }, "scope": { "properties": { "completeness": { "const": "unknown" }, "truncated": { "const": false } } } } }
+        },
+        {
+          "if": { "properties": { "status": { "const": "needs_clarification" } } },
+          "then": { "properties": { "entities": { "contains": { "properties": { "status": { "enum": ["ambiguous", "unresolved"] } }, "required": ["status"] } } } }
+        }
+      ]
+    },
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "request_id", "error"],
+      "properties": {
+        "schema_version": { "const": "1.0" },
+        "request_id": { "$ref": "#/$defs/id" },
+        "error": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["code", "message"],
+          "properties": {
+            "code": { "enum": ["invalid_request", "upstream_unavailable", "upstream_timeout", "internal_error"] },
+            "message": { "$ref": "#/$defs/text" }
+          }
+        }
+      }
+    }
+  }
+}

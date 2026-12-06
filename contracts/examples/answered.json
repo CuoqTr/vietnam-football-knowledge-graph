@@ -1,0 +1,83 @@
+{
+  "mock": true,
+  "request": {
+    "question": "Cầu thủ nào từng thi đấu cho cả CLB Huế và Thể Công – Viettel?",
+    "max_hops": 2,
+    "top_k": 8,
+    "evidence_policy": "source_supported",
+    "year": null
+  },
+  "response": {
+    "schema_version": "1.0",
+    "request_id": "mock-answered",
+    "status": "answered",
+    "answer": "Trong phạm vi dữ liệu đã đối chiếu, Vũ Văn Quyết từng thi đấu cho Huế (2020–2022) và Thể Công – Viettel (2023–2026).",
+    "entities": [
+      { "mention": "CLB Huế", "status": "resolved", "id": "CLB00055", "entity_type": "Club", "candidates": [] },
+      { "mention": "Thể Công – Viettel", "status": "resolved", "id": "CLB00122", "entity_type": "Club", "candidates": [] }
+    ],
+    "nodes": [
+      { "id": "CLB00055", "dataset": "vn_football_clean_20261109", "name": "Huế", "entity_type": "Club", "labels": ["VNFootballClean", "Club"] },
+      { "id": "P00451", "dataset": "vn_football_clean_20261109", "name": "Vũ Văn Quyết", "entity_type": "Person", "labels": ["VNFootballClean", "Person", "Player"] },
+      { "id": "CLB00122", "dataset": "vn_football_clean_20261109", "name": "Viettel", "entity_type": "Club", "labels": ["VNFootballClean", "Club"] }
+    ],
+    "edges": [
+      {
+        "id": "E003545", "dataset": "vn_football_clean_20261109",
+        "source": "P00451", "target": "CLB00055", "relation": "PLAYED_FOR",
+        "directed": true, "evidence_status": "infobox_source_supported",
+        "start_year": 2020, "end_year": 2022, "source_ids": ["source-1"]
+      },
+      {
+        "id": "E003546", "dataset": "vn_football_clean_20261109",
+        "source": "P00451", "target": "CLB00122", "relation": "PLAYED_FOR",
+        "directed": true, "evidence_status": "infobox_source_supported",
+        "start_year": 2023, "end_year": 2026, "source_ids": ["source-2"]
+      }
+    ],
+    "paths": [
+      {
+        "id": "path-1",
+        "hops": 2,
+        "node_ids": ["CLB00055", "P00451", "CLB00122"],
+        "steps": [
+          { "edge_id": "E003545", "traversal": "reverse" },
+          { "edge_id": "E003546", "traversal": "forward" }
+        ],
+        "source_ids": ["source-1", "source-2"]
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1", "document_id": "vi-19709686-75624361",
+        "chunk_id": "vi-19709686-75624361-infobox-clubs1", "title": "Vũ Văn Quyết",
+        "language": "vi", "revision_id": "75624361", "section": "Infobox", "kind": "infobox",
+        "text": "| years1 = 2020–2022\n| clubs1 = [[Câu lạc bộ bóng đá Huế|Huế]]",
+        "url": "https://vi.wikipedia.org/w/index.php?oldid=75624361"
+      },
+      {
+        "id": "source-2", "document_id": "vi-19709686-75624361",
+        "chunk_id": "vi-19709686-75624361-infobox-clubs2", "title": "Vũ Văn Quyết",
+        "language": "vi", "revision_id": "75624361", "section": "Infobox", "kind": "infobox",
+        "text": "| years2 = 2023–2026\n| clubs2 = [[Câu lạc bộ bóng đá Thể Công – Viettel|Thể Công – Viettel]]",
+        "url": "https://vi.wikipedia.org/w/index.php?oldid=75624361"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim-1",
+        "text": "Vũ Văn Quyết từng thi đấu cho Huế (2020–2022) và Thể Công – Viettel (2023–2026).",
+        "source_ids": ["source-1", "source-2"],
+        "path_ids": ["path-1"],
+        "edge_ids": ["E003545", "E003546"]
+      }
+    ],
+    "scope": {
+      "dataset": "vn_football_clean_20261109", "corpus_id": "vnfootball_rag_pilot_mock",
+      "evidence_policy": "source_supported", "max_hops": 2, "top_k": 8,
+      "year": null, "completeness": "unknown", "truncated": false
+    },
+    "warnings": [],
+    "timings": { "total_ms": 0, "resolve_ms": null, "retrieve_ms": null, "generate_ms": null }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "dataset": "vn_football_clean_20261109",
+  "corpus_id": "vnfootball_rag_v1",
+  "corpus_manifest_sha256": "10fc08e061f51e9b07bd8626c85a12e568c19edaa9c3bf356e4d297085fb15b4",
+  "baseline_sha256": {
+    "vn_football_nodes_clean.csv": "29da203a0057ade68954b07bde6a1e902a6db00796f6f643d122e6ee7fcbc773",
+    "vn_football_edges_clean.csv": "9e92bac37227edda4575233836af95b61f0d8ca77cb2dd02f789e9e9501f57b5"
+  },
+  "case_manifest_sha256": "7b0a23d6fab0412066ca85563168f2e343fecd2fd8c534405bfd90bee3a9e065",
+  "model": "qwen2.5:7b",
+  "weights_sha256": "a0fc885ff014d73c02dcc4ad093f110c6dd4e0e308f84efe1accf078d364a87a",
+  "generation": {
+    "temperature": 0,
+    "max_tokens": 500,
+    "seed": 42
+  },
+  "response_format": "json_schema",
+  "prompt_version": "phase3-extraction-vi-v2",
+  "prompt_sha256": "1f8102585aa21f6c5349779988a2229d3bf979fb8cac2190b926ab303d323b5d",
+  "counts": {
+    "chunks": 18,
+    "valid_model_json": 18,
+    "entity_predictions": 38,
+    "entities_by_status": {
+      "linked": 31,
+      "unresolved": 7
+    },
+    "relation_candidates": 19,
+    "candidates_without_structural_issues": 14,
+    "issues": {
+      "object_unresolved_or_missing": 4,
+      "passage_semantics_need_review": 3,
+      "quote_not_grounded": 3,
+      "subject_unresolved_or_missing": 3,
+      "years_disagree_with_infobox": 1
+    },
+    "approved_relations": 0
+  },
+  "development_metrics": {
+    "entities": {
+      "correct": 36,
+      "predicted": 38,
+      "gold": 36,
+      "precision": 0.9474,
+      "recall": 1.0,
+      "f1": 0.973
+    },
+    "linking": {
+      "gold_linkable_mentions": 35,
+      "mention_detected": 35,
+      "id_correct": 31
+    },
+    "relations": {
+      "correct": 13,
+      "predicted": 18,
+      "gold": 15,
+      "precision": 0.7222,
+      "recall": 0.8667,
+      "f1": 0.7879
+    },
+    "relations_after_screening": {
+      "correct": 13,
+      "predicted": 14,
+      "gold": 15,
+      "precision": 0.9286,
+      "recall": 0.8667,
+      "f1": 0.8966
+    },
+    "model_infobox": {
+      "correct": 13,
+      "predicted": 16,
+      "gold": 15,
+      "precision": 0.8125,
+      "recall": 0.8667,
+      "f1": 0.8387
+    },
+    "rule_infobox": {
+      "correct": 14,
+      "predicted": 16,
+      "gold": 15,
+      "precision": 0.875,
+      "recall": 0.9333,
+      "f1": 0.9032
+    }
+  },
+  "files_sha256": {
+    "model_outputs.jsonl": "d30fdd6fab9420a5308d7d5ee115a598e8de4fba95979a1bfa091b0c105ab967",
+    "entities.jsonl": "ff7eaffd919865b57f1e2a10124237db3f4960f8d235f890b3359854f1579421",
+    "relation_candidates.jsonl": "d9924daef2d27b05ffdee3e1ac9c5703dcae90bdb6f64642e87f7d8d186bd919"
+  }
+}

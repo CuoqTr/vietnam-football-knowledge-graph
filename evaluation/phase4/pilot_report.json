@@ -1,0 +1,103 @@
+{
+  "index": {
+    "documents": 1,
+    "chunks": 6,
+    "verified_claims": 2,
+    "baseline_nodes": 1130,
+    "baseline_edges": 13380,
+    "indexes": {
+      "rag_chunk_v1_text": "ONLINE",
+      "rag_chunk_v1_vector": "ONLINE"
+    },
+    "corpus_id": "vnfootball_rag_v1_pilot",
+    "manifest_sha256": "41364e62cacf4291c86389bb0ab0375e33433a930f58ed25c364f1b9037227f1",
+    "duration_ms": 9292.3
+  },
+  "retrieval": {
+    "vector_top_2": [
+      "vi-19709686-75624361-e5-320-50-v1-00001",
+      "vi-19709686-75624361-e5-320-50-v1-00002"
+    ],
+    "both_sources_in_fulltext": true
+  },
+  "http": {
+    "health": {
+      "status": "ok",
+      "dataset": "vn_football_clean_20261109",
+      "nodes": 1130,
+      "relationships": 13380,
+      "model": "qwen2.5:7b"
+    },
+    "scenarios": {
+      "two_hop": {
+        "http": 200,
+        "status": "answered",
+        "timings": {
+          "total_ms": 6501.604,
+          "resolve_ms": 0.28,
+          "retrieve_ms": 5598.12,
+          "generate_ms": 902.523
+        }
+      },
+      "reverse_clubs": {
+        "http": 200,
+        "status": "answered",
+        "timings": {
+          "total_ms": 889.178,
+          "resolve_ms": 0.061,
+          "retrieve_ms": 72.564,
+          "generate_ms": 816.366
+        }
+      },
+      "nonoverlapping_year": {
+        "http": 200,
+        "status": "insufficient_evidence",
+        "timings": {
+          "total_ms": 3203.671,
+          "resolve_ms": 0.044,
+          "retrieve_ms": 3203.551,
+          "generate_ms": null
+        }
+      },
+      "unresolved_club": {
+        "http": 200,
+        "status": "needs_clarification",
+        "timings": {
+          "total_ms": 0.08,
+          "resolve_ms": 0.043,
+          "retrieve_ms": null,
+          "generate_ms": null
+        }
+      },
+      "max_one_hop": {
+        "http": 200,
+        "status": "insufficient_evidence",
+        "timings": {
+          "total_ms": 0.102,
+          "resolve_ms": 0.041,
+          "retrieve_ms": null,
+          "generate_ms": null
+        }
+      },
+      "invalid_hops": {
+        "http": 422,
+        "status": "invalid_request",
+        "timings": null
+      },
+      "legacy_route": {
+        "http": 200,
+        "status": "players_for_both_clubs"
+      }
+    }
+  },
+  "safety_checks": {
+    "missing_support": "no path",
+    "pending_claim": "no path",
+    "after_rollback": "one path",
+    "idempotent_import": true,
+    "neo4j_unavailable_http": 503,
+    "neo4j_restarted_with_script": true,
+    "qwen_unavailable_grounded_fallback": true
+  },
+  "unit_and_regression_tests": 51
+}

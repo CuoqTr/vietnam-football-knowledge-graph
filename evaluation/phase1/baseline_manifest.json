@@ -1,0 +1,24 @@
+{
+  "dataset": "vn_football_clean_20261109",
+  "neo4j_label": "VNFootballClean",
+  "csv_sha256": {
+    "vn_football_nodes_clean.csv": "29da203a0057ade68954b07bde6a1e902a6db00796f6f643d122e6ee7fcbc773",
+    "vn_football_edges_clean.csv": "9e92bac37227edda4575233836af95b61f0d8ca77cb2dd02f789e9e9501f57b5"
+  },
+  "counts": {
+    "nodes": 1130,
+    "edges": 13380,
+    "relation_types": 15,
+    "duplicate_node_ids": 0,
+    "duplicate_edge_ids": 0,
+    "edges_with_missing_endpoints": 0
+  },
+  "local_source_inventory": {
+    "key": ["language", "revision_id"],
+    "nonempty_wikitext_snapshots": 5875,
+    "infobox_source_supported_edges": 2319,
+    "infobox_edges_with_exact_local_revision": 2319,
+    "unique_revisions_referenced_by_infobox_edges": 555,
+    "referenced_revisions_available_locally": 555
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "mock": true,
+  "request": { "question": "Nguyễn Quang Hải từng thi đấu cho CLB nào?" },
+  "response": {
+    "schema_version": "1.0",
+    "request_id": "mock-needs-clarification",
+    "status": "needs_clarification",
+    "answer": "Bạn muốn hỏi về Nguyễn Quang Hải sinh năm 1997 hay Nguyễn Quang Hải sinh năm 1985?",
+    "entities": [
+      {
+        "mention": "Nguyễn Quang Hải", "status": "ambiguous", "id": null, "entity_type": "Person",
+        "candidates": [
+          { "id": "P00221", "name": "Nguyễn Quang Hải", "entity_type": "Person", "context": "Sinh năm 1997" },
+          { "id": "PHLV00045", "name": "Nguyễn Quang Hải", "entity_type": "Person", "context": "Sinh năm 1985" }
+        ]
+      }
+    ],
+    "nodes": [],
+    "edges": [],
+    "paths": [],
+    "sources": [],
+    "claims": [],
+    "scope": {
+      "dataset": "vn_football_clean_20261109", "corpus_id": "vnfootball_rag_pilot_mock",
+      "evidence_policy": "source_supported", "max_hops": 3, "top_k": 8,
+      "year": null, "completeness": "unknown", "truncated": false
+    },
+    "warnings": [],
+    "timings": { "total_ms": 0, "resolve_ms": null, "retrieve_ms": null, "generate_ms": null }
+  }
+}

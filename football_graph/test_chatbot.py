@@ -26,6 +26,12 @@ class ChatbotPlannerTests(unittest.TestCase):
         )
         self.assertEqual(plan["intent"], "played_for")
 
+    def test_planner_accepts_a_clarification_without_entities(self):
+        self.assertEqual(
+            OpenAICompatibleClient._parse_plan('{"intent":"clarify","entity":null,"second_entity":null}'),
+            {"intent": "clarify", "entity": None, "second_entity": None},
+        )
+
     def test_planner_rejects_arbitrary_or_incomplete_intents(self):
         with self.assertRaises(LLMError):
             OpenAICompatibleClient._parse_plan(

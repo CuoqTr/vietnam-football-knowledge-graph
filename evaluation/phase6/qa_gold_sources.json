@@ -1,0 +1,257 @@
+{
+  "E000022": {
+    "source": "PHLV00002",
+    "target": "CLB00046",
+    "predicate": "HEAD_COACH_OF",
+    "start_time": "2008",
+    "end_time": "2009",
+    "id": "vi-62465-74742702-e5-320-50-v1-00019",
+    "document_id": "vi-62465-74742702",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=74742702",
+    "revision_id": "74742702",
+    "fields": [
+      "manageryears10",
+      "managerclubs10"
+    ]
+  },
+  "E000238": {
+    "source": "PHLV00003",
+    "target": "CLB00038",
+    "predicate": "HEAD_COACH_OF",
+    "start_time": "2016",
+    "end_time": "2021",
+    "id": "vi-3350925-75394755-e5-320-50-v1-00006",
+    "document_id": "vi-3350925-75394755",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75394755",
+    "revision_id": "75394755",
+    "fields": [
+      "manageryears2",
+      "managerclubs2"
+    ]
+  },
+  "E000239": {
+    "source": "PHLV00003",
+    "target": "CLB00046",
+    "predicate": "HEAD_COACH_OF",
+    "start_time": "2022",
+    "end_time": "2026",
+    "id": "vi-3350925-75394755-e5-320-50-v1-00007",
+    "document_id": "vi-3350925-75394755",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75394755",
+    "revision_id": "75394755",
+    "fields": [
+      "manageryears3",
+      "managerclubs3"
+    ]
+  },
+  "E002132": {
+    "source": "P00256",
+    "target": "DTQG00001",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2015",
+    "end_time": "2016",
+    "id": "vi-17018672-74297505-e5-320-50-v1-00002",
+    "document_id": "vi-17018672-74297505",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=74297505",
+    "revision_id": "74297505",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ]
+  },
+  "E002268": {
+    "source": "P00276",
+    "target": "CLB00122",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2008",
+    "end_time": "2010",
+    "id": "vi-913135-75529817-e5-320-50-v1-00001",
+    "document_id": "vi-913135-75529817",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75529817",
+    "revision_id": "75529817",
+    "fields": [
+      "years1",
+      "clubs1"
+    ]
+  },
+  "E002269": {
+    "source": "P00276",
+    "target": "CLB00038",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2010",
+    "end_time": "",
+    "id": "vi-913135-75529817-e5-320-50-v1-00002",
+    "document_id": "vi-913135-75529817",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75529817",
+    "revision_id": "75529817",
+    "fields": [
+      "years2",
+      "clubs2"
+    ]
+  },
+  "E002270": {
+    "source": "P00276",
+    "target": "DTQG00001",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2009",
+    "end_time": "2010",
+    "id": "vi-913135-75529817-e5-320-50-v1-00003",
+    "document_id": "vi-913135-75529817",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75529817",
+    "revision_id": "75529817",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ]
+  },
+  "E002271": {
+    "source": "P00276",
+    "target": "DTQG00002",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2011",
+    "end_time": "2018",
+    "id": "vi-913135-75529817-e5-320-50-v1-00004",
+    "document_id": "vi-913135-75529817",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75529817",
+    "revision_id": "75529817",
+    "fields": [
+      "nationalyears2",
+      "nationalteam2"
+    ]
+  },
+  "E002294": {
+    "source": "P00279",
+    "target": "DTQG00002",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2015",
+    "end_time": "2019",
+    "id": "vi-3228537-75598020-e5-320-50-v1-00006",
+    "document_id": "vi-3228537-75598020",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75598020",
+    "revision_id": "75598020",
+    "fields": [
+      "nationalyears3",
+      "nationalteam3"
+    ]
+  },
+  "E002995": {
+    "source": "P00368",
+    "target": "CLB00132",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2013",
+    "end_time": "2014",
+    "id": "vi-1699784-72162561-e5-320-50-v1-00002",
+    "document_id": "vi-1699784-72162561",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=72162561",
+    "revision_id": "72162561",
+    "fields": [
+      "years2",
+      "clubs2"
+    ]
+  },
+  "E003007": {
+    "source": "P00368",
+    "target": "DTQG00002",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2011",
+    "end_time": "2013",
+    "id": "vi-1699784-72162561-e5-320-50-v1-00009",
+    "document_id": "vi-1699784-72162561",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=72162561",
+    "revision_id": "72162561",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ]
+  },
+  "E003253": {
+    "source": "P00413",
+    "target": "CLB00046",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2021",
+    "end_time": "2023",
+    "id": "vi-19799673-71567088-e5-320-50-v1-00001",
+    "document_id": "vi-19799673-71567088",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=71567088",
+    "revision_id": "71567088",
+    "fields": [
+      "years2",
+      "clubs2"
+    ]
+  },
+  "E003255": {
+    "source": "P00413",
+    "target": "DTQG00001",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2010",
+    "end_time": "2010",
+    "id": "vi-19799673-71567088-e5-320-50-v1-00003",
+    "document_id": "vi-19799673-71567088",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=71567088",
+    "revision_id": "71567088",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ]
+  },
+  "E003545": {
+    "source": "P00451",
+    "target": "CLB00055",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2020",
+    "end_time": "2022",
+    "id": "vi-19709686-75624361-e5-320-50-v1-00001",
+    "document_id": "vi-19709686-75624361",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75624361",
+    "revision_id": "75624361",
+    "fields": [
+      "years1",
+      "clubs1"
+    ]
+  },
+  "E003546": {
+    "source": "P00451",
+    "target": "CLB00122",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2023",
+    "end_time": "2026",
+    "id": "vi-19709686-75624361-e5-320-50-v1-00002",
+    "document_id": "vi-19709686-75624361",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75624361",
+    "revision_id": "75624361",
+    "fields": [
+      "years2",
+      "clubs2"
+    ]
+  },
+  "E003550": {
+    "source": "P00451",
+    "target": "CLB00056",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2026",
+    "end_time": "",
+    "id": "vi-19709686-75624361-e5-320-50-v1-00004",
+    "document_id": "vi-19709686-75624361",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75624361",
+    "revision_id": "75624361",
+    "fields": [
+      "years4",
+      "clubs4"
+    ]
+  },
+  "E003613": {
+    "source": "P00460",
+    "target": "CLB00132",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2009",
+    "end_time": "2011",
+    "id": "vi-357894-72713381-e5-320-50-v1-00012",
+    "document_id": "vi-357894-72713381",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=72713381",
+    "revision_id": "72713381",
+    "fields": [
+      "years13",
+      "clubs13"
+    ]
+  }
+}

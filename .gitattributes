@@ -5,6 +5,8 @@
 # Preserve existing data bytes and recorded checksums.
 *.csv -text
 *.json -text
+*.jsonl -text
+prompts/*.txt -text
 *.graphml -text
 *.png binary
 *.pdf binary

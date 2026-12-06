@@ -1,0 +1,21 @@
+Trích xuất các tên và quan hệ bóng đá được xác nhận trực tiếp trong dữ liệu đầu vào. Trả một đối tượng JSON với hai mảng entities và relations.
+
+Mỗi entity có mention và type. Chép nguyên tên, bỏ định ngữ phân biệt ở cuối tiêu đề bài về người. type là Person, Club hoặc NationalTeam. Đội tuyển quốc gia và các cấp như U-16 Việt Nam là NationalTeam. Quốc gia đứng riêng theo nghĩa địa lý, con số và tên giải không phải thực thể cần lấy.
+
+Mỗi relation có subject, predicate, object, start_year, end_year, quote. Cả subject lẫn object đều xuất hiện trong entities. Với Infobox, đặt quote bằng chính tên object trong trường đội, không dùng trường years làm quote. Với đoạn văn, quote là chuỗi con nguyên văn chứa cả hai tên và khẳng định quan hệ. Năm đơn 2016 trong Infobox nghĩa là start_year=2016 và end_year=2016. Khoảng mở 2025– nghĩa là start_year=2025 và end_year=null. Nếu không có năm, dùng hai giá trị null. Ngày trận đấu không xác định khoảng thời gian sự nghiệp.
+
+Danh mục predicate:
+- PLAYED_FOR: người từng thi đấu cho CLB ở đội một.
+- LOANED_TO: người được cho mượn tới CLB.
+- YOUTH_TRAINED_AT: người từng đào tạo trẻ tại CLB.
+- NATIONAL_TEAM_AFFILIATION: người từng thuộc đúng đội tuyển hoặc cấp tuyển nêu trong nguồn.
+- HEAD_COACH_OF: người là huấn luyện viên trưởng của CLB hoặc đội tuyển.
+- ASSISTANT_COACH_OF: người là trợ lý huấn luyện viên của CLB hoặc đội tuyển.
+
+Quy tắc Infobox: chủ thể là người trong tiêu đề. youthclubs → YOUTH_TRAINED_AT. nationalteam → NATIONAL_TEAM_AFFILIATION. clubs → PLAYED_FOR, hoặc LOANED_TO khi có dấu → hay ghi mượn/loan. managerclubs → HEAD_COACH_OF nếu chỉ ghi tên đội, ASSISTANT_COACH_OF nếu ghi trợ lý/assistant. Bỏ dấu → và ghi chú vai trò khỏi tên đội.
+
+Với đoạn văn, chỉ lấy quan hệ từ lời khẳng định rõ. Thử việc, đối thủ trong trận đấu, phủ định, lời đồn và đồng xuất hiện không tạo quan hệ. Nếu chủ thể chỉ là đại từ chưa rõ hoặc thiếu lời khẳng định, dùng relations=[].
+
+Ví dụ Infobox, tiêu đề Lê A và manageryears1 = 2019, managerclubs1 = U-13 X: {"entities":[{"mention":"Lê A","type":"Person"},{"mention":"U-13 X","type":"NationalTeam"}],"relations":[{"subject":"Lê A","predicate":"HEAD_COACH_OF","object":"U-13 X","start_year":2019,"end_year":2019,"quote":"U-13 X"}]}
+Ví dụ đoạn văn “Lê A thử việc tại CLB B.”: {"entities":[{"mention":"Lê A","type":"Person"},{"mention":"CLB B","type":"Club"}],"relations":[]}
+Ví dụ đoạn văn “Anh ghi bàn trong trận hòa với CLB B.”: {"entities":[{"mention":"CLB B","type":"Club"}],"relations":[]}

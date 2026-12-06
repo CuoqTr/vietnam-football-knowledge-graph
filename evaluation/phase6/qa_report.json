@@ -1,0 +1,319 @@
+{
+  "run_id": "qa-test-20261206",
+  "timestamp_utc": "2026-12-06T07:21:28.258586+00:00",
+  "commit": null,
+  "source_sha256": {
+    "slm_graphrag/evaluate.py": "e1eccd27287ffadcba9cdc53015b23f8cd0c0ec7058bb2c3cfbaeffcbc517de8",
+    "slm_graphrag/retrieval/neo4j_store.py": "3ae655a54ede1f4a372845c710e6c15d4776a73e6cb0f03d46ccc379bf66f3ae",
+    "football_graph/chatbot/app.py": "ff9af66790ec3a8ecc6f8cbba371edb3966e2d1bf85cb989646088c550068995",
+    "football_graph/chatbot/temporal.py": "bd24e617e6f7f1654088f2e80b5b0c746481fc1b6255d245a12b4c648aa07dd5",
+    "football_graph/chatbot/evidence.py": "eeaf49954ccc4f2e90fc751cdc5c2d886d0fc9aee683a7f6a62197593fdfac39",
+    "football_graph/chatbot/evidence_neo4j.py": "b272d11d876fe4a0446b6634745894fb03bdad3a718ffcb3fa7b2a9bb2e807bf",
+    "football_graph/chatbot/graph.py": "ee698605389fdce9e2e1899b966e9b64499a14adca83b91bade2d062efe99d62",
+    "contracts/qa_v1.schema.json": "e59f4d22a37f7fb87f20e9eaa8e83aac70f19f13764be9fa4dcee72a166942ca"
+  },
+  "baseline_sha256": {
+    "vn_football_nodes_clean.csv": "29da203a0057ade68954b07bde6a1e902a6db00796f6f643d122e6ee7fcbc773",
+    "vn_football_edges_clean.csv": "9e92bac37227edda4575233836af95b61f0d8ca77cb2dd02f789e9e9501f57b5"
+  },
+  "corpus_manifest_sha256": "b92a7c1253b55fa703c2db70df8d91f518838aadff49ba076809ac841f9b62c4",
+  "case_manifest_sha256": "4b2f9d7dcb575b1a2ea765878ded0809c002b51523eb2bb5cc8c5270eba366a7",
+  "protocol_sha256": "d639674cd41d8d25a03e6b211bf7d6f9f2d67b30cbbb2cf02bc4f54d2f383f26",
+  "neo4j": {
+    "documents": 5,
+    "chunks": 47,
+    "verified_claims": 9,
+    "baseline_nodes": 1130,
+    "baseline_edges": 13380,
+    "indexes": {
+      "rag_chunk_v1_text": "ONLINE",
+      "rag_chunk_v1_vector": "ONLINE"
+    },
+    "corpus_id": "vnfootball_rag_v1_phase5"
+  },
+  "versions": {
+    "neo4j": "6.4.1",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "pydantic": "2.14.4",
+    "fastapi": "0.165.1"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.0",
+  "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "model": "qwen2.5:7b",
+  "weights_sha256": "a0fc885ff014d73c02dcc4ad093f110c6dd4e0e308f84efe1accf078d364a87a",
+  "embedding_sha256": "2523551878658b305550d8759443822dbfda9ed9c8012ef2c354ba2c5b9de503",
+  "prompt_sha256": "afde7cc78952c6328439f1ed90ca188f95660d99cf649970a89377c11aadc31d",
+  "generator": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 480
+  },
+  "retrieval": {
+    "k": 6,
+    "context_budget_bytes_for_chunks": 4600
+  },
+  "coverage_gaps": [
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q10",
+    "Q13",
+    "Q14",
+    "Q15"
+  ],
+  "dev": {
+    "deployed_api": {
+      "correct": 4,
+      "n": 4,
+      "answerable_correct": 3,
+      "answerable_n": 3,
+      "refusals_correct": 1,
+      "refusals_n": 1,
+      "false_refusals": 0,
+      "groups": {
+        "1-hop": {
+          "correct": 1,
+          "n": 1
+        },
+        "2-hop": {
+          "correct": 1,
+          "n": 1
+        },
+        "3-hop": {
+          "correct": 1,
+          "n": 1
+        },
+        "thiếu hoặc mơ hồ": {
+          "correct": 1,
+          "n": 1
+        }
+      },
+      "source_recall_at_6": 1.0,
+      "claims": 3,
+      "cited_claims": 3,
+      "supported_claims": 3,
+      "errors": 0,
+      "latency_ms": {
+        "median": 19106.48,
+        "p95": 25310.55
+      },
+      "retrieval_ms": {
+        "median": 5596.58,
+        "p95": 7601.89
+      },
+      "generation_ms": {
+        "median": 16149.03,
+        "p95": 17578.81
+      },
+      "prompt_tokens": {},
+      "context_bytes": {}
+    }
+  },
+  "test": {
+    "deployed_api": {
+      "correct": 22,
+      "n": 24,
+      "answerable_correct": 6,
+      "answerable_n": 6,
+      "refusals_correct": 16,
+      "refusals_n": 18,
+      "false_refusals": 0,
+      "groups": {
+        "1-hop": {
+          "correct": 6,
+          "n": 7
+        },
+        "2-hop": {
+          "correct": 5,
+          "n": 5
+        },
+        "3-hop": {
+          "correct": 4,
+          "n": 5
+        },
+        "thiếu hoặc mơ hồ": {
+          "correct": 7,
+          "n": 7
+        }
+      },
+      "source_recall_at_6": 1.0,
+      "claims": 6,
+      "cited_claims": 6,
+      "supported_claims": 6,
+      "errors": 0,
+      "latency_ms": {
+        "median": 629.92,
+        "p95": 5947.22
+      },
+      "retrieval_ms": {
+        "median": 912.47,
+        "p95": 3051.47
+      },
+      "generation_ms": {
+        "median": 3437.25,
+        "p95": 29397.63
+      },
+      "prompt_tokens": {},
+      "context_bytes": {}
+    },
+    "graph_rag": {
+      "correct": 19,
+      "n": 24,
+      "answerable_correct": 4,
+      "answerable_n": 6,
+      "refusals_correct": 15,
+      "refusals_n": 18,
+      "false_refusals": 2,
+      "groups": {
+        "1-hop": {
+          "correct": 5,
+          "n": 7
+        },
+        "2-hop": {
+          "correct": 5,
+          "n": 5
+        },
+        "3-hop": {
+          "correct": 5,
+          "n": 5
+        },
+        "thiếu hoặc mơ hồ": {
+          "correct": 4,
+          "n": 7
+        }
+      },
+      "source_recall_at_6": 1.0,
+      "claims": 6,
+      "cited_claims": 6,
+      "supported_claims": 6,
+      "errors": 0,
+      "latency_ms": {
+        "median": 2618.53,
+        "p95": 19177.9
+      },
+      "retrieval_ms": {
+        "median": 503.51,
+        "p95": 2632.44
+      },
+      "generation_ms": {
+        "median": 1726.13,
+        "p95": 18629.99
+      },
+      "prompt_tokens": {
+        "median": 319.0,
+        "p95": 565
+      },
+      "context_bytes": {
+        "median": 135.0,
+        "p95": 773
+      }
+    },
+    "slm": {
+      "correct": 13,
+      "n": 24,
+      "answerable_correct": 0,
+      "answerable_n": 6,
+      "refusals_correct": 13,
+      "refusals_n": 18,
+      "false_refusals": 6,
+      "groups": {
+        "1-hop": {
+          "correct": 2,
+          "n": 7
+        },
+        "2-hop": {
+          "correct": 3,
+          "n": 5
+        },
+        "3-hop": {
+          "correct": 5,
+          "n": 5
+        },
+        "thiếu hoặc mơ hồ": {
+          "correct": 3,
+          "n": 7
+        }
+      },
+      "source_recall_at_6": 0.0,
+      "claims": 2,
+      "cited_claims": 2,
+      "supported_claims": 0,
+      "errors": 0,
+      "latency_ms": {
+        "median": 2104.57,
+        "p95": 10804.22
+      },
+      "retrieval_ms": {
+        "median": 0.0,
+        "p95": 0
+      },
+      "generation_ms": {
+        "median": 2104.57,
+        "p95": 10804.22
+      },
+      "prompt_tokens": {
+        "median": 285.5,
+        "p95": 294
+      },
+      "context_bytes": {
+        "median": 0.0,
+        "p95": 0
+      }
+    },
+    "text_rag": {
+      "correct": 13,
+      "n": 24,
+      "answerable_correct": 0,
+      "answerable_n": 6,
+      "refusals_correct": 13,
+      "refusals_n": 18,
+      "false_refusals": 3,
+      "groups": {
+        "1-hop": {
+          "correct": 2,
+          "n": 7
+        },
+        "2-hop": {
+          "correct": 3,
+          "n": 5
+        },
+        "3-hop": {
+          "correct": 5,
+          "n": 5
+        },
+        "thiếu hoặc mơ hồ": {
+          "correct": 3,
+          "n": 7
+        }
+      },
+      "source_recall_at_6": 0.6667,
+      "claims": 8,
+      "cited_claims": 7,
+      "supported_claims": 1,
+      "errors": 0,
+      "latency_ms": {
+        "median": 3928.31,
+        "p95": 26240.9
+      },
+      "retrieval_ms": {
+        "median": 164.22,
+        "p95": 570.09
+      },
+      "generation_ms": {
+        "median": 3719.89,
+        "p95": 25945.67
+      },
+      "prompt_tokens": {
+        "median": 1402.5,
+        "p95": 1562
+      },
+      "context_bytes": {
+        "median": 3971.5,
+        "p95": 4547
+      }
+    }
+  },
+  "result_sha256": "dfc682a8ca5b67b6b4ce8b1e6dfe71c4f4314a69eb5f89332afc06b9ae8c38c8"
+}

@@ -20,7 +20,7 @@
     * { box-sizing: border-box; }
     html, body { width: 100%; height: 100%; overflow: hidden; }
     body { margin: 0; }
-    button, textarea { font: inherit; }
+    button, textarea, select { font: inherit; }
     .app { display: grid; grid-template-columns: 280px minmax(0, 1fr); width: 100%; height: 100vh; height: 100dvh; overflow: hidden; }
     aside { min-height: 0; overflow-y: auto; padding: 24px 18px; border-right: 1px solid var(--line); background: #131722; }
     .brand { display: flex; gap: 12px; align-items: center; margin: 3px 4px 28px; }
@@ -32,6 +32,7 @@
     .new-chat:hover, .suggestion:hover { border-color: #68768b; background: #1b2130; }
     .section-label { margin: 28px 4px 10px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .12em; }
     .suggestion { padding: 10px 11px; margin: 4px 0; font-size: 13px; line-height: 1.4; }
+    .pilot-suggestion { width: auto; }
     .sidebar-note { margin: 28px 4px; color: var(--muted); font-size: 12px; line-height: 1.6; }
     main { display: flex; flex-direction: column; min-width: 0; min-height: 0; height: 100%; overflow: hidden; }
     header { flex: 0 0 64px; height: 64px; padding: 0 30px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
@@ -60,11 +61,16 @@
     .facts { margin: 10px 0 0 42px; display: grid; gap: 6px; }
     .fact { padding: 8px 10px; color: var(--muted); }
     .fact strong { color: #e5eaf2; font-weight: 600; }
+    .fact summary { cursor: pointer; }
+    .fact pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .fact a { color: var(--accent); }
     .composer-wrap { flex: 0 0 auto; padding: 16px 24px 24px; background: linear-gradient(transparent, #10131b 18%); }
     form { width: min(790px, 100%); margin: 0 auto; padding: 10px; border: 1px solid #394154; border-radius: 15px; background: #191e2a; box-shadow: 0 14px 44px #0004; }
     textarea { display: block; width: 100%; min-height: 44px; max-height: 150px; resize: vertical; padding: 6px 8px; border: 0; outline: 0; color: #eef1f8; background: transparent; line-height: 1.5; }
     textarea::placeholder { color: #828da0; }
     .composer-bottom { display: flex; align-items: center; justify-content: space-between; padding: 4px 2px 0 8px; color: var(--muted); font-size: 11px; }
+    .mode { display: flex; gap: 8px; align-items: center; }
+    .mode select { border: 1px solid var(--line); border-radius: 7px; padding: 5px 7px; background: var(--panel); color: #e7ebf3; }
     .send { border: 0; border-radius: 9px; padding: 8px 14px; color: #11221e; background: var(--accent); font-weight: 700; cursor: pointer; }
     .send:disabled { opacity: .5; cursor: wait; }
     .footnote { width: min(790px, 100%); margin: 8px auto 0; text-align: center; color: #7e899b; font-size: 10px; }
@@ -106,6 +112,9 @@
           <div class="brand-mark">V</div>
           <h1>Explore Vietnam football</h1>
           <p>Ask about players, coaches, clubs, national teams, careers, and connections in the Neo4j graph.</p>
+          <button class="suggestion pilot-suggestion" id="pilot-suggestion" type="button">Thử câu hỏi 2-hop có dẫn chứng</button>
+          <button class="suggestion pilot-suggestion" type="button" data-question="Chu Đình Nghiêm dẫn dắt Hà Nội từ năm nào đến năm nào?">Thử câu hỏi về nhiệm kỳ HLV</button>
+          <button class="suggestion pilot-suggestion" type="button" data-question="Những cầu thủ nào từng thuộc cùng một cấp đội tuyển với một cầu thủ từng thi đấu cho Hải Phòng?">Thử câu hỏi 3-hop</button>
         </div>
         <div class="messages" id="messages"></div>
       </section>
@@ -113,7 +122,12 @@
         <form id="chat-form">
           <textarea id="question" rows="1" maxlength="1000" placeholder="Ask a question about Vietnamese football…" aria-label="Your question"></textarea>
           <div class="composer-bottom">
-            <span>Text-only · grounded in Neo4j graph evidence</span>
+            <label class="mode">Chế độ
+              <select id="chat-mode">
+                <option value="neo4j">Tự động</option>
+                <option value="evidence">Chỉ dẫn chứng (1–3 hop)</option>
+              </select>
+            </label>
             <button class="send" id="send" type="submit">Ask&nbsp; ↑</button>
           </div>
         </form>
@@ -128,7 +142,16 @@
     const conversation = document.querySelector(".conversation");
     const welcome = document.getElementById("welcome");
     const send = document.getElementById("send");
+    const mode = document.getElementById("chat-mode");
+    const pilotQuestion = "Cầu thủ nào từng thi đấu cho cả CLB Huế và Thể Công – Viettel?";
     const history = [];
+
+    function yearSpan(start, end) {
+      if (start && end) return start === end ? String(start) : `${start}–${end}`;
+      if (start) return `bắt đầu năm ${start}, chưa rõ năm kết thúc`;
+      if (end) return `kết thúc năm ${end}, chưa rõ năm bắt đầu`;
+      return "chưa xác định thời gian";
+    }
 
     function addMessage(role, text, response, originalQuestion) {
       welcome.hidden = true;
@@ -175,13 +198,19 @@
             const target = document.createElement("strong");
             target.textContent = item.target?.name || "Unknown";
             fact.append(source, document.createTextNode(` — ${item.relation} → `), target);
+            if (item.relationship) {
+              fact.append(document.createTextNode(` · ${yearSpan(item.relationship.start_time, item.relationship.end_time)}`));
+            }
             if (item.relationship?.evidence_status) {
               fact.append(document.createTextNode(` · ${item.relationship.evidence_status}`));
             }
           } else if (item.kind === "shared_club") {
             fact.textContent = `${item.first?.name} and ${item.second?.name} · ${item.club?.name}`;
           } else if (item.kind === "path") {
-            fact.textContent = (item.nodes || []).map((node) => node.name).join(" → ");
+            const names = item.nodes.map((node) => node.name);
+            fact.textContent = response.intent === "players_for_both_clubs"
+              ? `${names[0]} ← ${names[1]} → ${names[2]}`
+              : names.join(" → ");
           } else {
             fact.textContent = `${item.entity?.name} · ${item.entity?.entity_type || "Entity"}`;
           }
@@ -190,10 +219,62 @@
         messages.append(facts);
       }
 
-      if (response?.sources?.length) {
+      if (response?.paths?.length) {
+        const paths = document.createElement("div");
+        paths.className = "facts";
+        const names = new Map(response.nodes.map((node) => [node.id, node.name]));
+        const edges = new Map(response.edges.map((edge) => [edge.id, edge]));
+        response.paths.forEach((path) => {
+          const item = document.createElement("div");
+          item.className = "fact";
+          const parts = [names.get(path.node_ids[0])];
+          path.steps.forEach((step, index) => {
+            const edge = edges.get(step.edge_id);
+            const label = `${edge.relation} · ${yearSpan(edge.start_year, edge.end_year)}`;
+            parts.push(step.traversal === "reverse" ? `← [${label}] —` : `— [${label}] →`);
+            parts.push(names.get(path.node_ids[index + 1]));
+          });
+          item.textContent = parts.join(" ");
+          paths.append(item);
+        });
+        messages.append(paths);
+      }
+
+      if (response?.warnings?.length) {
+        const warnings = document.createElement("div");
+        warnings.className = "facts";
+        response.warnings.forEach((warning) => {
+          const note = document.createElement("div");
+          note.className = "fact";
+          note.textContent = warning;
+          warnings.append(note);
+        });
+        messages.append(warnings);
+      }
+
+      if (response?.sources?.some((source) => source.text)) {
+        const quotes = document.createElement("div");
+        quotes.className = "facts";
+        response.sources.forEach((source, index) => {
+          const details = document.createElement("details");
+          details.className = "fact";
+          const summary = document.createElement("summary");
+          summary.textContent = `Dẫn chứng ${index + 1} · ${source.title} · phiên bản ${source.revision_id}`;
+          const quote = document.createElement("pre");
+          quote.textContent = source.text;
+          const link = document.createElement("a");
+          link.href = source.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "Mở phiên bản Wikipedia";
+          details.append(summary, quote, link);
+          quotes.append(details);
+        });
+        messages.append(quotes);
+      } else if (response?.sources?.length) {
         const sourceList = document.createElement("div");
         sourceList.className = "sources";
-        response.sources.slice(0, 10).forEach((source) => {
+        response.sources.slice(0, response.intent === "players_for_both_clubs" ? 24 : 10).forEach((source) => {
           const link = document.createElement("a");
           link.href = source.url;
           link.target = "_blank";
@@ -226,22 +307,23 @@
 
     async function submitQuestion(question, selection = {}) {
       if (!question || send.disabled) return;
+      const evidenceMode = mode.value === "evidence" && !Object.keys(selection).length;
       const past = [...history];
-      history.push({ role: "user", content: question });
+      if (!evidenceMode) history.push({ role: "user", content: question });
       addMessage("user", question);
       input.value = "";
       send.disabled = true;
       send.textContent = "Thinking…";
       try {
-        const response = await fetch("/api/chat", {
+        const response = await fetch(evidenceMode ? "/api/v1/ask" : "/api/chat", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question, history: past.slice(-8), ...selection }),
+          body: JSON.stringify(evidenceMode ? { question } : { question, history: past.slice(-8), ...selection }),
         });
         const data = await response.json();
-        if (!response.ok) throw new Error(data.detail || "The request failed.");
+        if (!response.ok) throw new Error(data.error?.message || data.detail || "The request failed.");
         addMessage("assistant", data.answer, data, question);
-        history.push({ role: "assistant", content: data.answer });
+        if (!evidenceMode) history.push({ role: "assistant", content: data.answer });
       } catch (error) {
         addMessage("assistant", error.message, { error: true }, question);
       } finally {
@@ -266,13 +348,21 @@
       history.splice(0, history.length);
       messages.replaceChildren();
       welcome.hidden = false;
+      mode.value = "neo4j";
       input.focus();
     });
     document.querySelectorAll(".suggestion").forEach((button) => {
+      if (button.id === "pilot-suggestion") return;
       button.addEventListener("click", () => {
-        input.value = button.textContent.trim();
+        mode.value = "neo4j";
+        input.value = button.dataset.question || button.textContent.trim();
         input.focus();
       });
+    });
+    document.getElementById("pilot-suggestion").addEventListener("click", () => {
+      mode.value = "neo4j";
+      input.value = pilotQuestion;
+      input.focus();
     });
     checkHealth();
   </script>

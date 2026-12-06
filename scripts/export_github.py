@@ -1,4 +1,5 @@
 """Copy a curated, checksum-verified handoff without changing source data."""
+import argparse
 import hashlib
 import json
 import os
@@ -10,9 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "github-ready"
 ROOT_FILES = (
     "README.md", ".gitignore", ".gitattributes",
-    "requirements.txt", "requirements-analysis.txt",
+    "requirements.txt", "requirements-analysis.txt", "requirements-graphrag.txt",
 )
-SOURCE_DIRS = ("docs", "scripts", "archive", "football_graph")
+SOURCE_DIRS = ("docs", "scripts", "archive", "football_graph", "slm_graphrag", "contracts", "prompts", "evaluation", "tests")
 EXCLUDED_PATHS = {
     "football_graph/pipeline_data/pages",
     "football_graph/assignment_network",
@@ -68,19 +69,24 @@ def sha256(path):
 
 
 def main():
-    if OUTPUT.exists():
-        raise SystemExit("github-ready already exists; preserve or move it before exporting again.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    output = parser.parse_args().output.resolve()
+    if output.exists():
+        raise SystemExit(f"Export destination already exists: {output}")
+    if any(output.is_relative_to(ROOT / directory) for directory in SOURCE_DIRS):
+        raise SystemExit("Export destination must be outside the source directories.")
     files = sorted(source_files(), key=lambda path: path.relative_to(ROOT).as_posix())
     for path in files:
         if not path.is_file():
             raise SystemExit(f"Missing required file: {path.relative_to(ROOT)}")
         if path.stat().st_size >= 50 * 1024 * 1024:
             raise SystemExit(f"Review large file before sharing: {path.relative_to(ROOT)}")
-    OUTPUT.mkdir()
+    output.mkdir(parents=True)
     entries = []
     for source in files:
         relative = source.relative_to(ROOT)
-        destination = OUTPUT / relative
+        destination = output / relative
         destination.parent.mkdir(parents=True, exist_ok=True)
         source_hash = sha256(source)
         shutil.copy2(source, destination)
@@ -97,10 +103,10 @@ def main():
         "note": "Manifest excludes itself. Raw Wikipedia pages and local runtimes are not included.",
         "entries": entries,
     }
-    (OUTPUT / "GITHUB_MANIFEST.json").write_text(
+    (output / "GITHUB_MANIFEST.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    print(json.dumps({"folder": "github-ready", "files": manifest["files"],
+    print(json.dumps({"folder": str(output), "files": manifest["files"],
                       "megabytes": round(manifest["bytes"] / 1024**2, 2),
                       "checksums": "verified"}, ensure_ascii=False))
 

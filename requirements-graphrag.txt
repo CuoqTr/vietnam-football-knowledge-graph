@@ -1,0 +1,8 @@
+# Corpus, extraction schema, contract validation and local E5 pilot on Python 3.14 / Windows.
+-r requirements.txt
+jsonschema==4.26.0
+neo4j>=5.26,<7
+numpy==2.5.5
+onnxruntime==1.32.0
+pydantic==2.14.4
+tokenizers==0.23.3

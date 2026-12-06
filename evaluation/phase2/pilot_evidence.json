@@ -1,0 +1,22 @@
+[
+  {
+    "edge_id": "E003545",
+    "language": "vi",
+    "page_id": "19709686",
+    "revision_id": "75624361",
+    "club_field": "clubs1",
+    "year_field": "years1",
+    "club_wikilink": "Câu lạc bộ bóng đá Huế",
+    "year_value": "2020–2022"
+  },
+  {
+    "edge_id": "E003546",
+    "language": "vi",
+    "page_id": "19709686",
+    "revision_id": "75624361",
+    "club_field": "clubs2",
+    "year_field": "years2",
+    "club_wikilink": "Câu lạc bộ bóng đá Thể Công – Viettel",
+    "year_value": "2023–2026"
+  }
+]

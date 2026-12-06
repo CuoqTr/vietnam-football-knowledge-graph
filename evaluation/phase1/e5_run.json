@@ -1,0 +1,165 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.0",
+  "baseline_sha256": {
+    "vn_football_nodes_clean.csv": "29da203a0057ade68954b07bde6a1e902a6db00796f6f643d122e6ee7fcbc773",
+    "vn_football_edges_clean.csv": "9e92bac37227edda4575233836af95b61f0d8ca77cb2dd02f789e9e9501f57b5"
+  },
+  "development_cases_sha256": "529def15faa85bf52995dd197614375968c11ed6c49701cf0197cefa570ed919",
+  "development_cases": 20,
+  "e5": {
+    "model": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "files_sha256": {
+      "model_qint8_avx512_vnni.onnx": "2523551878658b305550d8759443822dbfda9ed9c8012ef2c354ba2c5b9de503",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "runtime": "ONNX Runtime 1.32.0 CPU / tokenizers 0.23.3",
+    "configuration": {
+      "pooling": "masked_mean",
+      "normalize": "L2",
+      "dimension": 768,
+      "token_limit": 512,
+      "threads": 4,
+      "batch_size": 1,
+      "passage_prefix": "passage: ",
+      "query_prefix": "query: "
+    },
+    "load_ms": 2095.85,
+    "peak_working_set_mib": 594.22,
+    "passage_count": 20,
+    "query_count": 20,
+    "passage_latency": {
+      "median_ms": 18.53,
+      "p95_ms": 20.66
+    },
+    "query_latency": {
+      "median_ms": 13.67,
+      "p95_ms": 18.02
+    },
+    "paired_query_top_1": 20,
+    "paired_query_top_5": 20,
+    "cases": [
+      {
+        "edge_id": "E000013",
+        "passage_tokens": 38,
+        "query_tokens": 16,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000026",
+        "passage_tokens": 39,
+        "query_tokens": 17,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000031",
+        "passage_tokens": 42,
+        "query_tokens": 18,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000042",
+        "passage_tokens": 39,
+        "query_tokens": 18,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000053",
+        "passage_tokens": 46,
+        "query_tokens": 17,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000071",
+        "passage_tokens": 52,
+        "query_tokens": 17,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000115",
+        "passage_tokens": 44,
+        "query_tokens": 19,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000126",
+        "passage_tokens": 43,
+        "query_tokens": 19,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000135",
+        "passage_tokens": 51,
+        "query_tokens": 23,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000144",
+        "passage_tokens": 41,
+        "query_tokens": 18,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000165",
+        "passage_tokens": 48,
+        "query_tokens": 21,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000174",
+        "passage_tokens": 37,
+        "query_tokens": 16,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000190",
+        "passage_tokens": 37,
+        "query_tokens": 17,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000202",
+        "passage_tokens": 44,
+        "query_tokens": 20,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000220",
+        "passage_tokens": 40,
+        "query_tokens": 17,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000231",
+        "passage_tokens": 39,
+        "query_tokens": 18,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000248",
+        "passage_tokens": 43,
+        "query_tokens": 18,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000278",
+        "passage_tokens": 40,
+        "query_tokens": 18,
+        "rank": 1
+      },
+      {
+        "edge_id": "E000285",
+        "passage_tokens": 43,
+        "query_tokens": 19,
+        "rank": 1
+      },
+      {
+        "edge_id": "E003545",
+        "passage_tokens": 36,
+        "query_tokens": 15,
+        "rank": 1
+      }
+    ]
+  }
+}

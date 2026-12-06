@@ -14,7 +14,7 @@ Hai thư mục `football_graph/assignment_network/` và `football_graph/assignme
 
 Script loại thư viện cài sẵn, runtime, database cục bộ, cache/bản chụp nguồn, thông tin cấu hình riêng, log và các bản ZIP/dump trùng. `GITHUB_MANIFEST.json` ghi danh sách tệp, dung lượng và SHA-256 của bản xuất; script kiểm tra checksum sau khi sao chép. Đây không phải chứng nhận chất lượng trích xuất hoặc công cụ phát hiện mọi bí mật.
 
-Để tránh ghi đè một bản đang sử dụng, script dừng nếu `github-ready/` đã tồn tại. Muốn xuất lại, đổi tên hoặc chuyển bản xuất cũ ra ngoài thư mục dự án trước.
+Để tránh ghi đè bản đang sử dụng, script dừng nếu đích đã tồn tại. Có thể chọn thư mục mới bằng `--output`. Bản xuất gồm mã SLM–GraphRAG, hợp đồng API, prompt, bộ kiểm thử và báo cáo đánh giá.
 
 ## Kiểm tra trước khi chia sẻ
 
