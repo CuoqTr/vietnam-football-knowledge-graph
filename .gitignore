@@ -53,3 +53,6 @@ Thumbs.db
 
 # Local export; publish its contents, never nest it in the source repository
 /github-ready/
+
+# Typst report
+baocao-final/
