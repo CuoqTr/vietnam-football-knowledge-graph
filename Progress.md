@@ -12,39 +12,39 @@ Cập nhật: **05/12/2026**
 
 ## 1. Làm giàu và phân tích dữ liệu — 2 điểm
 
-| Tiêu chí rubric | Trạng thái | Hiện có và việc còn thiếu |
-|---|---|---|
-| Thu thập, lựa chọn dữ liệu văn bản để làm giàu (0,5) | **Đã làm, cần chốt phiên bản trong báo cáo** | Pipeline thu thập Wikipedia tiếng Việt/Anh, có metadata và revision; bộ chính đã làm sạch, giữ URL bằng chứng. Chốt phạm vi và dùng thống nhất hai CSV của bộ chính. Xem [`football_graph/PIPELINE.md`](football_graph/PIPELINE.md), [`docs/DATASETS.md`](docs/DATASETS.md). |
-| Mô hình nhận dạng thực thể/nút (0,5) | **Một phần** | Có dùng liên kết Wikipedia/Infobox và luật để nhận diện, phân giải, chuẩn hóa thực thể. Chưa có NER học máy hoặc SLM trích xuất thực thể được đánh giá; còn nguy cơ bỏ sót tên không có wikilink và nhầm thực thể. |
-| Mô hình nhận dạng quan hệ/cạnh (0,5) | **Đã có baseline; cần đánh giá chất lượng** | Có trích xuất Infobox và luật NLP; đầu ra NLP chưa duyệt được giữ ở hàng chờ, không tự động nhập vào graph chính. Tập chính có 15 loại quan hệ. Cần xác nhận chiều, loại quan hệ, thực thể và thời gian bằng nhãn độc lập. |
-| Phương án đánh giá chất lượng đồ thị (0,5) | **Có công cụ/thiết kế, chưa hoàn tất đánh giá chính thức** | Có mẫu kiểm tra và script chấm ở các lượt dựng khác; kiểm tra CSV/Neo4j xác nhận tính toàn vẹn kỹ thuật. Chưa có kết quả precision/recall/F1 độc lập áp dụng cho đúng bộ `cleaned_2026_11_09`. Không dùng mẫu của snapshot khác để kết luận chất lượng bộ chính. |
+| Tiêu chí rubric | Trạng thái | Hiện có | Còn thiếu |
+|---|---|---|---|
+| Thu thập, lựa chọn dữ liệu văn bản để làm giàu (0,5) | **Đã làm, cần chốt phiên bản trong báo cáo** | Pipeline chọn seed và thu thập Wikipedia tiếng Việt/Anh, lưu revision/metadata; pipeline điều phối các bước xử lý. Xem [`collect_wikipedia.py`](football_graph/collect_wikipedia.py), [`pipeline.py`](football_graph/pipeline.py), [`wiki_client.py`](football_graph/wiki_client.py), [`PIPELINE.md`](football_graph/PIPELINE.md). | Chốt phạm vi dữ liệu và dùng nhất quán hai CSV của bộ `cleaned_2026_11_09` trong toàn bộ báo cáo cuối. |
+| Mô hình nhận dạng thực thể/nút (0,5) | **Một phần** | Phân loại nút từ Infobox và trang Wikipedia; phân giải endpoint theo redirect/langlinks, không gộp tên bằng fuzzy matching. Xem [`build_dataset.py`](football_graph/build_dataset.py), [`resolve_entities.py`](football_graph/resolve_entities.py). | Chưa có NER học máy hoặc SLM nhận dạng thực thể được đánh giá. Cách hiện tại có thể bỏ sót tên không có wikilink và nhầm hoặc chưa phân loại được thực thể. |
+| Mô hình nhận dạng quan hệ/cạnh (0,5) | **Đã có baseline; cần đánh giá chất lượng** | Có trích xuất quan hệ từ Infobox và NLP theo luật; kết quả NLP chưa duyệt được đưa vào hàng chờ thay vì tự nhập graph chính. Xem [`extract_relations.py`](football_graph/extract_relations.py), [`build_dataset.py`](football_graph/build_dataset.py). | Chưa xác nhận bằng nhãn độc lập tính đúng của thực thể, chiều/loại quan hệ, thời gian và nguồn. Bộ dữ liệu chính có 15 loại quan hệ nhưng số lượng loại không chứng minh độ chính xác. |
+| Phương án đánh giá chất lượng đồ thị (0,5) | **Có công cụ/thiết kế, chưa hoàn tất đánh giá chính thức** | Có script chuẩn bị mẫu audit, chấm precision và tính khoảng tin cậy; script phân tích cũng đối chiếu dữ liệu Neo4j với CSV để kiểm tra tính toàn vẹn kỹ thuật. Xem [`evaluate_extraction.py`](football_graph/evaluate_extraction.py), [`analyze_clean.py`](football_graph/clean_neo4j/analyze_clean.py). | Chưa có kết quả precision/recall/F1 độc lập áp dụng cho đúng bộ `cleaned_2026_11_09`. Kiểm tra cấu trúc CSV/Neo4j không thay thế đánh giá tính đúng; không dùng mẫu của snapshot khác để kết luận chất lượng bộ chính. |
 
 ## 2. Thuật toán phân tích mạng xã hội — 1,5 điểm
 
-| Tiêu chí rubric | Trạng thái | Hiện có và việc còn thiếu |
-|---|---|---|
-| Thế giới nhỏ, khoảng cách ngắn nhất trung bình (0,5) | **Đã phân tích; cần đồng bộ bản báo cáo cuối** | Báo cáo bộ chính ghi thành phần lớn nhất có 1.109 nút, khoảng cách ngắn nhất trung bình 2,71 cạnh; có đối chứng với đồ thị ngẫu nhiên cùng quy mô, số cạnh. Cần giữ cách tính, số liệu và giải thích nhất quán trong bản báo cáo hoàn chỉnh. |
-| Xếp hạng nút, ví dụ PageRank (0,5) | **Đã làm** | PageRank đã tính, ghi vào thuộc tính nút Neo4j và xuất trong `football_graph/clean_neo4j/node_metrics.csv`; có bảng xếp hạng trong báo cáo. |
-| Phát hiện cộng đồng và tìm hạt nhân (0,5) | **Đã làm** | Có Louvain: 28 cộng đồng, modularity 0,335; k-core lớn nhất bằng 19. Kết quả được nêu trong [`football_graph/clean_neo4j/BAO_CAO.md`](football_graph/clean_neo4j/BAO_CAO.md) và các chương Typst. Cần thống nhất phần diễn giải với bản báo cáo cuối. |
+| Tiêu chí rubric | Trạng thái | Hiện có | Còn thiếu |
+|---|---|---|---|
+| Thế giới nhỏ, khoảng cách ngắn nhất trung bình (0,5) | **Đã phân tích; cần đồng bộ bản báo cáo cuối** | Script phân tích thành phần liên thông, khoảng cách trung bình và đối chứng ngẫu nhiên; số liệu hiện có trong [`analyze_clean.py`](football_graph/clean_neo4j/analyze_clean.py), [`stats.json`](football_graph/clean_neo4j/stats.json) và [`BAO_CAO.md`](football_graph/clean_neo4j/BAO_CAO.md). | Giữ phương pháp, số liệu và giải thích nhất quán khi hoàn thiện báo cáo cuối; báo cáo hiện ghi thành phần lớn nhất 1.109 nút và khoảng cách trung bình 2,71 cạnh. |
+| Xếp hạng nút, ví dụ PageRank (0,5) | **Đã làm** | PageRank được tính và xuất thành chỉ số từng nút; có bảng xếp hạng và biểu đồ. Xem [`analyze_clean.py`](football_graph/clean_neo4j/analyze_clean.py), [`node_metrics.csv`](football_graph/clean_neo4j/node_metrics.csv), [`BAO_CAO.md`](football_graph/clean_neo4j/BAO_CAO.md). | Chưa ghi nhận phần triển khai còn thiếu cho tiêu chí này; cần giữ kết quả và diễn giải đồng bộ trong báo cáo cuối. |
+| Phát hiện cộng đồng và tìm hạt nhân (0,5) | **Đã làm** | Script tính Louvain, modularity và k-core; kết quả hiện có trong [`analyze_clean.py`](football_graph/clean_neo4j/analyze_clean.py), [`stats.json`](football_graph/clean_neo4j/stats.json), [`BAO_CAO.md`](football_graph/clean_neo4j/BAO_CAO.md). | Cần thống nhất phần diễn giải với báo cáo cuối; kết quả hiện ghi 28 cộng đồng, modularity 0,335 và k-core lớn nhất 19. |
 
 ## 3. Ứng dụng đồ thị tri thức — chọn chatbot hỏi đáp (4,5 điểm)
 
-| Tiêu chí rubric | Trạng thái | Hiện có và việc còn thiếu |
-|---|---|---|
-| Chọn SLM có không quá 9 tỷ tham số (1) | **Đã tích hợp bước đầu; chưa có báo cáo đánh giá** | Ollama dùng model `qwen2.5:7b` (7 tỷ tham số theo tên model). Chatbot dùng model để phân loại intent và lấy tên thực thể trước khi truy vấn. Cần ghi model card/phiên bản/lượng tử hóa và cấu hình chạy; đánh giá khả năng hiểu tiếng Việt, JSON, độ trễ và tài nguyên trên bộ câu hỏi hoặc dữ liệu cố định. |
-| Biểu diễn đồ thị tri thức và áp dụng RAG, ưu tiên GraphRAG (0,5) | **Một phần** | Bộ dữ liệu đã biểu diễn trong Neo4j; chatbot lấy quan hệ, đường đi và nguồn làm dữ kiện trả lời. Tuy nhiên chưa có vector index, truy xuất ngữ nghĩa trên tài liệu hay GraphRAG đầy đủ; câu trả lời hiện được dựng từ mẫu dựa trên kết quả Cypher thay vì mô hình sinh câu trả lời. |
-| Chatbot Multi-hop, biểu diễn đồ thị, thể hiện phân tích mạng và giao diện/số liệu (3) | **Một phần** | Có giao diện web, phân giải tên trùng, trạng thái nguồn, quan hệ một bước, CLB chung và đường đi ngắn nhất tối đa 4 cạnh. Trang có vùng hội thoại cuộn độc lập. Chưa có sơ đồ trực quan cho đồ thị con/đường đi, chưa đưa các chỉ số mạng như PageRank, cộng đồng và k-core thành phần rõ ràng trong giao diện; chưa có bộ câu hỏi chuẩn để đo độ đúng, độ đúng đường đi, nguồn và độ trễ. |
+| Tiêu chí rubric | Trạng thái | Hiện có | Còn thiếu |
+|---|---|---|---|
+| Chọn SLM có không quá 9 tỷ tham số (1) | **Đã tích hợp bước đầu; chưa có báo cáo đánh giá** | Client gọi model qua endpoint tương thích OpenAI; mặc định dùng `qwen2.5:7b`, được dùng để phân loại intent và lấy tên thực thể. Xem [`llm.py`](football_graph/chatbot/llm.py), [`app.py`](football_graph/chatbot/app.py), [`hướng dẫn chatbot`](football_graph/chatbot/README.md). | Chưa ghi model card/phiên bản chính xác, lượng tử hóa và cấu hình chạy; chưa đánh giá khả năng hiểu tiếng Việt, độ đúng JSON, độ trễ và tài nguyên trên bộ câu hỏi/dữ liệu cố định. |
+| Biểu diễn đồ thị tri thức và áp dụng RAG, ưu tiên GraphRAG (0,5) | **Một phần** | Dữ liệu được truy vấn từ Neo4j; chatbot lấy quan hệ, đường đi và thông tin nguồn làm căn cứ trả lời. Xem [`graph.py`](football_graph/chatbot/graph.py), [`app.py`](football_graph/chatbot/app.py). | Chưa có vector index hoặc truy xuất ngữ nghĩa trên tài liệu, nên chưa phải GraphRAG đầy đủ. Câu trả lời hiện được dựng từ mẫu trên kết quả Cypher, không do mô hình sinh nội dung. |
+| Chatbot Multi-hop, biểu diễn đồ thị, thể hiện phân tích mạng và giao diện/số liệu (3) | **Một phần** | Có web UI, phân giải tên thực thể, trả trạng thái bằng chứng/nguồn, truy vấn quan hệ, CLB chung và đường đi ngắn nhất tối đa 4 cạnh. Xem [`app.py`](football_graph/chatbot/app.py), [`graph.py`](football_graph/chatbot/graph.py), [`llm.py`](football_graph/chatbot/llm.py), [`index.html`](football_graph/chatbot/static/index.html). | Chưa có sơ đồ trực quan đồ thị con/đường đi; chưa hiển thị rõ PageRank, cộng đồng và k-core trong giao diện. Chưa có bộ câu hỏi chuẩn để đo độ đúng câu trả lời, đường đi, nguồn và độ trễ. |
 
 Hướng dẫn và mô tả chatbot: [`docs/CHATBOT.md`](docs/CHATBOT.md), [`football_graph/chatbot/README.md`](football_graph/chatbot/README.md). Có kiểm thử chức năng cho bộ phân tích intent, chuẩn hóa tên, nguồn và định dạng câu trả lời; các kiểm thử này **không** thay thế đánh giá chất lượng chatbot trên tập câu hỏi độc lập.
 
 ## 4. Slide, trình bày và báo cáo — 2 điểm
 
-| Tiêu chí rubric | Trạng thái | Hiện có và việc còn thiếu |
-|---|---|---|
-| Slide đẹp, phân tích rõ (0,5) | **Chưa thấy trong repository** | Không tìm thấy tệp `.ppt`, `.pptx` hoặc `.odp`. Cần tạo slide với phiên bản dữ liệu, phương pháp, kết quả, ví dụ multi-hop và giới hạn. |
-| Trình bày tốt (0,5) | **Chưa thể xác nhận từ mã nguồn** | Đây là phần thực hiện khi bảo vệ; cần phân công, tập dượt và demo ứng dụng trên Neo4j. |
-| Báo cáo đầy đủ, rõ và đẹp (0,5) | **Có nội dung, chưa hoàn tất bản cuối đồng bộ** | Có chương Typst và báo cáo phân tích. Tuy nhiên `bao_cao_typst/ban-xem.typ` vẫn ghép chương cũ; PDF `chuong-5-7.pdf` cũng thuộc phiên bản cũ. Cần rà soát các chương theo đúng bộ chính, biên dịch một PDF hoàn chỉnh và kiểm tra số liệu/hình/nguồn. Xem cảnh báo tại [`docs/DATASETS.md`](docs/DATASETS.md). |
-| Trả lời câu hỏi của giảng viên (0,5) | **Chưa thể xác nhận từ mã nguồn** | Chuẩn bị trả lời về chất lượng dữ liệu, nguồn, truy vấn Multi-hop, giới hạn và cách đánh giá; không thể kết luận tiêu chí trình bày miệng chỉ từ repository. |
+| Tiêu chí rubric | Trạng thái | Hiện có | Còn thiếu |
+|---|---|---|---|
+| Slide đẹp, phân tích rõ (0,5) | **Chưa thấy trong repository** | Chưa tìm thấy tệp `.ppt`, `.pptx` hoặc `.odp` trong repository. | Tạo slide nêu phiên bản dữ liệu, phương pháp, kết quả, ví dụ Multi-hop và giới hạn. |
+| Trình bày tốt (0,5) | **Chưa thể xác nhận từ mã nguồn** | Repository không có bằng chứng để xác nhận chất lượng phần trình bày trực tiếp. | Phân công người trình bày, tập dượt và chuẩn bị demo ứng dụng trên Neo4j. |
+| Báo cáo đầy đủ, rõ và đẹp (0,5) | **Có nội dung, chưa hoàn tất bản cuối đồng bộ** | Có mã phân tích và báo cáo kết quả tại [`analyze_clean.py`](football_graph/clean_neo4j/analyze_clean.py), [`BAO_CAO.md`](football_graph/clean_neo4j/BAO_CAO.md); có nội dung Typst tại [`ban-xem.typ`](football_graph/bao_cao_typst/ban-xem.typ). | `ban-xem.typ` còn ghép chương cũ; PDF `chuong-5-7.pdf` thuộc phiên bản cũ. Cần rà soát các chương theo bộ dữ liệu chính, biên dịch một PDF hoàn chỉnh và kiểm tra số liệu/hình/nguồn. Xem [`DATASETS.md`](docs/DATASETS.md). |
+| Trả lời câu hỏi của giảng viên (0,5) | **Chưa thể xác nhận từ mã nguồn** | Chưa có bằng chứng trong repository để xác nhận phần trả lời vấn đáp. | Chuẩn bị câu trả lời về chất lượng dữ liệu, nguồn, truy vấn Multi-hop, giới hạn và cách đánh giá; nội dung này cần được kiểm chứng khi bảo vệ. |
 
 ## Việc cần làm tiếp theo
 
