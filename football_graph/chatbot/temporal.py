@@ -35,7 +35,7 @@ COACH_AT = re.compile(
 )
 THREE_HOP = re.compile(
     r"(?:ai|(?:những )?cầu thủ nào) từng thuộc cùng (?:một )?cấp đội tuyển "
-    rf"với (?:một )?cầu thủ từng thi đấu cho (?P<club>.+?)(?:\s+năm (?P<year>{YEAR}))?", re.I,
+    rf"với (?:một )?cầu thủ từng thi đấu(?: cho)? (?P<club>.+?)(?:\s+năm (?P<year>{YEAR}))?", re.I,
 )
 
 

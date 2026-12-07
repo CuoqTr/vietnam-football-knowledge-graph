@@ -124,25 +124,35 @@ def clarification():
     }
 
 
-def chat_two_clubs(question):
+def chat_two_clubs(question, match):
     result = ask_with_evidence(EvidenceQuestion(question=question))
+    left_id = right_id = None
+    year = None
     if isinstance(result, JSONResponse):
-        return result
+        if result.status_code != 503:
+            return result
+        left, right = (graph._choose(graph._find(match[key].strip()), "Club")[0] for key in ("first", "second"))
+        if not left or not right or left["node"]["id"] == right["node"]["id"]:
+            return result
+        left_id, right_id = left["node"]["id"], right["node"]["id"]
+        year = int(match["year"]) if match["year"] else None
+        result = {}
+    elif result["status"] == "insufficient_evidence" and len(result["entities"]) == 2:
+        left_id, right_id = (entity["id"] for entity in result["entities"])
+        year = result["scope"]["year"]
 
-    answer = result["answer"]
     evidence = []
-    entities = result["entities"]
-    if result["status"] == "insufficient_evidence" and len(entities) == 2:
-        left, right = entities
-        if left["id"] and right["id"] and left["id"] != right["id"]:
-            evidence = graph.players_for_both_clubs(left["id"], right["id"], result["scope"]["year"])
-            answer = render_graph_answer("players_for_both_clubs", evidence)
+    if left_id and right_id and left_id != right_id:
+        evidence = graph.players_for_both_clubs(left_id, right_id, year)
+        answer = render_graph_answer("players_for_both_clubs", evidence)
+    else:
+        answer = result["answer"]
 
     return {
         "answer": answer, "intent": "players_for_both_clubs",
         "evidence": evidence, "suggestions": [], "suggestions_for": None,
-        "nodes": result["nodes"], "edges": result["edges"], "paths": result["paths"],
-        "sources": result["sources"] or source_links(evidence),
+        "nodes": result.get("nodes", []), "edges": result.get("edges", []), "paths": result.get("paths", []),
+        "sources": result.get("sources") or source_links(evidence),
     }
 
 
@@ -155,11 +165,17 @@ def evidence_chat_result(result, intent):
 
 
 def chat_timeline(question, request, timeline):
+    if timeline.conflicting_years:
+        return evidence_chat_result({
+            "answer": "Hai điều kiện năm khác nhau. Hãy gửi lại với một năm duy nhất.",
+            "status": "insufficient_evidence", "warnings": [], "nodes": [], "edges": [], "paths": [], "sources": [],
+        }, "club_timeline")
     if not (request.selected_entity_id or request.selected_second_entity_id):
         proof = ask_with_evidence(EvidenceQuestion(question=question))
         if isinstance(proof, JSONResponse):
-            return proof
-        if proof["status"] == "answered" or timeline.conflicting_years:
+            if proof.status_code != 503:
+                return proof
+        elif proof["status"] == "answered":
             return evidence_chat_result(proof, "club_timeline")
 
     timeline = replace(
@@ -183,9 +199,9 @@ def chat(request: ChatRequest):
     question = request.question.strip()
     if not question:
         raise HTTPException(status_code=422, detail="Question cannot be blank.")
-    if match_two_club_question(question):
+    if two_clubs := match_two_club_question(question):
         try:
-            return chat_two_clubs(question)
+            return chat_two_clubs(question, two_clubs)
         except (DriverError, Neo4jError) as exc:
             raise chat_graph_unavailable(exc) from exc
     if match_three_hop(question):

@@ -323,7 +323,10 @@
         const data = await response.json();
         if (!response.ok) throw new Error(data.error?.message || data.detail || "The request failed.");
         addMessage("assistant", data.answer, data, question);
-        if (!evidenceMode) history.push({ role: "assistant", content: data.answer });
+        if (!evidenceMode) {
+          // The API limits each history message to 1,000 Unicode code points.
+          history.push({ role: "assistant", content: Array.from(data.answer).slice(0, 1000).join("") });
+        }
       } catch (error) {
         addMessage("assistant", error.message, { error: true }, question);
       } finally {

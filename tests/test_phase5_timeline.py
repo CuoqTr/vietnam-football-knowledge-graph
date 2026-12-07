@@ -1,6 +1,6 @@
 import unittest
 
-from football_graph.chatbot.temporal import COACH_ROLES, PLAYER_ROLES, match_timeline, year_span
+from football_graph.chatbot.temporal import COACH_ROLES, PLAYER_ROLES, match_three_hop, match_timeline, year_span
 from slm_graphrag.corpus.phase5 import linked_years
 
 
@@ -26,6 +26,14 @@ class Phase5TimelineTest(unittest.TestCase):
         listing = match_timeline("Nguyễn Tiến Linh từng thi đấu cho các CLB nào, từ năm nào đến năm nào?")
         self.assertEqual((listing.person, listing.club), ("Nguyễn Tiến Linh", None))
         self.assertIsNone(match_timeline("Park Hang-seo là ai?"))
+
+    def test_three_hop_recognizes_the_club_with_or_without_cho(self):
+        prefix = "Những cầu thủ nào từng thuộc cùng một cấp đội tuyển với một cầu thủ từng thi đấu"
+        for suffix, year in ((" cho Hải Phòng?", None), (" Hải Phòng", None), (" Hải Phòng năm 2022?", "2022")):
+            with self.subTest(suffix=suffix):
+                match = match_three_hop(prefix + suffix)
+                self.assertIsNotNone(match)
+                self.assertEqual(match.groupdict(), {"club": "Hải Phòng", "year": year})
 
 
 if __name__ == "__main__":
