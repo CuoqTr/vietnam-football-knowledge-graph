@@ -9,11 +9,11 @@ $ErrorActionPreference = 'Stop'
 $project = Split-Path -Parent $PSScriptRoot
 $pythonExe = Join-Path $project '.venv/Scripts/python.exe'
 $runtime = Join-Path $project 'runtime/graphrag'
-$phase5 = Join-Path $project 'runtime/phase5/vnfootball_rag_v1_phase5'
+$corpusDir = Join-Path $project 'runtime/phase5/vnfootball_rag_v1_full'
 $appUrl = "http://127.0.0.1:$Port"
 $modelUrl = 'http://127.0.0.1:11434/v1'
 $modelAlias = 'qwen2.5:7b'
-$corpusId = 'vnfootball_rag_v1_phase5'
+$corpusId = Split-Path -Leaf $corpusDir
 
 function Test-Listener([int]$ServicePort) {
     [bool](netstat.exe -ano -p TCP | Select-String ":$ServicePort\s+\S+\s+LISTENING")
@@ -63,7 +63,7 @@ try {
     $env:GRAPHRAG_BACKEND = 'neo4j'
     $env:GRAPHRAG_NEO4J_URI = 'bolt://127.0.0.1:7688'
     $env:NEO4J_URI = $env:GRAPHRAG_NEO4J_URI
-    $env:GRAPHRAG_CORPUS_DIR = $phase5
+    $env:GRAPHRAG_CORPUS_DIR = $corpusDir
     $env:GRAPHRAG_LLM_BASE_URL = $modelUrl
     $env:GRAPHRAG_LLM_MODEL = $modelAlias
     $env:GRAPHRAG_LLM_API_KEY = 'ollama'
@@ -71,8 +71,8 @@ try {
     $env:LLM_MODEL = $modelAlias
     $env:LLM_API_KEY = 'ollama'
 
-    if (!(Test-Path -LiteralPath (Join-Path $phase5 'manifest.json') -PathType Leaf)) {
-        & $pythonExe -X utf8 -m slm_graphrag.corpus.phase5
+    if (!(Test-Path -LiteralPath (Join-Path $corpusDir 'manifest.json') -PathType Leaf)) {
+        & $pythonExe -X utf8 -m slm_graphrag.corpus.phase5 --full --output $corpusDir
         if ($LASTEXITCODE -ne 0) { throw 'Corpus build failed. See docs/SLM_GRAPHRAG.md.' }
     }
     if (!(Test-Path -LiteralPath (Join-Path $project 'runtime/phase1/e5/model_qint8_avx512_vnni.onnx') -PathType Leaf)) {
@@ -80,16 +80,17 @@ try {
     }
 
     & (Join-Path $PSScriptRoot 'start_phase4_neo4j.ps1') -JavaExe $JavaExe
-    $installed = & $pythonExe -X utf8 -m slm_graphrag.retrieval check --corpus $phase5 2>&1
+    $installed = & $pythonExe -X utf8 -m slm_graphrag.retrieval check --corpus $corpusDir 2>&1
     if ($LASTEXITCODE -ne 0) {
-        $installed = & $pythonExe -X utf8 -m slm_graphrag.retrieval import --corpus $phase5 2>&1
+        Write-Output "Importing the full Phase 2 corpus and building its indexes."
+        $installed = & $pythonExe -X utf8 -m slm_graphrag.retrieval import --corpus $corpusDir 2>&1
         if ($LASTEXITCODE -ne 0) { throw "Corpus import failed. Verify the Neo4j baseline on port 7688. $installed" }
     }
     $graphStatus = ($installed -join "`n") | ConvertFrom-Json
     if ($graphStatus.baseline_nodes -ne 1130 -or $graphStatus.baseline_edges -ne 13380) {
         throw 'Neo4j does not have the expected 1,130 nodes and 13,380 relationships.'
     }
-    Write-Output "Neo4j is ready with $($graphStatus.verified_claims) verified claims in $corpusId."
+    Write-Output "Neo4j is ready with $($graphStatus.documents) documents, $($graphStatus.chunks) chunks and $($graphStatus.verified_claims) verified claims in $corpusId."
 
     if (!(Test-Listener 11434)) {
         $llama = Join-Path $project 'runtime/phase1/llama-b13004/llama-server.exe'

@@ -1,4 +1,4 @@
-"""Build a reviewed Phase 5 subset from the frozen local Wikipedia corpus."""
+"""Build a serving corpus with reviewed links from the frozen Wikipedia corpus."""
 
 import argparse
 import re
@@ -8,7 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import unquote, urlsplit
 
-from football_graph.chatbot.evidence import BASELINE, DEFAULT_CORPUS, INFOBOX_ROLES, PHASE5_CORPUS, csv_rows
+from football_graph.chatbot.evidence import BASELINE, DEFAULT_CORPUS, FULL_CORPUS, INFOBOX_ROLES, PHASE5_CORPUS, csv_rows
 from football_graph.chatbot.graph import normalize_entity_name
 
 from .build import ARTIFACTS, ROOT, checksum, load_tokenizer, read_json, read_jsonl, verify_corpus, write_json, write_jsonl
@@ -17,6 +17,8 @@ from .build import ARTIFACTS, ROOT, checksum, load_tokenizer, read_json, read_js
 # Source-checked records for the original demo, club timelines and one three-edge path.
 EDGE_IDS = ("E003545", "E003546", "E002268", "E002269", "E000238", "E000239",
             "E003253", "E003255", "E002132")
+# Additional Phase 2 Infobox fields checked against the source and baseline.
+FULL_CORPUS_EDGE_IDS = (*EDGE_IDS, "E003550", "E000022", "E003584", "E003520")
 HISTORICAL_TITLES = {"E002268": ("Câu lạc bộ bóng đá Viettel",)}
 YEAR_VALUE = re.compile(r"(?P<start>[1-9][0-9]{3})(?:(?P<dash>\s*[–—-]\s*)(?P<end>[1-9][0-9]{3})?)?")
 
@@ -53,12 +55,15 @@ def exact_chunk(edge, target, rows):
     return matches[0]
 
 
-def build(source, output, tokenizer_path):
+def build(source, output, tokenizer_path, *, full=False):
     source, output = source.resolve(), output.resolve()
+    corpus_id = (FULL_CORPUS if full else PHASE5_CORPUS).name
+    edge_ids = FULL_CORPUS_EDGE_IDS if full else EDGE_IDS
     parent_fingerprint = checksum(source / "manifest.json")
     if output.exists():
         manifest = verify_corpus(output, load_tokenizer(tokenizer_path))
-        if (manifest["corpus_id"] != PHASE5_CORPUS.name
+        saved_edge_ids = {row["edge_id"] for row in read_jsonl(output / "pilot_evidence.jsonl")}
+        if (manifest["corpus_id"] != corpus_id or saved_edge_ids != set(edge_ids)
                 or manifest.get("parent_manifest_sha256") != parent_fingerprint):
             raise ValueError(f"Existing corpus does not match the selected source: {output}")
         return manifest
@@ -68,15 +73,18 @@ def build(source, output, tokenizer_path):
             raise ValueError(f"Source artifact checksum mismatch: {name}")
     edges = csv_rows(BASELINE / "vn_football_edges_clean.csv")
     nodes = csv_rows(BASELINE / "vn_football_nodes_clean.csv")
-    links = {row["edge_id"]: row for row in read_jsonl(source / ARTIFACTS[2]) if row["edge_id"] in EDGE_IDS}
-    selected = {link["document_id"] for link in links.values()}
-    documents = [row for row in read_jsonl(source / ARTIFACTS[0]) if row["id"] in selected]
-    chunks = [row for row in read_jsonl(source / ARTIFACTS[1]) if row["document_id"] in selected]
+    links = {row["edge_id"]: row for row in read_jsonl(source / ARTIFACTS[2]) if full or row["edge_id"] in edge_ids}
+    selected = {links[edge_id]["document_id"] for edge_id in edge_ids}
+    documents = [row for row in read_jsonl(source / ARTIFACTS[0]) if full or row["id"] in selected]
+    chunks = [row for row in read_jsonl(source / ARTIFACTS[1]) if full or row["document_id"] in selected]
+    if full:
+        for row in (*documents, *chunks):
+            row["corpus_id"] = corpus_id
     by_document = defaultdict(list)
     for row in chunks:
         by_document[row["document_id"]].append(row)
     evidence = []
-    for identifier in EDGE_IDS:
+    for identifier in edge_ids:
         edge, link = edges[identifier], links[identifier]
         chunk = exact_chunk(edge, nodes[edge["Target"]], by_document[link["document_id"]])
         if edge["evidence_url"] != chunk["source_url"]:
@@ -97,17 +105,20 @@ def build(source, output, tokenizer_path):
                 shutil.copyfile(source / path, staged / path)
         for name, records in zip(ARTIFACTS, (documents, chunks, links.values(), evidence), strict=True):
             write_jsonl(staged / name, records)
-        counts = Counter(row["kind"] for row in chunks)
+        counts = original["counts"] if full else {
+            "documents": len(documents), "chunks": len(chunks),
+            "documents_by_language": dict(Counter(row["language"] for row in documents)),
+            "chunks_by_kind": dict(Counter(row["kind"] for row in chunks)),
+            "max_embedding_tokens": max(row["token_count"] for row in chunks),
+            "documents_without_prose": sum(not any(row["kind"] == "passage" for row in rows)
+                                           for rows in by_document.values()),
+            "documents_without_infobox": 0, "documents_without_chunks": 0,
+        }
         original.update(
-            corpus_id=PHASE5_CORPUS.name, selection="phase5_reviewed_club_timeline_and_national_team_paths",
+            corpus_id=corpus_id,
+            selection="phase2_full_with_reviewed_paths" if full else "phase5_reviewed_club_timeline_and_national_team_paths",
             parent_manifest_sha256=parent_fingerprint,
-            counts={
-                "documents": len(documents), "chunks": len(chunks),
-                "documents_by_language": dict(Counter(row["language"] for row in documents)),
-                "chunks_by_kind": dict(counts), "max_embedding_tokens": max(row["token_count"] for row in chunks),
-                "documents_without_prose": sum(not any(row["kind"] == "passage" for row in rows)
-                                               for rows in by_document.values()),
-                "documents_without_infobox": 0, "documents_without_chunks": 0,
+            counts={**counts,
                 "edges_with_revision_match": len(links), "edges_with_pilot_chunk": len(evidence),
             },
             files_sha256={name: checksum(staged / name) for name in ARTIFACTS},
@@ -121,8 +132,10 @@ def build(source, output, tokenizer_path):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, default=DEFAULT_CORPUS)
-    parser.add_argument("--output", type=Path, default=PHASE5_CORPUS)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--full", action="store_true", help="Include every Phase 2 document and chunk")
     parser.add_argument("--tokenizer", type=Path, default=ROOT / "runtime/phase1/e5/tokenizer.json")
     args = parser.parse_args()
-    manifest = build(args.source, args.output, args.tokenizer)
+    output = args.output or (FULL_CORPUS if args.full else PHASE5_CORPUS)
+    manifest = build(args.source, output, args.tokenizer, full=args.full)
     print(manifest["corpus_id"], manifest["counts"])

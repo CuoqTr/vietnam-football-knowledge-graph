@@ -8,7 +8,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 from check_phase4 import ROOT, check as check_phase4, request_json
 
 
-CORPUS = "vnfootball_rag_v1_phase5"
+FULL_CORPUS_ID = "vnfootball_rag_v1_full"
 COACH = "Chu Đình Nghiêm dẫn dắt CLB Hà Nội từ năm nào đến năm nào?"
 PLAYER = "Nguyễn Văn Quyết thi đấu cho Viettel từ năm nào đến năm nào?"
 TEAM = "Những cầu thủ nào từng thuộc cùng một cấp đội tuyển với một cầu thủ từng thi đấu cho Hải Phòng?"
@@ -36,8 +36,8 @@ def validate_paths(response):
         assert path_sources == set(path["source_ids"])
 
 
-def check(url):
-    initial = check_phase4(url, CORPUS)
+def check(url, corpus_id="vnfootball_rag_v1_phase5"):
+    initial = check_phase4(url, corpus_id)
     contract = json.loads((ROOT / "contracts/qa_v1.schema.json").read_text(encoding="utf-8"))
     validator = Draft202012Validator({"$defs": contract["$defs"], "$ref": "#/$defs/response"},
                                      format_checker=FormatChecker())
@@ -54,12 +54,22 @@ def check(url):
         ("three_hop_year", {"question": TEAM, "year": 2015}, set(), ""),
         ("missing", {"question": MISSING}, set(), ""),
     ]
+    if corpus_id == FULL_CORPUS_ID:
+        strict_cases.extend([
+            ("alfred_riedl", {"question": "Năm 2008, ai từng làm HLV trưởng Hải Phòng?"}, {"E000022"}, "2008–2009"),
+            ("vuong_tien_dung", {"question": "Vương Tiến Dũng dẫn dắt Thanh Hóa từ năm nào?"},
+             {"E003584"}, "2003–2004"),
+            ("vu_tien_thanh", {"question": "Vũ Tiến Thành làm HLV trưởng Sài Gòn trong giai đoạn nào?"},
+             {"E003520"}, "2020–2021"),
+            ("hue_and_hung_yen", {"question": "Cầu thủ nào từng chơi cho cả Hưng Yên lẫn Huế?"},
+             {"E003550", "E003545"}, "bắt đầu năm 2026, chưa rõ năm kết thúc"),
+        ])
     results = {}
     for name, payload, edge_ids, expected in strict_cases:
         code, response = request_json(url, "/api/v1/ask", payload)
         assert code == 200, (name, code, response)
         validator.validate(response)
-        assert response["scope"]["corpus_id"] == CORPUS
+        assert response["scope"]["corpus_id"] == corpus_id
         assert response["status"] == ("answered" if edge_ids else "insufficient_evidence"), (name, response)
         assert {edge["id"] for edge in response["edges"]} == edge_ids, (name, response)
         if edge_ids:
@@ -84,5 +94,6 @@ def check(url):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://127.0.0.1:8012")
+    parser.add_argument("--corpus-id", default=FULL_CORPUS_ID)
     args = parser.parse_args()
-    print(json.dumps(check(args.url), ensure_ascii=False, indent=2))
+    print(json.dumps(check(args.url, args.corpus_id), ensure_ascii=False, indent=2))

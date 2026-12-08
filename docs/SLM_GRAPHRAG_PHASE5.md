@@ -26,13 +26,13 @@ Set-Location -LiteralPath 'C:\Mạng XH'
 $env:GRAPHRAG_BACKEND = 'neo4j'
 $env:GRAPHRAG_NEO4J_URI = 'bolt://127.0.0.1:7688'
 $env:NEO4J_URI = $env:GRAPHRAG_NEO4J_URI
-.\.venv\Scripts\python.exe -X utf8 -m slm_graphrag.corpus.phase5
-$env:GRAPHRAG_CORPUS_DIR = (Resolve-Path 'runtime/phase5/vnfootball_rag_v1_phase5').Path
+.\.venv\Scripts\python.exe -X utf8 -m slm_graphrag.corpus.phase5 --full
+$env:GRAPHRAG_CORPUS_DIR = (Resolve-Path 'runtime/phase5/vnfootball_rag_v1_full').Path
 .\.venv\Scripts\python.exe -X utf8 -m slm_graphrag.retrieval import --corpus $env:GRAPHRAG_CORPUS_DIR
 .\.venv\Scripts\python.exe -X utf8 -m uvicorn football_graph.chatbot.app:app --host 127.0.0.1 --port 8000
 ```
 
-`vnfootball_rag_v1_phase5` chứa 5 tài liệu, 47 đoạn và 9 quan hệ đã kiểm tra đúng revision, vai trò, CLB hoặc cấp đội tuyển và giá trị thời gian. Import dùng namespace riêng. Hàng chờ ứng viên Giai đoạn 3 vẫn được xử lý theo quy trình duyệt của giai đoạn đó.
+`vnfootball_rag_v1_full` chứa toàn bộ 555 tài liệu và 5.698 đoạn Phase 2. Corpus có 2.319 liên kết cạnh tới revision và 13 cạnh đã đối chiếu tới trường Infobox để trả lời. Neo4j tạo chỉ mục riêng cho corpus này. Chạy bộ dựng thiếu tùy chọn `--full` để tái tạo snapshot `vnfootball_rag_v1_phase5` dùng trong benchmark Giai đoạn 6.
 
 ## Kiểm thử
 

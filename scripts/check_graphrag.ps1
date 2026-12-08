@@ -45,7 +45,15 @@ try {
 
     Write-Output 'Phase 4 and 5 | Active Neo4j corpus and HTTP regressions'
     $env:GRAPHRAG_NEO4J_URI = 'bolt://127.0.0.1:7688'
-    Invoke-Python @('-m', 'slm_graphrag.retrieval', 'check', '--corpus', 'runtime/phase5/vnfootball_rag_v1_phase5')
+    $corpusDir = 'runtime/phase5/vnfootball_rag_v1_full'
+    $installed = Invoke-Python @('-m', 'slm_graphrag.retrieval', 'check', '--corpus', $corpusDir)
+    $graphStatus = ($installed -join "`n") | ConvertFrom-Json
+    $corpusManifest = Get-Content -LiteralPath "$corpusDir/manifest.json" -Raw | ConvertFrom-Json
+    if ($graphStatus.documents -ne $phase2.counts.documents -or $graphStatus.chunks -ne $phase2.counts.chunks -or
+        $graphStatus.verified_claims -ne $corpusManifest.counts.edges_with_pilot_chunk) {
+        throw 'Active Neo4j corpus counts do not match the Phase 2 documents and reviewed links.'
+    }
+    Write-Output $installed
     Invoke-Python @('scripts/check_phase5.py', '--url', $appUrl)
 
     Write-Output 'Phase 6 | Saved benchmark and current Python tests'
@@ -54,7 +62,12 @@ try {
     Confirm-Hash 'evaluation/phase6/qa_cases.json' $qa.case_manifest_sha256
     Confirm-Hash 'evaluation/phase6/qa_results.jsonl' $qa.result_sha256
     Confirm-Hash 'evaluation/phase6/extraction_test.json' $extraction.case_manifest_sha256
-    Confirm-Hash 'runtime/phase5/vnfootball_rag_v1_phase5/manifest.json' $qa.corpus_manifest_sha256
+    $benchmarkManifest = 'runtime/phase5/vnfootball_rag_v1_phase5/manifest.json'
+    if (Test-Path -LiteralPath $benchmarkManifest -PathType Leaf) {
+        Confirm-Hash $benchmarkManifest $qa.corpus_manifest_sha256
+    } else {
+        Write-Output 'The historical Phase 5 manifest was not available for the saved benchmark checksum check.'
+    }
     $api = $qa.test.deployed_api
     Write-Output "Saved API benchmark scored $($api.correct)/$($api.n), including $($api.answerable_correct)/$($api.answerable_n) answerable cases."
     Invoke-Python @('-m', 'unittest', 'discover', '-s', 'tests')

@@ -24,7 +24,7 @@ from football_graph.chatbot.graph import normalize_entity_name
 from slm_graphrag.corpus.build import BASELINE_MANIFEST, ROOT, checksum, read_json, read_jsonl, write_json, write_jsonl
 from slm_graphrag.extraction.__main__ import endpoint_json
 from slm_graphrag.retrieval.embedding import DEFAULT_MODEL_DIR, MODEL_SHA256, E5Embedder
-from slm_graphrag.retrieval.neo4j_store import VECTOR_INDEX, Neo4jEvidenceStore, connect, database_name
+from slm_graphrag.retrieval.neo4j_store import Neo4jEvidenceStore, connect, database_name
 
 
 CASES = ROOT / "evaluation/phase6/qa_cases.json"
@@ -221,7 +221,7 @@ def text_context(store, embedder, question):
         RETURN node.id AS id,document.title AS document,
                CASE WHEN node.kind='infobox' THEN node.quote ELSE node.text END AS text
         ORDER BY score DESC,id LIMIT 6
-    """, index=VECTOR_INDEX, vector=vector, corpus=store.corpus)
+    """, index=store.vector_index, vector=vector, corpus=store.corpus)
     return pack(records)
 
 

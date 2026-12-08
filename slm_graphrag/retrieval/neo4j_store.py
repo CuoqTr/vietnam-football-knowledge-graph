@@ -7,7 +7,7 @@ from pathlib import Path
 
 from neo4j import GraphDatabase
 
-from football_graph.chatbot.evidence import DATASET, load_evidence_graph
+from football_graph.chatbot.evidence import DATASET, FULL_CORPUS, load_evidence_graph
 from slm_graphrag.corpus.build import ROOT, checksum, read_json, read_jsonl
 
 from .embedding import MODEL_ID, MODEL_SHA256
@@ -16,7 +16,6 @@ from .embedding import MODEL_ID, MODEL_SHA256
 PILOT_CORPUS = ROOT / "runtime" / "phase2" / "vnfootball_rag_v1_pilot"
 VECTOR_INDEX = "rag_chunk_v1_vector"
 TEXT_INDEX = "rag_chunk_v1_text"
-INDEXES = [VECTOR_INDEX, TEXT_INDEX]
 
 
 PATH_QUERY = """
@@ -27,9 +26,9 @@ MATCH (p)<-[:SUBJECT]-(c1:RAGClaimV1 {corpus_id:$corpus,source_dataset:$dataset,
       -[:OBJECT]->(a)
 MATCH (p)<-[:SUBJECT]-(c2:RAGClaimV1 {corpus_id:$corpus,source_dataset:$dataset,review_status:'verified_pilot'})
       -[:OBJECT]->(b)
-MATCH (c1)<-[:SUPPORTS]-(s1:RAGChunkV1 {corpus_id:$corpus,kind:'infobox'})
+MATCH (c1)<-[:SUPPORTS]-(s1:RAGChunkV1|RAGFullChunkV1 {corpus_id:$corpus,kind:'infobox'})
       -[:PART_OF_DOCUMENT]->(d1:RAGDocumentV1 {corpus_id:$corpus})
-MATCH (c2)<-[:SUPPORTS]-(s2:RAGChunkV1 {corpus_id:$corpus,kind:'infobox'})
+MATCH (c2)<-[:SUPPORTS]-(s2:RAGChunkV1|RAGFullChunkV1 {corpus_id:$corpus,kind:'infobox'})
       -[:PART_OF_DOCUMENT]->(d2:RAGDocumentV1 {corpus_id:$corpus})
 WHERE e1.dataset=$dataset AND e2.dataset=$dataset
   AND e1.evidence_status='infobox_source_supported' AND e2.evidence_status='infobox_source_supported'
@@ -77,7 +76,7 @@ WITH topology,step,topology[step] AS e
 WITH topology,step,e,startNode(e) AS p,endNode(e) AS t
 MATCH (p)<-[:SUBJECT]-(c:RAGClaimV1 {corpus_id:$corpus,source_dataset:$dataset,review_status:'verified_pilot'})
       -[:OBJECT]->(t)
-MATCH (c)<-[:SUPPORTS]-(s:RAGChunkV1 {corpus_id:$corpus,kind:'infobox'})
+MATCH (c)<-[:SUPPORTS]-(s:RAGChunkV1|RAGFullChunkV1 {corpus_id:$corpus,kind:'infobox'})
       -[:PART_OF_DOCUMENT]->(d:RAGDocumentV1 {corpus_id:$corpus})
 WHERE e.dataset=$dataset AND e.evidence_status='infobox_source_supported'
   AND c.edge_id=e.id AND c.predicate=type(e) AND e.evidence_url=d.source_url
@@ -144,7 +143,7 @@ def corpus_payload(corpus: Path, embedder):
     return manifest["corpus_id"], documents, chunks, proofs, adjacent
 
 
-def install_records(tx, corpus, fingerprint, documents, chunks, proofs, adjacent):
+def install_records(tx, corpus, fingerprint, documents, chunks, proofs, adjacent, chunk_label):
     bound = tx.run("""
         MATCH (r:RAGCorpusV1 {id:$corpus}) RETURN r.manifest_sha256 AS fingerprint
     """, corpus=corpus).single()
@@ -155,28 +154,28 @@ def install_records(tx, corpus, fingerprint, documents, chunks, proofs, adjacent
         MERGE (d:RAGDocumentV1 {corpus_id:$corpus,id:row.id})
         SET d += row
     """, rows=documents, corpus=corpus).consume()
-    tx.run("""
+    tx.run(f"""
         UNWIND $rows AS row
-        MATCH (d:RAGDocumentV1 {corpus_id:$corpus,id:row.document_id})
-        MERGE (s:RAGChunkV1 {corpus_id:$corpus,id:row.id})
+        MATCH (d:RAGDocumentV1 {{corpus_id:$corpus,id:row.document_id}})
+        MERGE (s:{chunk_label} {{corpus_id:$corpus,id:row.id}})
         SET s += row
         MERGE (s)-[:PART_OF_DOCUMENT]->(d)
     """, rows=chunks, corpus=corpus).consume()
-    tx.run("""
+    tx.run(f"""
         UNWIND $rows AS row
-        MATCH (s:RAGChunkV1 {corpus_id:$corpus,id:row.left}), (t:RAGChunkV1 {corpus_id:$corpus,id:row.right})
+        MATCH (s:{chunk_label} {{corpus_id:$corpus,id:row.left}}), (t:{chunk_label} {{corpus_id:$corpus,id:row.right}})
         MERGE (s)-[:NEXT_CHUNK]->(t)
     """, rows=adjacent, corpus=corpus).consume()
-    linked = tx.run("""
+    linked = tx.run(f"""
         UNWIND $rows AS row
-        MATCH (p:VNFootballClean {dataset:$dataset,id:row.subject_id})
-              -[e {dataset:$dataset,id:row.edge_id}]->
-              (t:VNFootballClean {dataset:$dataset,id:row.object_id})
-        MATCH (s:RAGChunkV1 {corpus_id:$corpus,id:row.chunk_id})
-              -[:PART_OF_DOCUMENT]->(d:RAGDocumentV1 {corpus_id:$corpus,source_url:row.source_url})
+        MATCH (p:VNFootballClean {{dataset:$dataset,id:row.subject_id}})
+              -[e {{dataset:$dataset,id:row.edge_id}}]->
+              (t:VNFootballClean {{dataset:$dataset,id:row.object_id}})
+        MATCH (s:{chunk_label} {{corpus_id:$corpus,id:row.chunk_id}})
+              -[:PART_OF_DOCUMENT]->(d:RAGDocumentV1 {{corpus_id:$corpus,source_url:row.source_url}})
         WHERE type(e)=row.predicate AND e.evidence_status='infobox_source_supported' AND e.evidence_url=d.source_url
           AND coalesce(toString(e.start_time),'')=row.start_time AND coalesce(toString(e.end_time),'')=row.end_time
-        MERGE (c:RAGClaimV1 {corpus_id:$corpus,id:row.id})
+        MERGE (c:RAGClaimV1 {{corpus_id:$corpus,id:row.id}})
         SET c += row
         MERGE (c)-[:SUBJECT]->(p)
         MERGE (c)-[:OBJECT]->(t)
@@ -198,6 +197,14 @@ class Neo4jEvidenceStore:
         self.driver = driver
         self.database = database
         self.corpus = corpus
+        if corpus == FULL_CORPUS.name:
+            self.chunk_label = "RAGFullChunkV1"
+            self.vector_index = "rag_full_chunk_v1_vector"
+            self.text_index = "rag_full_chunk_v1_text"
+        else:
+            self.chunk_label = "RAGChunkV1"
+            self.vector_index = VECTOR_INDEX
+            self.text_index = TEXT_INDEX
 
     def read(self, query, **parameters):
         with self.driver.session(database=self.database) as session:
@@ -207,7 +214,7 @@ class Neo4jEvidenceStore:
         corpus, documents, chunks, proofs, adjacent = corpus_payload(path, embedder)
         if corpus != self.corpus:
             raise ValueError("Corpus ID differs from the selected namespace")
-        constraints = ("RAGDocumentV1", "RAGChunkV1", "RAGClaimV1")
+        constraints = ("RAGDocumentV1", self.chunk_label, "RAGClaimV1")
         with self.driver.session(database=self.database) as session:
             session.run("CREATE CONSTRAINT rag_corpus_v1 IF NOT EXISTS FOR (r:RAGCorpusV1) REQUIRE r.id IS UNIQUE").consume()
             for label in constraints:
@@ -217,13 +224,14 @@ class Neo4jEvidenceStore:
                 ).consume()
             session.execute_write(
                 install_records, corpus, checksum(path / "manifest.json"), documents, chunks, proofs, adjacent,
+                self.chunk_label,
             )
             session.run(f"""
-                CREATE VECTOR INDEX {VECTOR_INDEX} IF NOT EXISTS FOR (n:RAGChunkV1) ON (n.embedding)
+                CREATE VECTOR INDEX {self.vector_index} IF NOT EXISTS FOR (n:{self.chunk_label}) ON (n.embedding)
                 OPTIONS {{indexConfig: {{`vector.dimensions`:768,`vector.similarity_function`:'cosine'}}}}
             """).consume()
-            session.run(f"CREATE FULLTEXT INDEX {TEXT_INDEX} IF NOT EXISTS FOR (n:RAGChunkV1) ON EACH [n.text]").consume()
-            for name in INDEXES:
+            session.run(f"CREATE FULLTEXT INDEX {self.text_index} IF NOT EXISTS FOR (n:{self.chunk_label}) ON EACH [n.text]").consume()
+            for name in (self.vector_index, self.text_index):
                 session.run("CALL db.awaitIndex($name, 60)", name=name).consume()
         return self.check(checksum(path / "manifest.json"))
 
@@ -231,13 +239,14 @@ class Neo4jEvidenceStore:
         records = self.read("""
             MATCH (r:RAGCorpusV1 {id:$corpus,manifest_sha256:$fingerprint,dataset:$dataset})
             RETURN COUNT { MATCH (:RAGDocumentV1 {corpus_id:$corpus}) } AS documents,
-                   COUNT { MATCH (:RAGChunkV1 {corpus_id:$corpus}) } AS chunks,
+                   COUNT { MATCH (:RAGChunkV1|RAGFullChunkV1 {corpus_id:$corpus}) } AS chunks,
                    COUNT { MATCH (:RAGClaimV1 {corpus_id:$corpus,review_status:'verified_pilot'}) } AS verified_claims,
                    COUNT { MATCH (:VNFootballClean {dataset:$dataset}) } AS baseline_nodes,
                    COUNT { MATCH ()-[e {dataset:$dataset}]->() } AS baseline_edges
         """, corpus=self.corpus, fingerprint=fingerprint, dataset=DATASET)
-        state = self.read("SHOW INDEXES YIELD name,state WHERE name IN $names RETURN name,state", names=INDEXES)
-        if not records or not records[0]["verified_claims"] or {r["name"] for r in state if r["state"] == "ONLINE"} != set(INDEXES):
+        indexes = [self.vector_index, self.text_index]
+        state = self.read("SHOW INDEXES YIELD name,state WHERE name IN $names RETURN name,state", names=indexes)
+        if not records or not records[0]["verified_claims"] or {r["name"] for r in state if r["state"] == "ONLINE"} != set(indexes):
             raise ValueError("Neo4j GraphRAG corpus is unavailable or its indexes are not online")
         return {**records[0], "indexes": {r["name"]: r["state"] for r in state}, "corpus_id": self.corpus}
 
@@ -249,12 +258,12 @@ class Neo4jEvidenceStore:
             CALL db.index.vector.queryNodes($index,$limit,$vector) YIELD node,score
             WHERE node.corpus_id=$corpus
             RETURN node.id AS id,score ORDER BY score DESC,id
-        """, index=VECTOR_INDEX, limit=limit, vector=vector, corpus=self.corpus)
+        """, index=self.vector_index, limit=limit, vector=vector, corpus=self.corpus)
         text_hits = self.read("""
             CALL db.index.fulltext.queryNodes($index,$terms,{limit:$limit}) YIELD node,score
             WHERE node.corpus_id=$corpus
             RETURN node.id AS id,score ORDER BY score DESC,id
-        """, index=TEXT_INDEX, terms=terms, limit=limit, corpus=self.corpus) if terms else []
+        """, index=self.text_index, terms=terms, limit=limit, corpus=self.corpus) if terms else []
         ranks = Counter()
         for hits in (vector_hits, text_hits):
             for position, hit in enumerate(hits, 1):

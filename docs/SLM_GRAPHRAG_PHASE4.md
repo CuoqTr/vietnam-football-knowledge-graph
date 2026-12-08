@@ -25,8 +25,8 @@ Chạy từ `C:\Mạng XH`. Hai chỉ mục phải báo `ONLINE`, với **1.130 
 
 ```powershell
 Set-Location -LiteralPath 'C:\Mạng XH'
-.\.venv\Scripts\python.exe -X utf8 -m slm_graphrag.retrieval check --corpus 'runtime/phase5/vnfootball_rag_v1_phase5'
-.\.venv\Scripts\python.exe -X utf8 scripts\check_phase4.py --url 'http://127.0.0.1:8000' --corpus-id vnfootball_rag_v1_phase5
+.\.venv\Scripts\python.exe -X utf8 -m slm_graphrag.retrieval check --corpus 'runtime/phase5/vnfootball_rag_v1_full'
+.\.venv\Scripts\python.exe -X utf8 scripts\check_phase4.py --url 'http://127.0.0.1:8000' --corpus-id vnfootball_rag_v1_full
 ```
 
 Lệnh kiểm thử HTTP xác minh hai endpoint, schema phản hồi, hướng duyệt, hai nguồn, bộ lọc năm và giới hạn hop.

@@ -25,6 +25,7 @@ BASELINE = ROOT / "football_graph" / "cleaned_2026_11_09"
 BASELINE_MANIFEST = ROOT / "evaluation" / "phase1" / "baseline_manifest.json"
 DEFAULT_CORPUS = ROOT / "runtime" / "phase2" / "vnfootball_rag_v1"
 PHASE5_CORPUS = ROOT / "runtime" / "phase5" / "vnfootball_rag_v1_phase5"
+FULL_CORPUS = PHASE5_CORPUS.with_name("vnfootball_rag_v1_full")
 INFOBOX_ROLES = {
     "PLAYED_FOR": ("years", "clubs", "Club"),
     "HEAD_COACH_OF": ("manageryears", "managerclubs", "Club"),

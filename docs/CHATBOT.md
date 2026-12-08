@@ -5,7 +5,7 @@ Dùng [hướng dẫn chạy và duyệt SLM–GraphRAG](SLM_GRAPHRAG.md) để 
 ## Các chế độ hỏi đáp
 
 - **Tự động** truy vấn dataset Neo4j `vn_football_clean_20261109` gồm 1.130 nút, 13.380 quan hệ. Hỗ trợ hồ sơ cầu thủ, HLV, CLB, đội tuyển, lịch sử thi đấu, CLB chung và đường nối hai thực thể tối đa bốn cạnh. Nếu tên mơ hồ, chatbot có thể đưa ra các nút để người dùng chọn.
-- **Chỉ dẫn chứng (1–3 hop)** dùng corpus hiện tại gồm 5 tài liệu, 47 đoạn và 9 quan hệ đã đối chiếu. Hỗ trợ các mẫu câu về mốc thời gian ở CLB, hai CLB một cầu thủ từng thi đấu và đường đi từ CLB qua cấp đội tuyển. Mỗi cạnh trên đường đi có nguồn và revision tương ứng.
+- **Chỉ dẫn chứng (1–3 hop)** dùng `vnfootball_rag_v1_full`, gồm toàn bộ 555 tài liệu và 5.698 đoạn từ Phase 2. Hiện có 13 quan hệ đã đối chiếu tới trường Infobox. Hỗ trợ các mẫu câu về mốc thời gian ở CLB, hai CLB một cầu thủ từng thi đấu và đường đi từ CLB qua cấp đội tuyển. Mỗi cạnh trên đường đi có nguồn và revision tương ứng.
 - Với câu hỏi thời gian và hai CLB, **Tự động** ưu tiên trích đoạn đã đối chiếu rồi có thể tra tiếp hồ sơ Neo4j. Các bản ghi nền có liên kết nguồn hoặc trạng thái rà soát tùy trường hợp. Giao diện hiển thị mốc đã biết và báo những mốc còn trống.
 
 Có thể thử câu hỏi ngay từ các nút mẫu trên giao diện. Mỗi ca được mô tả cùng kết quả mong đợi trong [bảng câu hỏi duyệt](SLM_GRAPHRAG.md#so-sánh-chế-độ-trên-chatbot).
