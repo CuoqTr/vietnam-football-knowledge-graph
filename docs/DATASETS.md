@@ -23,6 +23,13 @@ Các thư mục dưới đây là những phiên bản khác nhau. Không cộng
 - `cleaned_2026_11_09/vn_football_nodes_clean.csv`: 1.130 nút.
 - `cleaned_2026_11_09/vn_football_edges_clean.csv`: 13.380 cạnh.
 - `clean_neo4j/stats.json`: kết quả phân tích và xác minh sau nhập Neo4j.
+- `clean_neo4j/neo4j_csv_comparison.csv`: kết quả so sánh từng node/edge, từng thuộc tính CSV ánh xạ, nhãn node, đầu mút và loại quan hệ với Neo4j. Chạy công cụ chỉ đọc dưới đây để cập nhật:
+
+  ```powershell
+  python football_graph\clean_neo4j\compare_clean_neo4j.py --uri bolt://127.0.0.1:7687 --uri bolt://127.0.0.1:7688
+  ```
+
+  Mỗi dòng ghi ID, kết quả, trường sai khác cùng JSON phía CSV và Neo4j; các bản ghi thiếu/thừa/trùng cũng được ghi lại. Công cụ không ghi dữ liệu vào Neo4j.
 - Có 2.319 cạnh `infobox_source_supported`; chuẩn hóa không đồng nghĩa đã kiểm chứng độ chính xác toàn mạng.
 - Các phần báo cáo mới: `chuong-5-neo4j.typ`, `chuong-6-7-neo4j.typ`, `chuong-8-ket-luan.typ` cùng các mục ghi 1.130 nút/13.380 cạnh.
 - `bao_cao_typst/ban-xem.typ` hiện vẫn include `chuong-5-7.typ` của bản cũ. Không dùng PDF `chuong-5-7.pdf` để đại diện bộ mới nếu chưa biên dịch lại tài liệu chính.
@@ -45,3 +52,23 @@ Các số này được đọc từ `assignment_network_v2/stats.json` khi tổ 
 Để chạy lại chính xác pipeline, bàn giao riêng bản sao `pipeline_data/pages/` rồi khôi phục đúng đường dẫn. Muốn chạy toàn bộ bộ kiểm thử lịch sử còn cần khôi phục hai thư mục `assignment_network/`, `assignment_network_v2/` từ máy gốc; bản GitHub chỉ hướng dẫn chạy kiểm thử trích xuất độc lập với hai snapshot này. Cache hỗ trợ tiếp tục thu thập nhưng không thay thế bản chụp nguồn. Trước khi chạy lệnh dựng lại, sao lưu các CSV hiện có.
 
 Hai CSV điện ảnh trước đây ở gốc được chuyển vào `archive/legacy_wiki/`; không sử dụng làm đầu vào bóng đá.
+
+## Lấy mẫu phân tầng và đánh giá thủ công
+
+Chạy từ thư mục gốc để lấy mẫu riêng trong từng `node_status` và `evidence_status`. Mặc định dùng mức tin cậy Wilson 95%, sai số mục tiêu ±10% cho mỗi status (97 mẫu/status theo giả định bảo thủ p=0,5); nếu status có ít hơn 97 bản ghi thì lấy toàn bộ. Seed 42 giúp tái lập kết quả:
+
+```powershell
+python football_graph\sample_verdict.py
+```
+
+Hai CSV mẫu và `verdict_sampling_plan.csv` nằm trong `football_graph/verdict_sample/`. Plan ghi kích thước quần thể, số mẫu, mức tin cậy, sai số và cách lấy mẫu của từng status. Cột `Human_Verdict` để trống để người rà soát điền `0` (sai) hoặc `1` (đúng). Có thể đổi seed hoặc yêu cầu sai số ±5%:
+
+```powershell
+python football_graph\sample_verdict.py --margin-of-error 0.05 --seed 20261206
+```
+
+Sau khi điền đủ `Human_Verdict` trong cả hai CSV mẫu, tính tỷ lệ đúng và khoảng Wilson 95% riêng cho từng status:
+
+```powershell
+python football_graph\score_verdict_sample.py
+```

@@ -1,0 +1,170 @@
+﻿Id,Label,entity_type,has_player_role,has_coach_role,Wikipedia_URL,node_status,original_node_ids,is_isolated,Human_Verdict
+P00154,Mạc Hồng Quân,Person,true,false,https://vi.wikipedia.org/wiki/M%E1%BA%A1c_H%E1%BB%93ng_Qu%C3%A2n,article_resolved_not_fact_checked,P00154,false,1
+CLB00109,Tây Ninh,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_T%C3%A2y_Ninh,article_resolved_not_fact_checked,CLB00109,false,1
+P00501,Đỗ Văn Thuận,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_V%C4%83n_Thu%E1%BA%ADn,article_resolved_not_fact_checked,P00501,false,1
+P00437,Văn Thị Thanh,Person,true,false,https://vi.wikipedia.org/wiki/V%C4%83n_Th%E1%BB%8B_Thanh,article_resolved_not_fact_checked,P00437,false,0
+P00389,Trần Phước Thọ,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Ph%C6%B0%E1%BB%9Bc_Th%E1%BB%8D,article_resolved_not_fact_checked,P00389,false,1
+P00211,Nguyễn Nam Anh,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Nam_Anh,article_resolved_not_fact_checked,P00211,false,1
+P00134,Lê Xuân Hùng,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_Xu%C3%A2n_H%C3%B9ng,article_resolved_not_fact_checked,P00134,false,1
+P00103,Lê Phước Nhật Quang,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_Ph%C6%B0%E1%BB%9Bc_Nh%E1%BA%ADt_Quang,article_resolved_not_fact_checked,P00103,false,1
+P00807,Trần Thị Phương Thảo,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%E1%BB%8B_Ph%C6%B0%C6%A1ng_Th%E1%BA%A3o,article_resolved_not_fact_checked,P00807,false,1
+DTQG00005,Đội tuyển bóng đá U-20 quốc gia Việt Nam,NationalTeam,false,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-20_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked,DTQG00005,false,1
+DTQG00001,Đội tuyển bóng đá U-19 quốc gia Việt Nam,NationalTeam,false,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_U-19_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,article_resolved_not_fact_checked,DTQG00001,false,1
+P00116,Lê Trung Tuyến,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_Trung_Tuy%E1%BA%BFn,article_resolved_not_fact_checked,P00116,false,1
+P00378,Trần Minh Quang,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Minh_Quang,article_resolved_not_fact_checked,P00378,false,0
+P00410,Trần Đức Dương,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_%C4%90%E1%BB%A9c_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked,P00410,false,1
+PHLV00081,Trịnh Quốc Hưng,Person,true,true,https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_Qu%E1%BB%91c_H%C6%B0ng,article_resolved_not_fact_checked,PHLV00081,false,1
+CLB00113,Than Quảng Ninh,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh,article_resolved_not_fact_checked,CLB00113,false,1
+P00335,Phạm Hải Nam,Person,true,false,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_H%E1%BA%A3i_Nam,article_resolved_not_fact_checked,P00335,false,1
+P00802,Trần Thị Duyên,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%E1%BB%8B_Duy%C3%AAn,article_resolved_not_fact_checked,P00802,false,1
+P00383,Trần Mạnh Hùng,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_M%E1%BA%A1nh_H%C3%B9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked,P00383,false,1
+P00868,Cù Thị Huỳnh Như,Person,true,false,https://vi.wikipedia.org/wiki/C%C3%B9_Th%E1%BB%8B_Hu%E1%BB%B3nh_Nh%C6%B0,article_resolved_not_fact_checked,P00868,false,1
+P00507,Dení Jr,Person,true,false,https://vi.wikipedia.org/wiki/Den%C3%ADlson_Pereira_J%C3%BAnior,article_resolved_not_fact_checked,P00507,false,1
+CLB00033,Đồng Nai,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_%C4%90%E1%BB%93ng_Nai,article_resolved_not_fact_checked,CLB00033,false,1
+P00253,Suleiman Oladoja Abdullahi,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Trung_%C4%90%E1%BA%A1i_D%C6%B0%C6%A1ng,article_resolved_not_fact_checked,P00253,false,1
+P00808,Nguyễn Thị Vạn,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_V%E1%BA%A1n,article_resolved_not_fact_checked,P00808,false,1
+P00635,Dugary Ndabashinze,Person,true,false,https://vi.wikipedia.org/wiki/Dugary_Ndabashinze,article_resolved_not_fact_checked,P00635,false,1
+P00244,Nguyễn Thái Sung,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A1i_Sung,article_resolved_not_fact_checked,P00244,false,1
+P00370,Trần Công Minh,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_C%C3%B4ng_Minh,article_resolved_not_fact_checked,P00370,false,0
+P00628,Vladimir Siladji,Person,true,false,https://vi.wikipedia.org/wiki/Vladimir_Sila%C4%91i,article_resolved_not_fact_checked,P00628,false,1
+P00114,Lê Thanh Phong,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_Thanh_Phong_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked,P00114,false,1
+P00720,Nguyễn Thị Tuyết Ngân,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Tuy%E1%BA%BFt_Ng%C3%A2n,article_resolved_not_fact_checked,P00720,false,1
+P00123,Lê Văn Sáu,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_S%C3%A1u,article_resolved_not_fact_checked,P00123,false,1
+P00676,Luizão,Person,true,false,https://vi.wikipedia.org/wiki/Luiz%C3%A3o,article_resolved_not_fact_checked,P00676,false,1
+P00643,Júlio César,Person,true,false,https://vi.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_Bas%C3%ADlio_da_Silva,article_resolved_not_fact_checked,P00643,false,1
+P00477,Đào Văn Nam,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_V%C4%83n_Nam,article_resolved_not_fact_checked,P00477,false,1
+P00013,Bùi Tiến Sinh,Person,true,false,https://vi.wikipedia.org/wiki/B%C3%B9i_Ti%E1%BA%BFn_Sinh,article_resolved_not_fact_checked,P00013,false,1
+P00893,Bùi Sỹ Thành,Person,true,false,https://vi.wikipedia.org/wiki/B%C3%B9i_S%E1%BB%B9_Th%C3%A0nh,article_resolved_not_fact_checked,P00893,true,1
+P00181,Nguyễn Hùng Anh,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%C3%B9ng_Anh,article_resolved_not_fact_checked,P00181,false,1
+P00717,Huỳnh Như,Person,true,false,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Nh%C6%B0,article_resolved_not_fact_checked,P00717,false,1
+P00086,Khổng Minh Gia Bảo,Person,true,false,https://vi.wikipedia.org/wiki/Kh%E1%BB%95ng_Minh_Gia_B%E1%BA%A3o,article_resolved_not_fact_checked,P00086,false,1
+P00538,François Endene,Person,true,false,https://vi.wikipedia.org/wiki/Fran%C3%A7ois_Endene,article_resolved_not_fact_checked,P00538,false,1
+P00681,Evaldo Goncalves,Person,true,false,https://vi.wikipedia.org/wiki/Evaldo_Goncalves,article_resolved_not_fact_checked,P00681,false,1
+P00321,Phan Thanh Giang,Person,true,false,https://vi.wikipedia.org/wiki/Phan_Thanh_Giang,article_resolved_not_fact_checked,P00321,false,1
+P00067,Huỳnh Quang Thanh,Person,true,false,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_Quang_Thanh,article_resolved_not_fact_checked,P00067,false,1
+P00018,Bùi Văn Hiếu,Person,true,false,https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%83n_Hi%E1%BA%BFu,article_resolved_not_fact_checked,P00018,false,1
+P00398,Trần Văn Công,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_C%C3%B4ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked,P00398,false,1
+P00530,Milan MakarićМилан Макарић,Person,true,false,https://vi.wikipedia.org/wiki/Milan_Makari%C4%87,article_resolved_not_fact_checked,P00530,false,1
+P00088,Lâm Anh Quang,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%A2m_Anh_Quang,article_resolved_not_fact_checked,P00088,false,1
+P00131,Lê Văn Đô,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_%C4%90%C3%B4,article_resolved_not_fact_checked,P00131,false,1
+P00879,Frans Putros,Person,true,false,https://vi.wikipedia.org/wiki/Frans_Putros,article_resolved_not_fact_checked,P00879,false,1
+P00688,Kim Dongsu,Person,true,false,https://vi.wikipedia.org/wiki/Kim_Dongsu,article_resolved_not_fact_checked,P00688,false,1
+P00260,Nguyễn Trọng Đại,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_%C4%90%E1%BA%A1i,article_resolved_not_fact_checked,P00260,false,1
+P00699,Kevin Felida,Person,true,false,https://vi.wikipedia.org/wiki/Kevin_Felida,article_resolved_not_fact_checked,P00699,false,1
+P00668,Andre Fagan,Person,true,false,https://vi.wikipedia.org/wiki/Andre_Diego_Fagan,article_resolved_not_fact_checked,P00668,false,1
+P00358,Thái Bá Đạt,Person,true,false,https://vi.wikipedia.org/wiki/Th%C3%A1i_B%C3%A1_%C4%90%E1%BA%A1t,article_resolved_not_fact_checked,P00358,false,1
+P00482,Đặng Ngọc Tuấn,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Ng%E1%BB%8Dc_Tu%E1%BA%A5n,article_resolved_not_fact_checked,P00482,false,1
+P00071,Huỳnh Tấn Sinh,Person,true,false,https://vi.wikipedia.org/wiki/Hu%E1%BB%B3nh_T%E1%BA%A5n_Sinh,article_resolved_not_fact_checked,P00071,false,1
+P00277,Nguyễn Văn Sang,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Sang_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked,P00277,false,1
+P00261,Nguyễn Tuấn Anh,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tu%E1%BA%A5n_Anh_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked,P00261,false,1
+P00907,Wesley Natã,Person,true,false,https://vi.wikipedia.org/wiki/Wesley_Nat%C3%A3,article_resolved_not_fact_checked,P00907,false,1
+P00719,Nguyễn Thanh Huyền,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Huy%E1%BB%81n,article_resolved_not_fact_checked,P00719,false,1
+P00488,Đặng Văn Robert,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_V%C4%83n_Robert,article_resolved_not_fact_checked,P00488,false,1
+P00380,Trần Minh Vương,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Minh_V%C6%B0%C6%A1ng,article_resolved_not_fact_checked,P00380,false,1
+P00603,Ryan Ha,Person,true,false,https://vi.wikipedia.org/wiki/Ryan_Ha,article_resolved_not_fact_checked,P00603,false,1
+P00039,Dương Văn Pho,Person,true,false,https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_V%C4%83n_Pho,article_resolved_not_fact_checked,P00039,false,1
+P00402,Trần Văn Đạt,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_%C4%90%E1%BA%A1t,article_resolved_not_fact_checked,P00402,false,1
+P00585,Luiz Antônio de Souza Soares,Person,true,false,https://vi.wikipedia.org/wiki/Luiz_Ant%C3%B4nio,article_resolved_not_fact_checked,P00585,false,1
+P00764,Bùi Thị Thúy,Person,true,false,https://vi.wikipedia.org/wiki/B%C3%B9i_Th%E1%BB%8B_Th%C3%BAy,article_resolved_not_fact_checked,P00764,false,1
+P00484,Đặng Quang Huy,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Quang_Huy,article_resolved_not_fact_checked,P00484,false,1
+P00060,Hoàng Vũ Samson,Person,true,false,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_V%C5%A9_Samson,article_resolved_not_fact_checked,P00060,false,1
+P00361,Trương Công Thao,Person,true,false,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_C%C3%B4ng_Th%E1%BA%A3o,article_resolved_not_fact_checked,P00361,false,1
+P00583,Igor Jelić,Person,true,false,https://vi.wikipedia.org/wiki/Igor_Jeli%C4%87,article_resolved_not_fact_checked,P00583,false,1
+P00364,Trương Văn Thiết,Person,true,false,https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_V%C4%83n_Thi%E1%BA%BFt,article_resolved_not_fact_checked,P00364,false,1
+PHLV00069,Phạm Thành Lương,Person,true,true,https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Th%C3%A0nh_L%C6%B0%C6%A1ng,article_resolved_not_fact_checked,PHLV00069,false,1
+P00753,Đinh Thị Kim Huế,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90inh_Th%E1%BB%8B_Kim_Hu%E1%BA%BF,article_resolved_not_fact_checked,P00753,false,1
+P00891,"João Pedro (cầu thủ bóng đá, sinh ngày 13 tháng 11 năm 1996)",Person,true,false,https://vi.wikipedia.org/wiki/Jo%C3%A3o_Pedro_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_ng%C3%A0y_13_th%C3%A1ng_11_n%C4%83m_1996%29,article_resolved_not_fact_checked,P00891,true,1
+P00218,Nguyễn Phi Hoàng,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Phi_Ho%C3%A0ng,article_resolved_not_fact_checked,P00218,false,1
+P00478,Đậu Quang Hưng,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BA%ADu_Quang_H%C6%B0ng,article_resolved_not_fact_checked,P00478,false,1
+P00441,Vũ Hữu Quý,Person,true,false,https://vi.wikipedia.org/wiki/V%C5%A9_H%E1%BB%AFu_Qu%C3%BD,article_resolved_not_fact_checked,P00441,false,1
+P00474,Đàm Tiến Dũng,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%C3%A0m_Ti%E1%BA%BFn_D%C5%A9ng,article_resolved_not_fact_checked,P00474,false,1
+P00820,Đinh Thị Thùy Dung,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90inh_Th%E1%BB%8B_Th%C3%B9y_Dung,article_resolved_not_fact_checked,P00820,false,1
+P00760,Khổng Thị Hằng,Person,true,false,https://vi.wikipedia.org/wiki/Kh%E1%BB%95ng_Th%E1%BB%8B_H%E1%BA%B1ng,article_resolved_not_fact_checked,P00760,false,1
+P00682,Damoth Thongkhamsavath,Person,true,false,https://vi.wikipedia.org/wiki/Damoth_Thongkhamsavath,article_resolved_not_fact_checked,P00682,false,1
+P00209,Nguyễn Mạnh Dũng,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_M%E1%BA%A1nh_D%C5%A9ng_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1981%29,article_resolved_not_fact_checked,P00209,false,1
+PHLV00090,Vương Tiến Dũng,Person,true,true,https://vi.wikipedia.org/wiki/V%C6%B0%C6%A1ng_Ti%E1%BA%BFn_D%C5%A9ng,article_resolved_not_fact_checked,PHLV00090,false,1
+PHLV00057,Nhan Thiện Nhân,Person,true,true,https://vi.wikipedia.org/wiki/Nhan_Thi%E1%BB%87n_Nh%C3%A2n,article_resolved_not_fact_checked,PHLV00057,false,1
+P00111,Lê Sỹ Minh,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_S%E1%BB%B9_Minh,article_resolved_not_fact_checked,P00111,false,1
+P00021,Bùi Vĩ Hào,Person,true,false,https://vi.wikipedia.org/wiki/B%C3%B9i_V%C4%A9_H%C3%A0o,article_resolved_not_fact_checked,P00021,false,1
+P00150,Mai Xuân Hợp,Person,true,false,https://vi.wikipedia.org/wiki/Mai_Xu%C3%A2n_H%E1%BB%A3p,article_resolved_not_fact_checked,P00150,false,0
+P00239,Nguyễn Thanh Tuấn,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Tu%E1%BA%A5n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%2C_sinh_1997%29,article_resolved_not_fact_checked,P00239,false,1
+P00254,Nguyễn Trần Việt Cường,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BA%A7n_Vi%E1%BB%87t_C%C6%B0%E1%BB%9Dng,article_resolved_not_fact_checked,P00254,false,1
+P00055,Hoàng Trung Anh,Person,true,false,https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Trung_Anh,article_resolved_not_fact_checked,P00055,false,1
+P00731,Nguyễn Thị Minh Nguyệt,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Minh_Nguy%E1%BB%87t_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,article_resolved_not_fact_checked,P00731,false,1
+P00723,Quách Thu Em,Person,true,false,https://vi.wikipedia.org/wiki/Qu%C3%A1ch_Thu_Em,article_resolved_not_fact_checked,P00723,false,1
+PHLV00003,Chu Đình Nghiêm,Person,true,true,https://vi.wikipedia.org/wiki/Chu_%C4%90%C3%ACnh_Nghi%C3%AAm,article_resolved_not_fact_checked,PHLV00003,false,1
+P00450,Vũ Viết Triều,Person,true,false,https://vi.wikipedia.org/wiki/V%C5%A9_Vi%E1%BA%BFt_Tri%E1%BB%81u,article_resolved_not_fact_checked,P00450,false,1
+CLB00054,Hồng Lĩnh Hà Tĩnh,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%E1%BB%93ng_L%C4%A9nh_H%C3%A0_T%C4%A9nh,article_resolved_not_fact_checked,CLB00054,false,1
+P00160,Nguyễn Anh Hùng,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Anh_H%C3%B9ng,article_resolved_not_fact_checked,P00160,false,1
+P00900,Ngân Thị Thanh Hiếu,Person,true,false,https://vi.wikipedia.org/wiki/Ng%C3%A2n_Th%E1%BB%8B_Thanh_Hi%E1%BA%BFu,needs_entity_type_review,P00900,false,1
+P00897,Đào Thị Miện,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_Th%E1%BB%8B_Mi%E1%BB%87n,needs_entity_type_review,P00897,false,1
+P00872,Lê Thị Bảo Trâm,Person,true,false,https://vi.wikipedia.org/wiki/L%C3%AA_Th%E1%BB%8B_B%E1%BA%A3o_Tr%C3%A2m,needs_entity_type_review,P00872,false,1
+P00890,Quách Thành Lai,Person,true,false,https://vi.wikipedia.org/wiki/Qu%C3%A1ch_Th%C3%A0nh_Lai,needs_entity_type_review,P00890,false,0
+CLB00069,Mancons Sài Gòn,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Mancons_S%C3%A0i_G%C3%B2n,needs_entity_type_review,CLB00069,false,1
+DTQG00012,Đội tuyển bóng đá quốc gia Việt Nam Cộng hòa,NationalTeam,false,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam_C%E1%BB%99ng_h%C3%B2a,needs_entity_type_review,DTQG00012,false,1
+HLV00004,Philippe Troussier,Person,false,true,https://vi.wikipedia.org/wiki/Philippe_Troussier,needs_entity_type_review,HLV00004,false,0
+P00896,Phùng Thị Minh Nguyệt,Person,true,false,https://vi.wikipedia.org/wiki/Ph%C3%B9ng_Th%E1%BB%8B_Minh_Nguy%E1%BB%87t,needs_entity_type_review,P00896,true,1
+P00924,Nguyễn Thị Bích Tuyền,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_B%C3%ADch_Tuy%E1%BB%81n,needs_entity_type_review,P00924,true,0
+CLB00024,Công an Thanh Hóa,Club,false,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_Thanh_H%C3%B3a,needs_entity_type_review,CLB00024,false,1
+P00899,Nguyễn Thị Hiền,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Hi%E1%BB%81n_%28c%E1%BA%A7u_th%E1%BB%A7_b%C3%B3ng_%C4%91%C3%A1%29,needs_entity_type_review,P00899,false,1
+P00892,Trần Thị Kim Hồng,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%E1%BB%8B_Kim_H%E1%BB%93ng,needs_entity_type_review,P00892,true,1
+CLB00096,Quy Nhơn United,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Quy_Nh%C6%A1n_United,needs_identity_review,CLB00096,false,1
+CLB00018,Cảng Sài Gòn,Club,false,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_C%E1%BA%A3ng_S%C3%A0i_G%C3%B2n,needs_identity_review,CLB00018,false,1
+CLB00048,Hàng không Việt Nam,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%C3%A0ng_kh%C3%B4ng_Vi%E1%BB%87t_Nam,needs_identity_review,CLB00048,false,1
+CLB00127,Trẻ Thành phố Hồ Chí Minh,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Tr%E1%BA%BB_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh,needs_identity_review,CLB00127,false,1
+CLB00025,Công an Thành phố Hồ Chí Minh,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh_%281975%29,needs_identity_review,CLB00025,false,1
+CLB00020,Công an Hà Nội,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_H%C3%A0_N%E1%BB%99i,needs_identity_review,CLB00020,false,1
+CLB00078,Phố Hiến,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ph%E1%BB%91_Hi%E1%BA%BFn,needs_identity_review,CLB00078,false,1
+CLB00080,Phù Đổng Ninh Bình,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ph%C3%B9_%C4%90%E1%BB%95ng_Ninh_B%C3%ACnh,needs_identity_review,CLB00080,false,1
+CLB00008,Bình Minh Sài Gòn,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_Minh_S%C3%A0i_G%C3%B2n,needs_identity_review,CLB00008,false,1
+CLB00045,Hải Nam Vĩnh Yên Vĩnh Phúc,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_H%E1%BA%A3i_Nam_V%C4%A9nh_Y%C3%AAn_V%C4%A9nh_Ph%C3%BAc,needs_identity_review,CLB00045,false,1
+CLB00086,PVF–CAND B,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_PVF%E2%80%93CAND_B,needs_identity_review,CLB00086,false,1
+CLB00006,Bình Định,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_%C4%90%E1%BB%8Bnh,needs_identity_review,CLB00006;CLB00126,false,1
+CLB00119,Thanh niên Thành phố Hồ Chí Minh,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Thanh_ni%C3%AAn_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh,needs_identity_review,CLB00119,false,1
+CLB00023,Công an nhân dân,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_an_nh%C3%A2n_d%C3%A2n_%282018%29,needs_identity_review,CLB00023,false,1
+CLB00034,Đồng Tháp,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_%C4%90%E1%BB%93ng_Th%C3%A1p,needs_identity_review,CLB00034,false,1
+CLB00073,Ninh Bình,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Ninh_B%C3%ACnh_%282015%29,needs_identity_review,CLB00073,false,1
+CLB00101,SHB Đà Nẵng B,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_SHB_%C4%90%C3%A0_N%E1%BA%B5ng_B,needs_identity_review,CLB00101,false,1
+CLB00085,PVF-CAND,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_PVF-CAND,needs_identity_review,CLB00085,false,1
+CLB00108,Tây Nguyên Gia Lai,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_T%C3%A2y_Nguy%C3%AAn_Gia_Lai,needs_identity_review,CLB00108,false,1
+CLB00090,Quân khu 5,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Qu%C3%A2n_khu_5,needs_identity_review,CLB00090,false,1
+CLB00120,Becamex Thành phố Hồ Chí Minh,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Becamex_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh,needs_identity_review,CLB00120,false,1
+CLB00007,Bình Dương,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_B%C3%ACnh_D%C6%B0%C6%A1ng,needs_identity_review,CLB00007,false,1
+PHLV00102,Chukiat Noosarung,Person,true,true,https://vi.wikipedia.org/wiki/Chukiat_Noosarung,needs_source_resolution,PHLV00102,false,1
+CLB00059,Khách sạn Khải Hoàn,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%C3%B4_b%C3%B3ng_%C4%91%C3%A1_Kh%C3%A1ch_s%E1%BA%A1n_Kh%E1%BA%A3i_Ho%C3%A0n,needs_source_resolution,CLB00059,false,1
+PHLV00107,Worrawoot Srimaka,Person,true,true,https://vi.wikipedia.org/wiki/Worrawoot_Srimaka,needs_source_resolution,PHLV00107,false,1
+P00916,Antonio Morić,Person,true,false,https://vi.wikipedia.org/wiki/Antonio_Mori%C4%87,needs_source_resolution,P00916,true,1
+CLB00036,Gia Định,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Gia_%C4%90%E1%BB%8Bnh,needs_source_resolution,CLB00036,false,1
+CLB00068,Luxury Hạ Long,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Luxury_H%E1%BA%A1_Long,needs_source_resolution,CLB00068,false,1
+P00922,Đỗ Mạnh Dũng,Person,true,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%97_M%E1%BA%A1nh_D%C5%A9ng,needs_source_resolution,P00922,true,1
+P00648,Therdsak Chaiman,Person,true,false,https://vi.wikipedia.org/wiki/Therdsak_Chaiman,needs_source_resolution,P00648,false,0
+CLB00117,Thanh niên Sài Gòn,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Thanh_ni%C3%AAn_S%C3%A0i_G%C3%B2n,needs_source_resolution,CLB00117,false,1
+CLB00128,Trùng Khánh Lực Phàm,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Tr%C3%B9ng_Kh%C3%A1nh_L%E1%BB%B1c_Ph%C3%A0m,needs_source_resolution,CLB00128,false,1
+PHLV00099,Sakda Joemdee,Person,true,true,https://vi.wikipedia.org/wiki/Sakda_Joemdee,needs_source_resolution,PHLV00099,false,1
+PHLV00095,Niweat Siriwong,Person,true,true,https://vi.wikipedia.org/wiki/Niweat_Siriwong,needs_source_resolution,PHLV00095,false,1
+CLB00121,Thanh Tuấn,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Thanh_Tu%E1%BA%A5n,needs_source_resolution,CLB00121,false,1
+DTQG00008,Đội tuyển bóng đá Olympic quốc gia Việt Nam,NationalTeam,false,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_tuy%E1%BB%83n_b%C3%B3ng_%C4%91%C3%A1_Olympic_qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam,needs_source_resolution,DTQG00008,false,0
+CLB00099,Sanat Naft Abadan,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_B%C3%B3ng_%C4%91%C3%A1_Sanat_Naft_Abadan,needs_source_resolution,CLB00099,false,1
+CLB00061,Khon Kaen United,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Khon_Kaen_United,needs_source_resolution,CLB00061,false,1
+P00836,Trần Duy Quang,Person,true,false,https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Duy_Quang,needs_source_resolution,P00836,false,1
+P00659,Melquiades,Person,true,false,https://vi.wikipedia.org/wiki/Melquiades_Candelario_Gomez,needs_source_resolution,P00659,false,1
+CLB00079,Phong Phú Hà Nam,Club,false,false,https://vi.wikipedia.org/wiki/CLB_Phong_Ph%C3%BA_H%C3%A0_Nam,needs_source_resolution,CLB00079,false,1
+CLB00097,Rèn Luyện Sức Khỏe,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_R%C3%A8n_Luy%E1%BB%87n_S%E1%BB%A9c_Kh%E1%BB%8Fe,needs_source_resolution,CLB00097,false,1
+CLB00088,Quân khu 3,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Qu%C3%A2n_khu_3,needs_source_resolution,CLB00088,false,1
+CLB00112,Thâm Quyến,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Th%C3%A2m_Quy%E1%BA%BFn,needs_source_resolution,CLB00112,false,1
+P00831,Brandon Mc,Person,true,false,https://vi.wikipedia.org/wiki/Brandon_McDonald_%28b%C3%B3ng_%C4%91%C3%A1%29,needs_source_resolution,P00831,false,1
+CLB00014,Bưu điện Thành phố Hồ Chí Minh,Club,false,false,https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99i_b%C3%B3ng_%C4%91%C3%A1_B%C6%B0u_%C4%91i%E1%BB%87n_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh,needs_source_resolution,CLB00014,false,1
+CLB00035,FC Công,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_FC_C%C3%B4ng,needs_source_resolution,CLB00035,false,1
+P00713,Nguyễn Kiên Quyết,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ki%C3%AAn_Quy%E1%BA%BFt,needs_source_resolution,P00713,false,1
+P00876,Ricardo Andrade,Person,true,false,https://vi.wikipedia.org/wiki/Ricardo_Andrade,needs_source_resolution,P00876,false,1
+P00834,Nguyễn Trọng Phi,Person,true,false,https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%E1%BB%8Dng_Phi,needs_source_resolution,P00834,false,1
+CLB00013,Bưu Điện,Club,false,false,https://vi.wikipedia.org/wiki/B%C6%B0u_%C4%90i%E1%BB%87n,needs_source_resolution,CLB00013,false,1
+P00833,Luciano Silva,Person,true,false,https://vi.wikipedia.org/wiki/Luciano_Silva_da_Silva,needs_source_resolution,P00833,false,1
+CLB00129,Trường Giang Gia Định,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Tr%C6%B0%E1%BB%9Dng_Giang_Gia_%C4%90%E1%BB%8Bnh,needs_source_resolution,CLB00129,false,1
+PHLV00094,Pipat Thonkanya,Person,true,true,https://vi.wikipedia.org/wiki/Pipat_Thonkanya,needs_source_resolution,PHLV00094,false,1
+P00905,Yotsakorn Burapha,Person,true,false,https://vi.wikipedia.org/wiki/Yotsakorn_Burapha,needs_source_resolution,P00905,true,0
+P00726,Hồ Văn Tú,Person,true,false,https://vi.wikipedia.org/wiki/H%E1%BB%93_V%C4%83n_T%C3%BA,needs_source_resolution,P00726,false,1
+P00569,Choketawee Promrut,Person,true,false,https://vi.wikipedia.org/wiki/Choketawee_Promrut,needs_source_resolution,P00569,false,1
+CLB00027,Công nhân Bia Đỏ,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_C%C3%B4ng_nh%C3%A2n_Bia_%C4%90%E1%BB%8F,needs_source_resolution,CLB00027,false,1
+CLB00065,Lên Chân FC,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_L%C3%AAn_Ch%C3%A2n_FC,needs_source_resolution,CLB00065,false,1
+CLB00084,PSM Makassar,Club,false,false,https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_PSM_Makassar,needs_source_resolution,CLB00084,false,1

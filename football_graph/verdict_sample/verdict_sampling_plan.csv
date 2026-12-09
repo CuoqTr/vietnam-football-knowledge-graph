@@ -1,0 +1,10 @@
+﻿record_type,source_csv,stratum_field,status,population_size,sample_size,wilson_target_sample_size,confidence_level,margin_of_error,seed,sampling_method
+node,vn_football_nodes_clean.csv,node_status,article_resolved_not_fact_checked,1058,97,97,0.95,0.1,42,random
+node,vn_football_nodes_clean.csv,node_status,needs_entity_type_review,12,12,97,0.95,0.1,42,census
+node,vn_football_nodes_clean.csv,node_status,needs_identity_review,22,22,97,0.95,0.1,42,census
+node,vn_football_nodes_clean.csv,node_status,needs_source_resolution,38,38,97,0.95,0.1,42,census
+relationship,vn_football_edges_clean.csv,evidence_status,infobox_source_supported,2319,97,97,0.95,0.1,42,random
+relationship,vn_football_edges_clean.csv,evidence_status,needs_evidence,9782,97,97,0.95,0.1,42,random
+relationship,vn_football_edges_clean.csv,evidence_status,needs_identity_review,1249,97,97,0.95,0.1,42,random
+relationship,vn_football_edges_clean.csv,evidence_status,nlp_evidence_needs_review,6,6,97,0.95,0.1,42,census
+relationship,vn_football_edges_clean.csv,evidence_status,source_evidence_needs_review,24,24,97,0.95,0.1,42,census

@@ -1,0 +1,323 @@
+﻿Id,Source,Target,Type,relation,original_relation,original_edge_ids,evidence_status,review_reason,evidence_url,start_time,end_time,time_status,Human_Verdict
+E000526,P00060,CLB00113,Directed,PLAYED_FOR,Thi đấu tại CLB,E000526,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75531449,2008,2008,source_interval,1
+E000249,P00032,CLB00031,Directed,LOANED_TO,Cho mượn giữa các CLB,E000249,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75585016,2016,2016,source_interval,1
+E002363,P00291,CLB00130,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E002363,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75375839,,,unknown,1
+E000559,P00063,CLB00029,Directed,LOANED_TO,Cho mượn giữa các CLB,E000559,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75638295,2021,2021,source_interval,1
+E003569,P00454,CLB00049,Directed,LOANED_TO,Cho mượn giữa các CLB,E003569,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75665608,2023,2023,source_interval,1
+E001760,P00206,CLB00063,Directed,LOANED_TO,Cho mượn giữa các CLB,E001760,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325905,2023,2024,source_interval,1
+E002040,P00245,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002040,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75684472,2023,2026,source_interval,1
+E003366,P00431,DTQG00004,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003366,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75586814,2017,2018,source_interval,1
+E001584,P00187,CLB00122,Directed,PLAYED_FOR,Thi đấu tại CLB,E001584,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75522870,2021,,source_interval,1
+E003741,P00472,CLB00130,Directed,PLAYED_FOR,Thi đấu tại CLB,E003741,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325933,2020,,source_interval,1
+E001009,P00112,CLB00038,Directed,PLAYED_FOR,Thi đấu tại CLB,E001009,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=74912241,2007,2008,source_interval,1
+E003269,P00420,CLB00033,Directed,PLAYED_FOR,Thi đấu tại CLB,E003269,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75452470,2016,2016,source_interval,1
+E001792,P00209,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001792,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75367887,2010,2014,source_interval,1
+E003273,P00420,CLB00071,Directed,PLAYED_FOR,Thi đấu tại CLB,E003273,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75452470,2023,,source_interval,1
+E002850,P00349,CLB00029,Directed,PLAYED_FOR,Thi đấu tại CLB,E002850,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75446992,2022,,source_interval,1
+E001428,PHLV00036,CLB00105,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E001428,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325926,2000,2002,source_interval,1
+E000745,P00082,CLB00105,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E000745,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75428355,2019,2022,source_interval,1
+E000762,P00085,CLB00122,Directed,PLAYED_FOR,Thi đấu tại CLB,E000762,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75174367,2022,,source_interval,1
+E002987,P00366,CLB00029,Directed,PLAYED_FOR,Thi đấu tại CLB,E002987,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75344520,2013,2015,source_interval,1
+E002511,P00310,DTQG00006,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002511,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75348524,2012,2012,source_interval,1
+E002939,P00361,CLB00132,Directed,PLAYED_FOR,Thi đấu tại CLB,E002939,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=74387097,2011,2012,source_interval,1
+E002870,P00352,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002870,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75483444,2022,2024,source_interval,1
+E003231,P00411,CLB00038,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E003231,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75534068,2012,2017,source_interval,1
+E000433,P00049,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000433,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75651675,2014,2014,source_interval,1
+E000772,P00086,CLB00087,Directed,PLAYED_FOR,Thi đấu tại CLB,E000772,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75486958,2024,2025,source_interval,1
+E000479,P00056,CLB00016,Directed,PLAYED_FOR,Thi đấu tại CLB,E000479,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75239052,2017,2019,source_interval,1
+E002821,PHLV00071,CLB00105,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E002821,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75673211,1996,1998,source_interval,1
+E002422,P00298,CLB00114,Directed,PLAYED_FOR,Thi đấu tại CLB,E002422,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75344468,2020,2020,source_interval,1
+E000844,P00094,CLB00064,Directed,PLAYED_FOR,Thi đấu tại CLB,E000844,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75623665,2026,,source_interval,1
+E001821,P00213,CLB00082,Directed,LOANED_TO,Cho mượn giữa các CLB,E001821,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75591978,2023,2023,source_interval,1
+E001438,PHLV00036,CLB00054,Directed,HEAD_COACH_OF,Huấn luyện tại CLB,E001438,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325926,2025,2026,source_interval,1
+E003710,P00469,CLB00031,Directed,LOANED_TO,Cho mượn giữa các CLB,E003710,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75638326,,,multiple_intervals_see_evidence,1
+E003102,P00390,CLB00122,Directed,PLAYED_FOR,Thi đấu tại CLB,E003102,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75651637,2021,2026,source_interval,1
+E001096,P00120,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001096,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75684466,2024,2026,source_interval,1
+E002933,P00360,DTQG00004,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002933,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75412279,2011,2014,source_interval,1
+E001389,P00158,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001389,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75686159,2026,,source_interval,1
+E003203,P00405,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003203,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75519102,2015,2015,source_interval,1
+E001834,P00214,CLB00029,Directed,PLAYED_FOR,Thi đấu tại CLB,E001834,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=74531421,2011,2013,source_interval,1
+E000600,P00067,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000600,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325959,2005,2014,source_interval,1
+E003074,P00385,CLB00105,Directed,PLAYED_FOR,Thi đấu tại CLB,E003074,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75549420,2012,2019,source_interval,1
+E003806,P00482,CLB00098,Directed,PLAYED_FOR,Thi đấu tại CLB,E003806,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75646222,2021,2022,source_interval,1
+E000766,P00085,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000766,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75174367,2022,2026,source_interval,1
+E000403,P00046,CLB00071,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E000403,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=74978679,2005,2007,source_interval,1
+E003751,P00473,DTQG00005,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003751,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75583186,2017,2017,source_interval,1
+E000104,P00013,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000104,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75326019,2018,2019,source_interval,1
+E000741,P00081,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000741,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75654823,2015,2017,source_interval,1
+E001751,P00205,CLB00054,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E001751,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75326192,2022,,source_interval,0
+E001259,P00143,CLB00066,Directed,LOANED_TO,Cho mượn giữa các CLB,E001259,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325898,2017,2017,source_interval,1
+E002847,P00348,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002847,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75510890,2018,2019,source_interval,1
+E003367,P00431,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003367,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75586814,2019,2021,source_interval,1
+E003335,P00428,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003335,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75449331,2011,2012,source_interval,1
+E001582,P00186,CLB00055,Directed,PLAYED_FOR,Thi đấu tại CLB,E001582,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75326004,2022,,source_interval,1
+E002809,P00343,CLB00098,Directed,PLAYED_FOR,Thi đấu tại CLB,E002809,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325900,2021,2022,source_interval,1
+E000460,PHLV00014,CLB00114,Directed,PLAYED_FOR,Thi đấu tại CLB,E000460,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75452103,2005,2008,source_interval,1
+E001252,P00141,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001252,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75692020,2026,,source_interval,1
+E002656,P00328,CLB00046,Directed,PLAYED_FOR,Thi đấu tại CLB,E002656,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75630343,2015,2021,source_interval,1
+E000011,P00002,CLB00071,Directed,PLAYED_FOR,Thi đấu tại CLB,E000011,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75326356,2025,,source_interval,1
+E002741,PHLV00067,CLB00087,Directed,PLAYED_FOR,Thi đấu tại CLB,E002741,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75676884,2005,2007,source_interval,1
+E001937,P00230,CLB00114,Directed,PLAYED_FOR,Thi đấu tại CLB,E001937,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75651296,2020,,source_interval,1
+E003151,P00397,CLB00055,Directed,PLAYED_FOR,Thi đấu tại CLB,E003151,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75326049,2022,,source_interval,1
+E002089,PHLV00048,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002089,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75336459,2001,2004,source_interval,1
+E002937,P00360,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002937,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75412279,2023,,source_interval,1
+E003848,P00487,CLB00105,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E003848,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75665543,2010,2020,source_interval,1
+E003371,P00432,CLB00029,Directed,PLAYED_FOR,Thi đấu tại CLB,E003371,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=74814646,2020,,source_interval,1
+E001191,P00133,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001191,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=74838332,2011,2011,source_interval,1
+E001426,P00163,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001426,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75650579,2008,2008,source_interval,1
+E002176,P00262,CLB00052,Directed,PLAYED_FOR,Thi đấu tại CLB,E002176,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75456226,2010,2014,source_interval,1
+E001606,P00188,DTQG00004,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001606,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75358973,2015,2019,source_interval,1
+E000459,P00053,DTQG00010,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000459,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75452102,2016,2017,source_interval,1
+E003759,P00474,CLB00114,Directed,PLAYED_FOR,Thi đấu tại CLB,E003759,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75452545,2022,2023,source_interval,1
+E000481,P00056,CLB00046,Directed,PLAYED_FOR,Thi đấu tại CLB,E000481,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75239052,2019,2020,source_interval,1
+E002273,P00277,CLB00055,Directed,PLAYED_FOR,Thi đấu tại CLB,E002273,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75326017,2021,,source_interval,1
+E000446,P00052,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000446,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75591957,2026,,source_interval,1
+E000400,PHLV00013,DTQG00011,Directed,HEAD_COACH_OF,Huấn luyện đội tuyển quốc gia,E000400,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75661025,2023,2024,source_interval,1
+E003296,P00423,CLB00056,Directed,PLAYED_FOR,Thi đấu tại CLB,E003296,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75623894,2025,2026,source_interval,1
+E003481,PHLV00088,CLB00109,Directed,PLAYED_FOR,Thi đấu tại CLB,E003481,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325940,2014,2016,source_interval,1
+E003679,P00465,CLB00114,Directed,PLAYED_FOR,Thi đấu tại CLB,E003679,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75445343,,,multiple_intervals_see_evidence,1
+E001208,P00136,CLB00105,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E001208,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75535533,2017,2024,source_interval,1
+E000444,P00052,CLB00055,Directed,PLAYED_FOR,Thi đấu tại CLB,E000444,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75591957,2023,,source_interval,1
+E003518,HLV00007,DTQG00003,Directed,ASSISTANT_COACH_OF,Trợ lý huấn luyện đội tuyển quốc gia,E003518,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=74829870,1995,2003,source_interval,1
+E000631,P00070,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000631,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75635385,2016,2017,source_interval,1
+E001404,PHLV00034,CLB00066,Directed,PLAYED_FOR,Thi đấu tại CLB,E001404,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75695692,2021,2022,source_interval,1
+E000535,P00060,CLB00114,Directed,PLAYED_FOR,Thi đấu tại CLB,E000535,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75531449,2020,2021,source_interval,1
+E000530,P00060,CLB00012,Directed,PLAYED_FOR,Thi đấu tại CLB,E000530,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75531449,2018,2018,source_interval,1
+E001742,PHLV00042,CLB00029,Directed,PLAYED_FOR,Thi đấu tại CLB,E001742,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75631510,2010,2015,source_interval,1
+E002829,PHLV00071,CLB00105,Directed,HEAD_COACH_OF,Huấn luyện tại CLB,E002829,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75673211,2020,2021,source_interval,1
+E000928,P00103,CLB00055,Directed,PLAYED_FOR,Thi đấu tại CLB,E000928,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75326001,2022,,source_interval,1
+E001809,P00211,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001809,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75452231,2011,2012,source_interval,1
+E000307,P00036,CLB00071,Directed,PLAYED_FOR,Thi đấu tại CLB,E000307,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75638301,2023,2026,source_interval,1
+E000643,P00072,CLB00066,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E000643,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325925,2005,2012,source_interval,1
+E002919,PHLV00073,CLB00122,Directed,ASSISTANT_COACH_OF,Trợ lý huấn luyện tại CLB,E002919,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75375813,2021,2022,source_interval,1
+E003906,P00499,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003906,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75369599,2019,2020,source_interval,1
+E003625,P00461,CLB00016,Directed,PLAYED_FOR,Thi đấu tại CLB,E003625,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75369597,2016,2016,source_interval,1
+E002288,PHLV00053,DTQG00002,Directed,ASSISTANT_COACH_OF,Trợ lý huấn luyện đội tuyển quốc gia,E002288,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75375954,2013,2013,source_interval,1
+E001902,P00224,DTQG00005,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001902,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75680446,2024,2026,source_interval,1
+E001524,P00178,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001524,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75650749,2016,2017,source_interval,1
+E002276,P00278,CLB00038,Directed,PLAYED_FOR,Thi đấu tại CLB,E002276,infobox_source_supported,,https://vi.wikipedia.org/w/index.php?oldid=75325795,2021,2024,source_interval,1
+E007373,PHLV00059,P00142,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E007373,needs_evidence,not_independently_verified,,,,unknown,1
+E007814,PHLV00039,P00473,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E007814,needs_evidence,not_independently_verified,,,,unknown,1
+E009953,P00276,P00538,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009953,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E005607,PHLV00066,P00065,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005607,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E008379,PHLV00002,P00033,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E008379,needs_evidence,not_independently_verified,,,,unknown,1
+E010976,P00501,P00640,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010976,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E008645,P00013,P00393,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E008645,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E004650,PHLV00090,P00067,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E004650,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E001002,CLB00113,CLB00071,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001002,needs_evidence,missing_player_event_and_time;not_independently_verified,,,,unknown,0
+E010993,P00392,P00643,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010993,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E012793,PHLV00053,P00810,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E012793,needs_evidence,not_independently_verified,,,,unknown,1
+E005101,PHLV00027,P00288,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005101,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E004662,PHLV00011,P00496,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E004662,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E012377,PHLV00059,P00716,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E012377,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,1
+E006955,PHLV00039,PHLV00015,Directed,PROMOTED_PLAYER,Đôn lên đội 1,E006955,needs_evidence,not_independently_verified,,,,unknown,0
+E011842,PHLV00073,P00551,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E011842,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007808,PHLV00013,P00473,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E007808,needs_evidence,not_independently_verified,,,,unknown,1
+E005633,PHLV00073,P00010,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005633,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E009183,P00288,P00420,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009183,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E004589,PHLV00005,P00342,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E004589,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007465,PHLV00022,P00261,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E007465,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E009519,P00183,P00427,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009519,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E008133,PHLV00009,P00082,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E008133,needs_evidence,not_independently_verified,,,,unknown,1
+E006047,PHLV00062,P00320,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006047,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E010662,P00323,P00607,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010662,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E012469,PHLV00059,P00735,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E012469,needs_evidence,not_independently_verified,,,,unknown,1
+E008420,PHLV00059,P00385,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E008420,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E012231,PHLV00003,P00671,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E012231,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E000851,CLB00038,CLB00105,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000851,needs_evidence,missing_player_event_and_time;not_independently_verified,,,,unknown,0
+E012655,PHLV00012,P00780,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E012655,needs_evidence,not_independently_verified,,,,unknown,0
+E008369,PHLV00022,P00306,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E008369,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,1
+E005160,PHLV00086,P00002,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005160,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E005663,PHLV00061,P00286,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005663,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007796,PHLV00061,P00172,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E007796,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E005354,PHLV00003,P00241,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005354,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E005216,PHLV00025,P00264,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005216,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E012633,PHLV00006,P00768,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E012633,needs_evidence,not_independently_verified,,,,unknown,1
+E006009,PHLV00073,P00315,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006009,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007926,PHLV00009,P00021,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E007926,needs_evidence,not_independently_verified,,,,unknown,1
+E008080,PHLV00013,P00239,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E008080,needs_evidence,not_independently_verified,,,,unknown,1
+E006913,PHLV00053,P00383,Directed,PROMOTED_PLAYER,Đôn lên đội 1,E006913,needs_evidence,not_independently_verified,,,,unknown,1
+E009082,P00387,P00411,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009082,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E006798,PHLV00061,P00228,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006798,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007788,PHLV00009,P00431,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E007788,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,1
+E011834,PHLV00061,P00547,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E011834,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E011529,P00426,P00695,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E011529,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E007577,PHLV00009,P00448,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E007577,needs_evidence,not_independently_verified,,,,unknown,1
+E004294,PHLV00075,P00199,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E004294,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E004975,PHLV00023,P00211,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E004975,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E010420,P00066,P00586,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010420,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E007997,PHLV00009,P00138,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E007997,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,1
+E004172,PHLV00059,P00380,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E004172,needs_evidence,not_independently_verified,,,,unknown,1
+E000350,CLB00071,CLB00098,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000350,needs_evidence,missing_player_event_and_time;not_independently_verified,,,,unknown,0
+E008929,P00001,P00032,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E008929,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E005606,PHLV00093,P00065,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005606,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007754,HLV00006,P00339,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E007754,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E006110,PHLV00039,P00480,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006110,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E010723,P00451,P00611,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010723,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E012607,PHLV00039,P00765,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E012607,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E010489,P00426,PHLV00097,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010489,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E012758,PHLV00022,P00806,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E012758,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,1
+E001016,P00112,CLB00038,Directed,LOANED_TO,Cho mượn giữa các CLB,E001016,needs_evidence,not_independently_verified,,,,unknown,1
+E005295,PHLV00027,P00352,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005295,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E004695,PHLV00013,P00078,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E004695,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E005905,PHLV00054,PHLV00046,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005905,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E012507,HLV00006,P00745,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E012507,needs_evidence,not_independently_verified,,,,unknown,0
+E003971,P00060,CLB00114,Directed,LOANED_TO,Cho mượn giữa các CLB,E003971,needs_evidence,not_independently_verified,,,,unknown,1
+E009514,P00239,P00323,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009514,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E013163,P00011,PHLV00105,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E013163,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E012621,PHLV00061,P00766,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E012621,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E005889,HLV00007,P00463,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005889,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E010523,P00445,P00599,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010523,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E005551,PHLV00061,P00413,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005551,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E004117,P00286,CLB00060,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004117,needs_evidence,not_independently_verified,,,,unknown,1
+E008514,HLV00006,P00244,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E008514,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,1
+E009439,PHLV00019,PHLV00093,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009439,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E004063,P00205,CLB00029,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004063,needs_evidence,not_independently_verified,,,,unknown,1
+E009327,P00043,P00309,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009327,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E006904,PHLV00061,P00469,Directed,PROMOTED_PLAYER,Đôn lên đội 1,E006904,needs_evidence,not_independently_verified,,,,unknown,1
+E007551,PHLV00053,P00209,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E007551,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E005147,PHLV00039,P00003,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005147,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E009259,P00128,PHLV00026,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E009259,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E012742,PHLV00022,P00803,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E012742,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E010129,P00408,P00554,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010129,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E005995,PHLV00065,P00145,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005995,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007341,PHLV00013,P00017,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E007341,needs_evidence,not_independently_verified,,,,unknown,1
+E006125,PHLV00041,PHLV00024,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006125,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E006363,PHLV00075,PHLV00049,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006363,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E010231,P00470,P00571,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010231,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E002581,CLB00066,CLB00001,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002581,needs_evidence,missing_player_event_and_time;not_independently_verified,,,,unknown,0
+E006401,PHLV00007,P00160,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006401,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E008907,P00170,P00452,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E008907,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E010216,P00568,P00680,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E010216,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,1
+E007528,PHLV00032,PHLV00045,Directed,CALLED_UP_PLAYER,Triệu tập đội tuyển quốc gia,E007528,needs_evidence,not_independently_verified,,,,unknown,1
+E007834,PHLV00012,PHLV00050,Directed,FAVORED_IN_NATIONAL_TEAM,Trọng dụng đội tuyển quốc gia,E007834,needs_evidence,not_independently_verified;missing_operational_definition_and_usage_data,,,,unknown,0
+E006071,PHLV00053,P00057,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E006071,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E005234,PHLV00016,P00141,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E005234,needs_evidence,needs_shared_team_and_overlapping_dates;not_independently_verified,,,,unknown,0
+E003141,P00395,CLB00023,Directed,LOANED_TO,Cho mượn giữa các CLB,E003141,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000256,CLB00046,CLB00080,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000256,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E003785,P00478,CLB00120,Directed,PLAYED_FOR,Thi đấu tại CLB,E003785,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E001665,P00197,CLB00080,Directed,PLAYED_FOR,Thi đấu tại CLB,E001665,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001425,CLB00098,CLB00006,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001425;E001466,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E003681,P00465,CLB00006,Directed,PLAYED_FOR,Thi đấu tại CLB,E003681,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002861,CLB00120,CLB00038,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002861,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E002501,CLB00124,CLB00073,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002501,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E001704,CLB00025,CLB00018,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001704,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E001666,CLB00071,CLB00080,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001666,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E000158,P00020,CLB00020,Directed,PLAYED_FOR,Thi đấu tại CLB,E000158,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001374,CLB00080,CLB00025,Directed,LOAN_BETWEEN_CLUBS,Cho mượn giữa các CLB,E001374,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E003238,CLB00020,CLB00056,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E003238,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E002714,PHLV00066,DTQG00012,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002714,needs_identity_review,unresolved_node_source,https://vi.wikipedia.org/w/index.php?oldid=75376001,,,multiple_intervals_see_evidence,1
+E002164,P00260,CLB00036,Directed,PLAYED_FOR,Thi đấu tại CLB,E002164,needs_identity_review,not_independently_verified;unresolved_node_source,,,,unknown,0
+E000474,CLB00109,CLB00073,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000474,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E002165,CLB00046,CLB00036,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002165,needs_identity_review,missing_player_event_and_time;not_independently_verified;unresolved_node_source,,,,unknown,0
+E002887,CLB00071,CLB00007,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002887,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E004093,PHLV00048,CLB00018,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004093,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003251,CLB00054,CLB00080,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E003251,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E011067,P00096,PHLV00099,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E011067,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E002725,P00336,CLB00020,Directed,PLAYED_FOR,Thi đấu tại CLB,E002725,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000175,P00022,CLB00080,Directed,PLAYED_FOR,Thi đấu tại CLB,E000175,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000737,P00081,CLB00120,Directed,PLAYED_FOR,Thi đấu tại CLB,E000737,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002024,CLB00006,CLB00098,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002024,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E001265,CLB00018,CLB00052,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001265,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E012869,P00461,P00834,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E012869,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E002076,P00250,CLB00025,Directed,PLAYED_FOR,Thi đấu tại CLB,E002076,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000255,P00032,CLB00080,Directed,PLAYED_FOR,Thi đấu tại CLB,E000255,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000711,CLB00033,CLB00120,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000711,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E012989,PHLV00100,PHLV00107,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E012989,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E003511,P00448,CLB00080,Directed,LOANED_TO,Cho mượn giữa các CLB,E003511,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002831,P00345,DTQG00012,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002831,needs_identity_review,unresolved_node_source,https://vi.wikipedia.org/w/index.php?oldid=75545874,1953,1965,source_interval,1
+E002586,PHLV00060,CLB00069,Directed,HEAD_COACH_OF,Huấn luyện tại CLB,E002586,needs_identity_review,unresolved_node_source,https://vi.wikipedia.org/w/index.php?oldid=75442390,2016,2017,source_interval,1
+E003521,HLV00007,CLB00120,Directed,HEAD_COACH_OF,Huấn luyện tại CLB,E003521,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E013355,P00763,P00899,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E013355,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E004106,P00269,DTQG00008,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E004106,needs_identity_review,not_independently_verified;unresolved_node_source,,,,unknown,1
+E003166,CLB00122,CLB00023,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E003166,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E012860,P00605,P00833,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E012860,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E001367,P00156,CLB00080,Directed,LOANED_TO,Cho mượn giữa các CLB,E001367,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001988,CLB00034,CLB00109,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001988,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E000301,CLB00015,CLB00034,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000301,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E000017,CLB00006,CLB00120,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000017,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E004179,P00396,CLB00007,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004179,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E011140,P00396,P00659,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E011140,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,0
+E001401,PHLV00034,CLB00007,Directed,PLAYED_FOR,Thi đấu tại CLB,E001401,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003000,P00368,CLB00078,Directed,PLAYED_FOR,Thi đấu tại CLB,E003000,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003483,CLB00109,CLB00080,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E003483,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E000476,CLB00073,CLB00114,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000476,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E002723,CLB00119,CLB00052,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002723,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E000799,P00089,CLB00085,Directed,PLAYED_FOR,Thi đấu tại CLB,E000799,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002447,P00301,CLB00023,Directed,PLAYED_FOR,Thi đấu tại CLB,E002447,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E004079,P00234,CLB00023,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004079,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E002554,P00318,CLB00025,Directed,PLAYED_FOR,Thi đấu tại CLB,E002554,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003308,PHLV00082,CLB00018,Directed,PLAYED_FOR,Thi đấu tại CLB,E003308,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002707,P00333,CLB00034,Directed,PLAYED_FOR,Thi đấu tại CLB,E002707,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003276,P00421,CLB00006,Directed,PLAYED_FOR,Thi đấu tại CLB,E003276,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002396,P00295,CLB00006,Directed,PLAYED_FOR,Thi đấu tại CLB,E002396,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E011626,P00192,P00713,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E011626,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E000805,P00089,CLB00120,Directed,PLAYED_FOR,Thi đấu tại CLB,E000805,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E001371,P00156,CLB00080,Directed,PLAYED_FOR,Thi đấu tại CLB,E001371,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003392,PHLV00084,CLB00024,Directed,YOUTH_TRAINED_AT,Đào tạo trẻ tại CLB,E003392,needs_identity_review,unresolved_node_source,https://vi.wikipedia.org/w/index.php?oldid=75406781,1986,1986,source_interval,1
+E003120,P00392,CLB00023,Directed,PLAYED_FOR,Thi đấu tại CLB,E003120,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E001215,P00137,CLB00080,Directed,PLAYED_FOR,Thi đấu tại CLB,E001215,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E012170,PHLV00079,P00659,Directed,COACHED_PLAYER,Chịu sự chỉ đạo của HLV,E012170,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E002448,CLB00046,CLB00023,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002448,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E003300,P00424,CLB00020,Directed,PLAYED_FOR,Thi đấu tại CLB,E003300,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E011412,P00681,PHLV00099,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E011412,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E000014,P00003,CLB00006,Directed,PLAYED_FOR,Thi đấu tại CLB,E000014,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002482,P00307,CLB00025,Directed,PLAYED_FOR,Thi đấu tại CLB,E002482,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002261,P00274,CLB00018,Directed,PLAYED_FOR,Thi đấu tại CLB,E002261,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001555,P00183,CLB00034,Directed,PLAYED_FOR,Thi đấu tại CLB,E001555,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003468,P00444,CLB00120,Directed,PLAYED_FOR,Thi đấu tại CLB,E003468,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E012867,P00834,PHLV00056,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E012867,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,1
+E013356,P00764,P00899,Undirected,TEAMMATE_AT_CLUB,Đồng đội tại CLB,E013356,needs_identity_review,needs_shared_team_and_overlapping_dates;not_independently_verified;unresolved_node_source,,,,unknown,0
+E002681,PHLV00064,CLB00120,Directed,ASSISTANT_COACH_OF,Trợ lý huấn luyện tại CLB,E002681,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E003729,P00470,CLB00007,Directed,PLAYED_FOR,Thi đấu tại CLB,E003729,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003551,CLB00119,CLB00056,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E003551,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E003553,P00452,CLB00020,Directed,PLAYED_FOR,Thi đấu tại CLB,E003553,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001579,CLB00062,CLB00034,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001579,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E004103,P00264,CLB00007,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004103,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E003819,P00484,CLB00120,Directed,PLAYED_FOR,Thi đấu tại CLB,E003819,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E001175,P00132,CLB00007,Directed,PLAYED_FOR,Thi đấu tại CLB,E001175,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000569,CLB00052,CLB00007,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000569,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E002224,PHLV00049,CLB00073,Directed,HEAD_COACH_OF,Huấn luyện tại CLB,E002224,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E004138,P00320,CLB00020,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004138,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E002740,CLB00020,CLB00052,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E002740,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E000618,P00069,CLB00120,Directed,PLAYED_FOR,Thi đấu tại CLB,E000618,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001825,P00213,CLB00073,Directed,PLAYED_FOR,Thi đấu tại CLB,E001825,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E002570,P00320,CLB00020,Directed,LOANED_TO,Cho mượn giữa các CLB,E002570,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001686,PHLV00040,CLB00018,Directed,PLAYED_FOR,Thi đấu tại CLB,E001686,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E001424,P00163,CLB00006,Directed,PLAYED_FOR,Thi đấu tại CLB,E001424,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000954,P00105,CLB00020,Directed,PLAYED_FOR,Thi đấu tại CLB,E000954,needs_identity_review,ambiguous_club_identity,,,,unknown,1
+E000161,P00020,CLB00120,Directed,PLAYED_FOR,Thi đấu tại CLB,E000161,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E000308,CLB00006,CLB00071,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E000308;E001235,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E001912,CLB00050,CLB00007,Directed,TRANSFER_BETWEEN_CLUBS,Chuyển nhượng giữa các CLB,E001912,needs_identity_review,ambiguous_club_identity;missing_player_event_and_time,,,,unknown,0
+E003826,PHLV00093,CLB00018,Directed,HEAD_COACH_OF,Huấn luyện tại CLB,E003826,needs_identity_review,ambiguous_club_identity,,,,unknown,0
+E004145,P00336,CLB00052,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004145,nlp_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75693168,2023,,source_interval,1
+E004003,P00107,CLB00029,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004003,nlp_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75635564,2024,,source_interval,1
+E004143,P00333,CLB00054,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004143,nlp_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75430174,,,unknown,1
+E004039,PHLV00036,CLB00001,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004039,nlp_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75325926,2014,,source_interval,1
+E004199,P00440,CLB00114,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004199,nlp_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75544778,,,unknown,1
+E004065,P00210,CLB00056,Directed,TRANSFERRED_TO,Chuyển nhượng giữa các CLB,E004065,nlp_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75695127,2026,,source_interval,1
+E002117,P00254,DTQG00011,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002117,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75510822,2016,2016,source_interval,1
+E001939,P00230,DTQG00010,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001939,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75651296,2012,2013,source_interval,1
+E001591,P00187,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001591,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75522870,2021,2023,source_interval,1
+E001493,P00173,DTQG00004,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001493,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75608479,2014,2015,source_interval,1
+E000311,P00036,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000311,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75638301,2011,2013,source_interval,1
+E001261,P00143,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001261,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75325898,2015,,source_interval,1
+E002011,P00240,DTQG00011,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002011,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75325913,2013,2013,source_interval,1
+E004037,P00162,DTQG00005,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E004037,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75638375,2022,2024,source_interval,1
+E001550,P00182,DTQG00011,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001550,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75631478,2009,2010,source_interval,1
+E004070,P00221,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E004070,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75618379,2014,2017,source_interval,1
+E001938,P00230,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001938,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75651296,2010,2011,source_interval,1
+E001827,P00213,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001827,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75591978,2022,2023,source_interval,1
+E002371,P00292,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002371,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75638358,2022,2022,source_interval,1
+E003900,P00498,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003900,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75673590,2017,2019,source_interval,1
+E002039,P00245,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E002039,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75684472,2019,2022,source_interval,1
+E003749,P00473,DTQG00011,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003749,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75583186,2017,2017,source_interval,1
+E000877,P00098,DTQG00002,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000877,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75369610,2011,2013,source_interval,1
+E001897,P00223,DTQG00003,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001897,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75375808,2009,2009,source_interval,1
+E003654,P00463,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003654,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75574896,2016,2017,source_interval,1
+E001590,P00187,DTQG00011,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001590,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75522870,2017,2018,source_interval,1
+E000978,P00109,DTQG00004,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E000978,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75694146,2018,2019,source_interval,1
+E004080,P00235,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E004080,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75638363,2022,2023,source_interval,1
+E003935,P00027,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E003935,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75535028,2022,2025,source_interval,1
+E001923,P00227,DTQG00001,Directed,NATIONAL_TEAM_AFFILIATION,Triệu tập đội tuyển quốc gia,E001923,source_evidence_needs_review,not_independently_verified,https://vi.wikipedia.org/w/index.php?oldid=75651238,2022,2023,source_interval,1
+

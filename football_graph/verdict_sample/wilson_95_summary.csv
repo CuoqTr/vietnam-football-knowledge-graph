@@ -1,0 +1,10 @@
+﻿record_type,stratum_field,status,population_size,sample_size,sampling_method,correct_count,incorrect_count,observed_correct_rate,confidence_level,wilson_lower,wilson_upper
+node,node_status,article_resolved_not_fact_checked,1058,97,random,93,4,0.9587628865979382,0.95,0.8987247439592628,0.9838487634138368
+node,node_status,needs_entity_type_review,12,12,census,9,3,0.75,0.95,0.4676946650664344,0.9110583316059453
+node,node_status,needs_identity_review,22,22,census,22,0,1.0,0.95,0.8513451253913792,1.0
+node,node_status,needs_source_resolution,38,38,census,35,3,0.9210526315789473,0.95,0.7920062854222853,0.9727854044930122
+relationship,evidence_status,infobox_source_supported,2319,97,random,96,1,0.9896907216494846,0.95,0.943895009757101,0.9981778351917131
+relationship,evidence_status,needs_evidence,9782,97,random,69,28,0.711340206185567,0.95,0.6144813647096284,0.7920974420577546
+relationship,evidence_status,needs_identity_review,1249,97,random,53,44,0.5463917525773195,0.95,0.44744092429516064,0.6418080820684111
+relationship,evidence_status,nlp_evidence_needs_review,6,6,census,6,0,1.0,0.95,0.6096657120978348,1.0
+relationship,evidence_status,source_evidence_needs_review,24,24,census,24,0,1.0,0.95,0.8620237953250198,1.0
