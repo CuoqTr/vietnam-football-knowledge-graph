@@ -1,0 +1,36 @@
+.answer-graph {
+  margin: -12px 0 0 42px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+  font-size: 13px;
+}
+.ag-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.ag-heading h3, .ag-detail h4 { margin: 0; font-size: 14px; }
+.ag-heading select { max-width: 60%; min-width: 0; padding: 4px; background: #202633; color: inherit; border: 1px solid var(--line); border-radius: 6px; }
+.ag-body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px; align-items: start; }
+.ag-rail { padding: 6px; }
+.ag-rail button { display: flex; align-items: center; position: relative; width: 100%; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
+.ag-node { min-height: 36px; gap: 10px; padding: 6px; border: 1px solid transparent; border-radius: 7px; background: transparent; color: inherit; font-weight: 600; }
+.ag-node::before { content: ""; flex: 0 0 12px; height: 12px; border-radius: 50%; background: #aab9ed; }
+.ag-node[data-type="Club"]::before { background: var(--accent); }
+.ag-node[data-type="NationalTeam"]::before { background: #e9be83; }
+.ag-node[aria-pressed="true"], .ag-node:hover { background: #222f35; border-color: #415851; }
+.ag-edge { min-height: 40px; padding: 4px 0 4px 32px; border: 0; background: transparent; color: var(--muted); font: 10px/1.5 ui-monospace, monospace; }
+.ag-edge::before { content: ""; position: absolute; left: 12px; top: -8px; bottom: -8px; border-left: 2px solid #697883; pointer-events: none; }
+.ag-edge::after { content: ""; position: absolute; left: 9px; width: 7px; height: 7px; border: solid #a2b9b2; border-width: 0 2px 2px 0; }
+.ag-edge[data-direction="forward"]::after { bottom: 0; transform: rotate(45deg); }
+.ag-edge[data-direction="reverse"]::after { top: 0; transform: rotate(225deg); }
+.ag-edge[data-direction="unknown"]::after { display: none; }
+.ag-edge:hover, .ag-edge[aria-pressed="true"], .ag-selection a { color: var(--accent); }
+.ag-detail { min-width: 0; padding: 14px; border-radius: 9px; background: #10151f; overflow-wrap: anywhere; }
+.ag-caption { color: var(--muted); font-size: 12px; }
+.ag-detail dl { display: grid; grid-template-columns: 1fr auto; gap: 7px; margin-bottom: 0; }
+.ag-detail dt { color: #bdc8d6; }
+.ag-detail dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.ag-detail blockquote { margin: 12px 0 6px; border-left: 2px solid #52695f; padding-left: 8px; white-space: pre-wrap; }
+@media (max-width: 580px) {
+  .answer-graph { margin-left: 0; padding: 12px; }
+  .ag-body { grid-template-columns: minmax(0, 1fr); }
+}

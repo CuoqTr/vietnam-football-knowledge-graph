@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111827">
   <title>Vietnam Football Graph Assistant</title>
+  <link rel="stylesheet" href="/static/answer-graph.css">
   <style>
     :root {
       color-scheme: dark;
@@ -135,6 +136,7 @@
       </div>
     </main>
   </div>
+  <script src="/static/answer-graph.js"></script>
   <script>
     const form = document.getElementById("chat-form");
     const input = document.getElementById("question");
@@ -166,6 +168,8 @@
       bubble.textContent = text;
       wrapper.append(avatar, bubble);
       messages.append(wrapper);
+      const graph = response && answerGraph(response);
+      if (graph) messages.append(graph);
 
       if (response?.suggestions?.length) {
         const choices = document.createElement("div");
@@ -210,34 +214,13 @@
             const names = item.nodes.map((node) => node.name);
             fact.textContent = response.intent === "players_for_both_clubs"
               ? `${names[0]} ← ${names[1]} → ${names[2]}`
-              : names.join(" → ");
+              : names.join(" — ");
           } else {
             fact.textContent = `${item.entity?.name} · ${item.entity?.entity_type || "Entity"}`;
           }
           facts.append(fact);
         });
         messages.append(facts);
-      }
-
-      if (response?.paths?.length) {
-        const paths = document.createElement("div");
-        paths.className = "facts";
-        const names = new Map(response.nodes.map((node) => [node.id, node.name]));
-        const edges = new Map(response.edges.map((edge) => [edge.id, edge]));
-        response.paths.forEach((path) => {
-          const item = document.createElement("div");
-          item.className = "fact";
-          const parts = [names.get(path.node_ids[0])];
-          path.steps.forEach((step, index) => {
-            const edge = edges.get(step.edge_id);
-            const label = `${edge.relation} · ${yearSpan(edge.start_year, edge.end_year)}`;
-            parts.push(step.traversal === "reverse" ? `← [${label}] —` : `— [${label}] →`);
-            parts.push(names.get(path.node_ids[index + 1]));
-          });
-          item.textContent = parts.join(" ");
-          paths.append(item);
-        });
-        messages.append(paths);
       }
 
       if (response?.warnings?.length) {
@@ -284,7 +267,8 @@
         });
         messages.append(sourceList);
       }
-      conversation.scrollTo({ top: conversation.scrollHeight, behavior: "smooth" });
+      if (graph) wrapper.scrollIntoView({ block: "start", behavior: "smooth" });
+      else conversation.scrollTo({ top: conversation.scrollHeight, behavior: "smooth" });
     }
 
     async function checkHealth() {

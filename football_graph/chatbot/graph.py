@@ -37,7 +37,7 @@ def compact_node(node):
 def compact_relationship(properties):
     keys = (
         "id", "evidence_status", "review_reason", "evidence_url",
-        "start_time", "end_time", "time_status", "directed",
+        "start_time", "end_time", "time_status", "directed", "source", "target",
     )
     return {key: properties[key] for key in keys if key in properties}
 

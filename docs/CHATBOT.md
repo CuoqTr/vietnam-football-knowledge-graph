@@ -10,6 +10,12 @@ Dùng [hướng dẫn chạy và duyệt SLM–GraphRAG](SLM_GRAPHRAG.md) để 
 
 Có thể thử câu hỏi ngay từ các nút mẫu trên giao diện. Mỗi ca được mô tả cùng kết quả mong đợi trong [bảng câu hỏi duyệt](SLM_GRAPHRAG.md#so-sánh-chế-độ-trên-chatbot).
 
+### Đọc đồ thị con dưới câu trả lời
+
+Chọn **Thử câu hỏi 3-hop**, rồi gửi câu hỏi. Đồ thị con hiển thị bốn nút theo thứ tự của đường đi. Mũi tên chỉ chiều của quan hệ trong dữ liệu. Khi có nhiều đường, dùng **Chọn đường đi** để chuyển giữa các kết quả.
+
+Chọn một nút để xem điểm và hạng PageRank, mã cộng đồng Louvain và k-core. Các chỉ số tra theo ID trong [bảng chỉ số của toàn bộ 1.130 nút](../football_graph/clean_neo4j/node_metrics.csv). Chọn một cạnh để xem khoảng thời gian, trích đoạn hoặc liên kết nguồn mà câu trả lời cung cấp cho cạnh đó.
+
 ## Luồng xử lý
 
 1. Trình duyệt gửi câu hỏi và lịch sử gần nhất cho luồng Tự động. Các mẫu câu 1–3 hop đã hỗ trợ được nhận diện theo cấu trúc câu hỏi.
@@ -21,6 +27,7 @@ Có thể thử câu hỏi ngay từ các nút mẫu trên giao diện. Mỗi ca
 |---|---|
 | `GET /` | Mở giao diện chatbot. |
 | `GET /api/health` | Kiểm tra Neo4j và số lượng nút, cạnh của dataset. |
+| `GET /api/network/nodes/{node_id}` | Tra các chỉ số mạng của nút trong snapshot. |
 | `POST /api/chat` | Hỏi đáp Tự động, trả dữ kiện và lựa chọn định danh khi có. |
 | `POST /api/v1/ask` | Hỏi đáp 1–3 hop có dẫn chứng theo [hợp đồng v1.0](../contracts/README.md). |
 

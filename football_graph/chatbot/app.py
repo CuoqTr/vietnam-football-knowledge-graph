@@ -1,7 +1,9 @@
+import csv
 import logging
 import os
 from contextlib import asynccontextmanager
 from dataclasses import replace
+from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 from uuid import uuid4
@@ -10,11 +12,12 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 from neo4j.exceptions import DriverError, Neo4jError
 
 from .evidence import CorpusUnavailable, EvidenceQuestion, evidence_graph, match_two_club_question
-from .graph import GraphRepository, render_graph_answer, source_links
+from .graph import DATASET, GraphRepository, render_graph_answer, source_links
 from .llm import LLMError, LLMPlanError, OpenAICompatibleClient
 from .temporal import match_three_hop, match_timeline
 
@@ -55,6 +58,7 @@ async def lifespan(_app):
 
 
 app = FastAPI(title="Vietnam Football Graph Chat", lifespan=lifespan)
+app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 EVIDENCE_ROUTE = "/api/v1/ask"
 
 
@@ -97,6 +101,32 @@ def ask_with_evidence(question: EvidenceQuestion):
 @app.get("/")
 def home():
     return FileResponse(STATIC_DIR / "index.html")
+
+
+@lru_cache(maxsize=1)
+def snapshot_metrics():
+    path = STATIC_DIR.parents[1] / "clean_neo4j" / "node_metrics.csv"
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        rows = sorted(csv.DictReader(stream), key=lambda row: float(row["pagerank"]), reverse=True)
+    metrics = {}
+    previous_score = None
+    for position, row in enumerate(rows, 1):
+        score = float(row["pagerank"])
+        if score != previous_score:
+            rank = position
+            previous_score = score
+        metrics[row["id"]] = {
+            "pagerank": score, "rank": rank, "community": int(row["community"]), "kcore": int(row["kcore"]),
+        }
+    return metrics
+
+
+@app.get("/api/network/nodes/{node_id}")
+def node_metrics(node_id: str):
+    metrics = snapshot_metrics()
+    if node_id not in metrics:
+        raise HTTPException(status_code=404, detail="Node has no metrics in this snapshot.")
+    return {"dataset": DATASET, "total_nodes": len(metrics), **metrics[node_id]}
 
 
 @app.get("/api/health")
