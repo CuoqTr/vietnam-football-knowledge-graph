@@ -1,0 +1,155 @@
+{
+  "E001318": {
+    "source": "PHLV00032",
+    "target": "CLB00125",
+    "predicate": "PLAYED_FOR",
+    "start_time": "1975",
+    "end_time": "1984",
+    "id": "vi-89548-75636992-e5-320-50-v1-00001",
+    "document_id": "vi-89548-75636992",
+    "title": "Mai Đức Chung",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75636992",
+    "revision_id": "75636992",
+    "fields": [
+      "years2",
+      "clubs2"
+    ],
+    "text": "| years2 = 1975–1984\n| clubs2 = [[Đội bóng đá Tổng cục Đường sắt|Tổng cục Đường sắt]]"
+  },
+  "E001319": {
+    "source": "PHLV00032",
+    "target": "DTQG00003",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "1981",
+    "end_time": "1984",
+    "id": "vi-89548-75636992-e5-320-50-v1-00002",
+    "document_id": "vi-89548-75636992",
+    "title": "Mai Đức Chung",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75636992",
+    "revision_id": "75636992",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ],
+    "text": "| nationalyears1 = 1981–1984\n| nationalteam1 = [[Đội tuyển bóng đá quốc gia Việt Nam|Việt Nam]]"
+  },
+  "E001416": {
+    "source": "PHLV00035",
+    "target": "DTQG00003",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "1982",
+    "end_time": "1985",
+    "id": "vi-915673-72231625-e5-320-50-v1-00002",
+    "document_id": "vi-915673-72231625",
+    "title": "Nguyễn Cao Cường",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=72231625",
+    "revision_id": "72231625",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ],
+    "text": "| nationalyears1 = 1982–1985\n| nationalteam1 = [[Đội tuyển bóng đá quốc gia Việt Nam|Việt Nam]]"
+  },
+  "E001885": {
+    "source": "P00221",
+    "target": "DTQG00011",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2011",
+    "end_time": "2013",
+    "id": "vi-3521074-75618379-e5-320-50-v1-00007",
+    "document_id": "vi-3521074-75618379",
+    "title": "Nguyễn Quang Hải (cầu thủ bóng đá, sinh 1997)",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75618379",
+    "revision_id": "75618379",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ],
+    "text": "| nationalyears1 = 2011–2013\n| nationalteam1 = [[Đội tuyển bóng đá U-17 quốc gia Việt Nam|U-17 Việt Nam]]"
+  },
+  "E002043": {
+    "source": "PHLV00046",
+    "target": "DTQG00013",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "1970",
+    "end_time": "1970",
+    "id": "vi-982226-72130335-e5-320-50-v1-00002",
+    "document_id": "vi-982226-72130335",
+    "title": "Nguyễn Thế Anh (cầu thủ bóng đá, sinh 1949)",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=72130335",
+    "revision_id": "72130335",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ],
+    "text": "| nationalyears1 = 1970\n| nationalteam1 = [[Đội tuyển bóng đá quốc gia Việt Nam Dân chủ Cộng hòa|Việt Nam Dân chủ Cộng hòa]]"
+  },
+  "E002374": {
+    "source": "P00293",
+    "target": "CLB00098",
+    "predicate": "PLAYED_FOR",
+    "start_time": "2011",
+    "end_time": "2013",
+    "id": "vi-3403332-75344358-e5-320-50-v1-00001",
+    "document_id": "vi-3403332-75344358",
+    "title": "Nguyễn Xuân Hùng (cầu thủ bóng đá, sinh 1991)",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75344358",
+    "revision_id": "75344358",
+    "fields": [
+      "years1",
+      "clubs1"
+    ],
+    "text": "| years1 = 2011–2013\n| clubs1 = [[Câu lạc bộ bóng đá Sài Gòn|Sài Gòn]]"
+  },
+  "E002377": {
+    "source": "P00293",
+    "target": "DTQG00011",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "2010",
+    "end_time": "2011",
+    "id": "vi-3403332-75344358-e5-320-50-v1-00004",
+    "document_id": "vi-3403332-75344358",
+    "title": "Nguyễn Xuân Hùng (cầu thủ bóng đá, sinh 1991)",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75344358",
+    "revision_id": "75344358",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ],
+    "text": "| nationalyears1 = 2010–2011\n| nationalteam1 = [[Đội tuyển bóng đá U-17 quốc gia Việt Nam|U-17 Việt Nam]]"
+  },
+  "E003459": {
+    "source": "PHLV00087",
+    "target": "CLB00122",
+    "predicate": "PLAYED_FOR",
+    "start_time": "1969",
+    "end_time": "1981",
+    "id": "vi-20004038-75640627-e5-320-50-v1-00001",
+    "document_id": "vi-20004038-75640627",
+    "title": "Vũ Mạnh Hải",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75640627",
+    "revision_id": "75640627",
+    "fields": [
+      "years1",
+      "clubs1"
+    ],
+    "text": "| years1 = 1969–1981\n| clubs1 = [[Câu lạc bộ bóng đá Thể Công – Viettel|Thể Công]]"
+  },
+  "E003460": {
+    "source": "PHLV00087",
+    "target": "DTQG00013",
+    "predicate": "NATIONAL_TEAM_AFFILIATION",
+    "start_time": "1970",
+    "end_time": "1970",
+    "id": "vi-20004038-75640627-e5-320-50-v1-00003",
+    "document_id": "vi-20004038-75640627",
+    "title": "Vũ Mạnh Hải",
+    "source_url": "https://vi.wikipedia.org/w/index.php?oldid=75640627",
+    "revision_id": "75640627",
+    "fields": [
+      "nationalyears1",
+      "nationalteam1"
+    ],
+    "text": "| nationalyears1 = 1970\n| nationalteam1 = [[Đội tuyển bóng đá quốc gia Việt Nam Dân chủ Cộng hòa|Việt Nam Dân chủ Cộng hòa]]"
+  }
+}
