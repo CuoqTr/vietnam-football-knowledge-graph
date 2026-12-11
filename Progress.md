@@ -1,13 +1,13 @@
 # Tiến độ đồ án cuối kỳ
 
-Cập nhật: **06/12/2026**
+Cập nhật mục chatbot và các việc ưu tiên liên quan ngày **11/12/2026**. Các mục còn lại ghi nhận tiến độ ngày **06/12/2026**.
 
 Đối chiếu theo [`Finals-Rubric.md`](Finals-Rubric.md). Tệp rubric chỉ được đọc, không chỉnh sửa. Các trạng thái dưới đây ghi nhận bằng chứng đang có trong repository, không phải dự đoán điểm.
 
 ## Tóm tắt
 
 - **Đã có:** snapshot sạch 1.130 nút/13.380 quan hệ, pipeline thu thập và trích xuất, phân tích mạng, GraphRAG thử nghiệm và chatbot nhiều bước; có báo cáo pilot SLM/QA và PDF Typst đã biên dịch. Xem [`docs/DATASETS.md`](docs/DATASETS.md), [`docs/SLM_GRAPHRAG.md`](docs/SLM_GRAPHRAG.md) và [`baocao-final/baocao/main.pdf`](baocao-final/baocao/main.pdf).
-- **Còn thiếu quan trọng:** đánh giá độc lập quy mô lớn cho độ chính xác toàn đồ thị; mở rộng corpus GraphRAG và tập test; đưa trực quan hóa/metrics vào giao diện chatbot; tạo slide và tập dượt bảo vệ; giải quyết chênh lệch số Louvain giữa báo cáo phân tích Markdown và báo cáo Typst.
+- **Còn thiếu quan trọng:** đánh giá độc lập quy mô lớn cho độ chính xác toàn đồ thị; mở rộng corpus GraphRAG và tập test; tạo slide và tập dượt bảo vệ; giải quyết chênh lệch số Louvain giữa báo cáo phân tích Markdown và báo cáo Typst.
 - **Bộ dữ liệu cần dùng thống nhất:** [`football_graph/cleaned_2026_11_09/`](football_graph/cleaned_2026_11_09/) — **1.130 nút, 13.380 quan hệ, 15 loại quan hệ**. Không trộn số liệu của các phiên bản khác; xem [`docs/DATASETS.md`](docs/DATASETS.md).
 
 ## 1. Làm giàu và phân tích dữ liệu — 2 điểm
@@ -31,9 +31,17 @@ Cập nhật: **06/12/2026**
 
 | Tiêu chí rubric | Trạng thái | Hiện có | Việc còn thiếu |
 |---|---|---|---|
-| Chọn SLM có không quá 9 tỷ tham số (1) | **Đã chạy pilot; cần mở rộng đánh giá** | Đã thử Qwen2.5-7B-Instruct Q2_K với E5; ghi cấu hình, checksum và số đo tài nguyên/độ trễ. Pilot trích xuất có 18 đoạn và báo cáo metric. Minh chứng: [`run_phase1_pilot.py`](scripts/run_phase1_pilot.py), [`Giai đoạn 1`](docs/SLM_GRAPHRAG_PHASE1.md), [`extraction_report.json`](evaluation/phase6/extraction_report.json), [`Giai đoạn 6`](docs/SLM_GRAPHRAG_PHASE6.md). | Mở rộng holdout và chấm độc lập trên văn bản dài, tên mơ hồ, nhiều loại quan hệ; cập nhật lại số đo nếu đổi model/runtime. |
-| Biểu diễn đồ thị tri thức và áp dụng RAG, ưu tiên GraphRAG (0,5) | **Đã có GraphRAG pilot; corpus còn hẹp** | Retrieval kết hợp E5, index văn bản/vector Neo4j và đường đi có nguồn cho từng cạnh; corpus hiện tại có 5 tài liệu, 47 đoạn, 9 quan hệ đã đối chiếu. Minh chứng: [`embedding.py`](slm_graphrag/retrieval/embedding.py), [`neo4j_store.py`](slm_graphrag/retrieval/neo4j_store.py), [`Giai đoạn 5`](docs/SLM_GRAPHRAG_PHASE5.md), [`Giai đoạn 6`](docs/SLM_GRAPHRAG_PHASE6.md). | Mở rộng corpus/coverage gap, thêm nguồn và loại quan hệ; đánh giá lại khi tăng độ phủ, không khái quát kết quả pilot cho toàn bộ graph. |
-| Chatbot Multi-hop, biểu diễn đồ thị, thể hiện phân tích mạng và giao diện/số liệu (3) | **Multi-hop và đánh giá đã có; giao diện phân tích chưa đủ** | Chatbot có API tự động và chế độ dẫn chứng 1–3 hop; pilot test đạt 22/24, 6/6 câu đủ bằng chứng và Recall@6 nguồn 100%. Minh chứng: [`app.py`](football_graph/chatbot/app.py), [`temporal.py`](football_graph/chatbot/temporal.py), [`qa_report.json`](evaluation/phase6/qa_report.json), [`CHATBOT.md`](docs/CHATBOT.md), [`Giai đoạn 6`](docs/SLM_GRAPHRAG_PHASE6.md). | Thêm trực quan hóa đường đi/đồ thị con và PageRank, Louvain, k-core vào giao diện; mở rộng test, nhất là câu hỏi dương tính 3-hop và biến thể định danh. |
+| Chọn SLM có không quá 9 tỷ tham số (1) | **Đã chọn và chạy pilot** | Đã thử Qwen2.5-7B-Instruct Q2_K với E5. Báo cáo ghi cấu hình, checksum, số đo tài nguyên và độ trễ. Đã chấm pilot trích xuất trên 18 đoạn kiểm thử. [Giai đoạn 1](docs/SLM_GRAPHRAG_PHASE1.md) · [Báo cáo trích xuất](evaluation/phase6/extraction_report.json). | Mở rộng tập kiểm thử độc lập cho văn bản dài, tên mơ hồ và các loại quan hệ còn ít mẫu. Đo lại nếu đổi mô hình hoặc môi trường chạy. |
+| Biểu diễn đồ thị tri thức và áp dụng RAG, ưu tiên GraphRAG (0,5) | **Đã có GraphRAG và cấu hình corpus đầy đủ** | Truy xuất kết hợp E5, chỉ mục văn bản và vector Neo4j, cùng đường đi có nguồn cho từng cạnh. Corpus đầy đủ `vnfootball_rag_v1_full` có **555 tài liệu, 5.698 đoạn và 13 cạnh đã đối chiếu** tới trường Infobox. Benchmark Giai đoạn 6 dùng `vnfootball_rag_v1_phase5` với **5 tài liệu, 47 đoạn và 9 cạnh đã đối chiếu**. [Corpus đầy đủ](docs/SLM_GRAPHRAG_PHASE5.md) · [Cấu hình benchmark](docs/SLM_GRAPHRAG_PHASE6.md). | Đối chiếu thêm cạnh phục vụ các đường đi còn thiếu dẫn chứng và chạy lại benchmark trên corpus đầy đủ. |
+| Chatbot Multi-hop, biểu diễn đồ thị, thể hiện phân tích mạng và giao diện/số liệu (3) | **Đã đưa đồ thị con tương tác lên GitHub và kiểm tra cả hai chế độ** | Hai chế độ **Tự động** và **Chỉ dẫn chứng (1–3 hop)** hiển thị đồ thị con dưới câu trả lời. Giao diện hỗ trợ chọn đường đi, xem nguồn khi có và tra PageRank, hạng PageRank, cộng đồng Louvain, k-core theo nút. Pilot ghi nhận **22/24 câu đúng**, gồm **6/6 câu đủ bằng chứng**, với Recall@6 nguồn **100%**. [Giao diện](football_graph/chatbot/static/answer-graph.js) · [Hướng dẫn chatbot](docs/CHATBOT.md) · [Báo cáo pilot](evaluation/phase6/qa_report.json). | Bổ sung ca 3-hop có đáp án vào tập kiểm thử độc lập, tăng độ phủ dẫn chứng và chạy lại benchmark trên corpus đầy đủ. |
+
+**Trạng thái trên GitHub ngày 11/12/2026.** Đã push đồ thị con tương tác lên nhánh `feature/slm-graphrag-integrated` tại commit [`9b4993a`](https://github.com/CuoqTr/vietnam-football-knowledge-graph/commit/9b4993a709bdb6fb9fcb7e621fa02eb3e456d5fd). Commit gồm `answer-graph.js`, `answer-graph.css`, phần tích hợp giao diện và API chỉ số nút.
+
+**Kết quả từ bản clone sạch của commit `9b4993a` với corpus `vnfootball_rag_v1_full`**
+
+- Cả **Tự động** và **Chỉ dẫn chứng** đều hiển thị ca 3-hop trên Chrome với 4 nút, 3 cạnh đúng chiều, trích đoạn và liên kết phiên bản Wikipedia cho từng cạnh. Khi chọn nút, giao diện hiển thị PageRank, hạng PageRank, cộng đồng Louvain và k-core.
+- Chế độ **Tự động** chuyển được giữa hai đường đi trả về từ hồ sơ Neo4j. Hai tệp JS và CSS đều trả HTTP 200. Kiểm tra Chrome hoàn tất với `PASS` và không ghi nhận lỗi JavaScript.
+- Bộ hồi quy `scripts/check_phase5.py` hoàn tất **23 ca HTTP**. Hai bộ kiểm thử Python trả `Ran 29 tests … OK` và `Ran 10 tests … OK`. Checkout vẫn sạch sau khi kiểm tra.
 
 Hướng dẫn và mô tả chatbot: [`docs/CHATBOT.md`](docs/CHATBOT.md), [`football_graph/chatbot/README.md`](football_graph/chatbot/README.md), [`docs/SLM_GRAPHRAG.md`](docs/SLM_GRAPHRAG.md). Có kiểm thử chức năng và bộ QA pilot độc lập; quy mô hiện tại **chưa** đủ để suy rộng chất lượng chatbot ra ngoài snapshot/corpus đã chấm.
 
@@ -55,12 +63,11 @@ Hướng dẫn và mô tả chatbot: [`docs/CHATBOT.md`](docs/CHATBOT.md), [`foo
 - Báo precision cùng khoảng tin cậy cho các mẫu đã chấm; chỉ báo recall/F1 khi có corpus câu liên quan được gán nhãn đầy đủ. Không lấy kiểm thử cấu trúc làm bằng chứng độ chính xác toàn graph.
 - Tái lập đối chứng thế giới nhỏ và chạy lại Louvain cùng phiên bản/môi trường; cập nhật thống nhất `stats.json`, `BAO_CAO.md` và báo cáo Typst.
 
-### Ưu tiên 2 — Đánh giá SLM và chatbot
+### Ưu tiên 2 — Hoàn thiện và đánh giá chatbot
 
-- Duy trì model ID, checksum, lượng tử hóa, cấu hình máy, prompt và bộ test cố định có đường đi/nguồn kỳ vọng.
-- Mở rộng bộ QA hiện có (24 câu test), nhất là câu hỏi dương tính nhiều bước, bí danh và loại quan hệ còn ít đại diện.
-- Mở rộng corpus GraphRAG hiện có (5 tài liệu, 47 đoạn) để giảm coverage gap; chấm lại độ đúng, đường đi, dẫn nguồn và độ trễ.
-- Hoàn thiện trực quan hóa đồ thị con/đường đi và các chỉ số PageRank, cộng đồng, k-core trong giao diện chatbot.
+1. [x] **Hoàn tất bản nộp trên GitHub.** Đã push commit `9b4993a` và kiểm tra đạt cả hai chế độ từ bản clone sạch.
+2. [ ] **Mở rộng tập QA độc lập.** Bổ sung câu 3-hop có đáp án ở nhiều CLB, các biến thể tên và ràng buộc năm, kèm đường đi và nguồn chuẩn cho từng cạnh. Năm ca 3-hop trong tập test pilot đều kiểm tra giới hạn hoặc thiếu độ phủ. Ca 3-hop có đáp án thuộc tập phát triển. [Phân tích pilot](docs/SLM_GRAPHRAG_PHASE6.md).
+3. [ ] **Mở rộng độ phủ dẫn chứng và đo lại.** Ưu tiên đối chiếu các cạnh còn thiếu trên những đường đi đã có trong tập QA. Chạy benchmark với `vnfootball_rag_v1_full` và báo độ đúng theo nhóm hop, độ đúng của đường đi, Recall@6 nguồn và độ trễ trung vị/P95. Lưu phiên bản corpus, checksum, mô hình, prompt và cấu hình máy cho lần chạy mới.
 
 ### Ưu tiên 3 — Hoàn thiện sản phẩm nộp
 
