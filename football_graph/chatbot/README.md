@@ -39,7 +39,7 @@ If Neo4j authentication is disabled, leave `NEO4J_PASSWORD` unset. Defaults targ
 python -m uvicorn football_graph.chatbot.app:app --host 127.0.0.1 --port 8000
 ```
 
-Open <http://127.0.0.1:8000/>. The health indicator checks the Neo4j connection. Model settings can be overridden with `LLM_BASE_URL`, `LLM_API_KEY`, and `LLM_MODEL`, for example an OpenAI-compatible endpoint:
+Open <http://127.0.0.1:8000/chat> to use the chatbot or <http://127.0.0.1:8000/> to explore the network. The chatbot health indicator checks the Neo4j connection. Set `LLM_BASE_URL`, `LLM_API_KEY`, and `LLM_MODEL` to use a different OpenAI-compatible endpoint.
 
 ```powershell
 $env:LLM_BASE_URL = "https://api.openai.com/v1"

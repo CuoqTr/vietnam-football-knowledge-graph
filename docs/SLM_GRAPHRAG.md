@@ -1,6 +1,6 @@
 # Chạy và duyệt toàn bộ SLM–GraphRAG
 
-Bản tích hợp sử dụng dữ liệu bóng đá đã làm sạch, Qwen2.5-7B, embedding E5 và Neo4j. Sáu giai đoạn dùng chung thư mục dự án `C:\Mạng XH`. Điểm vào để duyệt chatbot là [cổng 8000](http://127.0.0.1:8000/).
+Bản tích hợp sử dụng dữ liệu bóng đá đã làm sạch, Qwen2.5-7B, embedding E5 và Neo4j. Sáu giai đoạn dùng chung thư mục dự án `C:\Mạng XH`. Cổng 8000 có [trang tổng quan mạng](http://127.0.0.1:8000/) và [trang chatbot](http://127.0.0.1:8000/chat).
 
 ## Chạy trên máy hiện tại
 

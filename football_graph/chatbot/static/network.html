@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tổng quan · Mạng bóng đá Việt Nam</title>
+  <link rel="stylesheet" href="/static/answer-graph.css">
+  <link rel="stylesheet" href="/static/network.css">
+  <script defer src="/static/answer-graph.js"></script>
+  <script defer src="/static/network.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="/">Đồ thị bóng đá</a>
+    <nav aria-label="Điều hướng chính">
+      <a href="/" aria-current="page">Tổng quan</a>
+      <a class="chat-link" href="/chat">Mở chatbot <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <h1>Mạng bóng đá Việt Nam</h1>
+    <dl class="network-stats" aria-label="Thống kê toàn mạng">
+      <div><dt>Nút</dt><dd id="stat-nodes">—</dd></div>
+      <div><dt>Cạnh</dt><dd id="stat-edges">—</dd></div>
+      <div><dt>Loại quan hệ</dt><dd id="stat-relations">—</dd></div>
+      <div><dt>Cộng đồng Louvain</dt><dd id="stat-communities">—</dd></div>
+    </dl>
+
+    <div class="network-workspace">
+      <section class="network-explorer" aria-labelledby="explorer-title">
+        <div class="explorer-header">
+          <h2 id="explorer-title">Đồ thị quan hệ</h2>
+          <p id="network-status" role="status">Đang tải dữ liệu từ Neo4j…</p>
+          <button type="button" id="network-retry" hidden>Tải lại</button>
+        </div>
+        <fieldset id="network-filters" disabled aria-label="Bộ lọc đồ thị">
+          <label>Tìm nút<input id="network-search" type="search" placeholder="Tên hoặc ID" autocomplete="off"></label>
+          <label>Loại nút<select id="network-kind"><option value="">Tất cả</option></select></label>
+          <label>Loại quan hệ<select id="network-relation"><option value="">Tất cả</option></select></label>
+          <label>Dẫn chứng<select id="network-evidence"><option value="">Tất cả</option></select></label>
+          <label class="network-related"><input id="network-related" type="checkbox" checked>Hiện nút liên quan</label>
+          <button type="button" id="network-reset">Đặt lại</button>
+        </fieldset>
+        <div class="network-stage">
+          <canvas id="network-canvas" aria-label="Mạng nút và cạnh. Dùng danh sách bên cạnh để chọn nút bằng bàn phím."></canvas>
+          <div class="zoom-tools" aria-label="Điều khiển đồ thị">
+            <button type="button" id="network-zoom-in" aria-label="Phóng to" disabled>+</button>
+            <button type="button" id="network-zoom-out" aria-label="Thu nhỏ" disabled>−</button>
+            <button type="button" id="network-fit" aria-label="Căn vừa các nút đang hiển thị" disabled>Vừa khung</button>
+          </div>
+        </div>
+        <p class="network-legend">Màu theo cộng đồng Louvain. Kích thước theo PageRank. Kéo để di chuyển, cuộn để thu phóng.</p>
+      </section>
+
+      <aside class="network-inspector" aria-labelledby="inspector-title">
+        <h2 id="inspector-title">Khám phá nút</h2>
+        <label for="network-node">Nút đang hiển thị</label>
+        <select id="network-node" disabled><option value="">Chọn một nút</option></select>
+        <div id="network-detail" class="ag-detail" aria-live="polite">
+          <p class="ag-caption">Chọn một nút để xem chân dung. Chọn cạnh nối để xem loại, chiều và nguồn của quan hệ.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

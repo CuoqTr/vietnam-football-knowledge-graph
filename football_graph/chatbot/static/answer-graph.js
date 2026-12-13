@@ -39,6 +39,178 @@ function answerPaths(response) {
   return paths;
 }
 
+function graphElement(tag, className, text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+
+function graphWikiLink(value, label) {
+  if (!value || !URL.canParse(value)) return null;
+  const url = new URL(value);
+  if (url.protocol !== "https:" || !/(^|\.)wikipedia\.org$/i.test(url.hostname)) return null;
+  const link = graphElement("a", "", label);
+  link.href = url.href;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
+const graphRelationLabels = {
+  PLAYED_FOR: "Thi đấu cho", LOANED_TO: "Cho mượn", YOUTH_TRAINED_AT: "Đào tạo trẻ tại",
+  NATIONAL_TEAM_AFFILIATION: "Thuộc đội tuyển", HEAD_COACH_OF: "Huấn luyện viên trưởng",
+  ASSISTANT_COACH_OF: "Trợ lý huấn luyện viên", YOUTH_COACH_OF: "Huấn luyện đội trẻ",
+  TEAMMATE_AT_CLUB: "Đồng đội tại CLB", COACHED_PLAYER: "Huấn luyện cầu thủ",
+  CALLED_UP_PLAYER: "Triệu tập cầu thủ", PROMOTED_PLAYER: "Đôn cầu thủ lên đội một",
+  FAVORED_AT_CLUB: "Trọng dụng tại CLB", FAVORED_IN_NATIONAL_TEAM: "Trọng dụng tại đội tuyển",
+  TRANSFERRED_TO: "Chuyển đến", TRANSFER_BETWEEN_CLUBS: "Chuyển nhượng giữa hai CLB",
+  LOAN_BETWEEN_CLUBS: "Cho mượn giữa hai CLB",
+};
+const graphEvidenceLabels = {
+  infobox_source_supported: "Có nguồn Infobox", needs_evidence: "Thiếu dẫn chứng",
+  needs_identity_review: "Cần đối chiếu định danh", nlp_evidence_needs_review: "Cần đối chiếu trích xuất",
+  source_evidence_needs_review: "Cần đối chiếu nguồn",
+};
+const graphNumber = new Intl.NumberFormat("vi-VN", {maximumSignificantDigits: 5});
+
+function yearSpan(start, end) {
+  if (start && end) return start === end ? String(start) : `${start}–${end}`;
+  if (start) return `bắt đầu năm ${start}, chưa rõ năm kết thúc`;
+  if (end) return `kết thúc năm ${end}, chưa rõ năm bắt đầu`;
+  return "chưa xác định thời gian";
+}
+
+function profileMetrics(metrics, total) {
+  if (!metrics) return graphElement("p", "ag-caption", "Chưa có chỉ số cho nút này.");
+  const section = graphElement("section", "ag-profile-section");
+  const list = graphElement("dl");
+  for (const [label, value] of [
+    ["PageRank", graphNumber.format(metrics.pagerank)], ["Hạng PageRank", metrics.rank + " / " + graphNumber.format(total)],
+    ["Cộng đồng Louvain", metrics.community], ["k-core", metrics.kcore], ["Bậc", metrics.degree],
+    ["Bậc vào", metrics.in_degree], ["Bậc ra", metrics.out_degree],
+    ["Betweenness", metrics.betweenness], ["Closeness", metrics.closeness],
+  ]) {
+    if (value == null) continue;
+    list.append(graphElement("dt", "", label), graphElement("dd", "", typeof value === "number" ? graphNumber.format(value) : value));
+  }
+  section.append(graphElement("h5", "", "Chỉ số trên toàn đồ thị"), list);
+  return section;
+}
+
+function profileIdentity(node) {
+  const identity = graphElement("div", "ag-identity");
+  const roles = [];
+  if (node.has_player_role || node.labels?.includes("Player")) roles.push("Cầu thủ");
+  if (node.has_coach_role || node.labels?.includes("Coach")) roles.push("Huấn luyện viên");
+  const kind = {Club: "Câu lạc bộ", NationalTeam: "Đội tuyển", Person: "Cá nhân"}[node.entity_type] || "Thực thể";
+  identity.append(graphElement("p", "ag-caption", [kind, ...roles, node.id].join(" · ")));
+  const wiki = graphWikiLink(node.wikipedia || node.Wikipedia_URL, "Trang Wikipedia");
+  if (wiki) identity.append(wiki);
+  return identity;
+}
+
+function profileRelations(url, profile, onNode) {
+  const section = graphElement("section", "ag-profile-section");
+  section.append(graphElement("h5", "", "Quan hệ trực tiếp trong Neo4j"));
+  if (!profile.relation_counts.length) {
+    section.append(graphElement("p", "ag-caption", "Nút này chưa có quan hệ trực tiếp."));
+    return section;
+  }
+  const filter = graphElement("select");
+  filter.setAttribute("aria-label", "Loại quan hệ trực tiếp");
+  filter.append(graphElement("option", "", "Tất cả loại quan hệ"));
+  filter.firstElementChild.value = "";
+  for (const {relation, total} of profile.relation_counts) {
+    const option = graphElement("option", "", `${graphRelationLabels[relation] || relation} (${total})`);
+    option.value = relation;
+    filter.append(option);
+  }
+  const list = graphElement("ul", "ag-neighbors");
+  const status = graphElement("p", "ag-caption");
+  status.setAttribute("role", "status");
+  const next = graphElement("button", "ag-more", "Xem thêm quan hệ");
+  next.type = "button";
+  let nextOffset;
+  let request = 0;
+
+  function show(page, append) {
+    if (!append) list.replaceChildren();
+    for (const {node, relation, direction, relationship} of page.neighbors) {
+      const row = graphElement("li");
+      const title = graphElement("button", "ag-neighbor", node.name);
+      title.type = "button";
+      title.addEventListener("click", () => onNode(node));
+      const arrow = {incoming: "←", outgoing: "→", undirected: "—"}[direction];
+      const label = graphRelationLabels[relation] || relation;
+      const evidence = graphEvidenceLabels[relationship.evidence_status];
+      const metadata = [`${arrow} ${label}`, yearSpan(relationship.start_time, relationship.end_time), evidence];
+      row.append(title, graphElement("p", "ag-caption", metadata.filter(Boolean).join(" · ")));
+      const source = graphWikiLink(relationship.evidence_url, "Nguồn quan hệ");
+      if (source) row.append(source);
+      list.append(row);
+    }
+    nextOffset = page.next_offset;
+    next.textContent = "Xem thêm quan hệ";
+    next.hidden = nextOffset == null;
+    status.textContent = `${list.children.length} / ${page.total} quan hệ`;
+  }
+
+  async function load(offset) {
+    const current = ++request;
+    next.disabled = true;
+    status.textContent = "Đang tải quan hệ…";
+    if (offset === 0) list.replaceChildren();
+    const params = new URLSearchParams({offset: String(offset)});
+    if (filter.value) params.set("relation", filter.value);
+    try {
+      const response = await fetch(`${url}?${params}`);
+      if (!response.ok) throw new Error(String(response.status));
+      const page = await response.json();
+      if (current === request) show(page, offset > 0);
+    } catch {
+      if (current === request) {
+        status.textContent = "Chưa tải được quan hệ trực tiếp.";
+        next.textContent = "Thử lại";
+        next.hidden = false;
+        nextOffset = offset;
+      }
+    } finally {
+      if (current === request) next.disabled = false;
+    }
+  }
+
+  filter.addEventListener("change", () => load(0));
+  next.addEventListener("click", () => load(nextOffset));
+  section.append(filter, list, status, next);
+  show(profile, false);
+  return section;
+}
+
+async function loadGraphProfile(content, node, onNode) {
+  const root = "/api/network/nodes/" + encodeURIComponent(node.id);
+  content.append(profileIdentity(node), graphElement("p", "ag-caption", "Đang tải chân dung nút…"));
+  try {
+    const url = root + "/profile";
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(String(response.status));
+    const profile = await response.json();
+    content.replaceChildren(profileIdentity(profile.node), profileMetrics(profile.metrics, profile.total_nodes),
+      profileRelations(url, profile, onNode));
+  } catch {
+    content.replaceChildren(profileIdentity(node));
+    try {
+      const response = await fetch(root);
+      if (!response.ok) throw new Error(String(response.status));
+      const metrics = await response.json();
+      content.append(profileMetrics(metrics, metrics.total_nodes));
+    } catch {
+      content.append(profileMetrics(null));
+    }
+    content.append(graphElement("p", "ag-caption", "Chưa tải được quan hệ trực tiếp từ Neo4j."));
+  }
+}
+
 function answerGraph(response) {
   const paths = answerPaths(response);
   if (!paths.length) return null;

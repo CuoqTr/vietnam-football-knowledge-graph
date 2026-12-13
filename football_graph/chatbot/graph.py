@@ -140,6 +140,69 @@ class GraphRepository:
                 lambda tx: list(tx.run(query, dataset=DATASET, **parameters))
             )
 
+    def network_overview(self):
+        rows = self._read(
+            """
+            CALL () {
+                MATCH (n:VNFootballClean {dataset: $dataset})
+                RETURN collect(n {.id, .name, .entity_type}) AS nodes
+            }
+            CALL () {
+                MATCH (a:VNFootballClean {dataset: $dataset})-[r {dataset: $dataset}]->
+                      (b:VNFootballClean {dataset: $dataset})
+                RETURN collect(r {.id, .directed, .start_time, .end_time, .evidence_status, .evidence_url,
+                                   source: a.id, target: b.id, relation: type(r)}) AS edges
+            }
+            RETURN nodes, edges
+            """,
+        )
+        return rows[0]
+
+    def node_profile(self, node_id, relation, offset, limit):
+        rows = self._read(
+            """
+            MATCH (n:VNFootballClean {dataset: $dataset, id: $id})
+            CALL (n) {
+                MATCH (n)-[r {dataset: $dataset}]-(m:VNFootballClean {dataset: $dataset})
+                WITH type(r) AS relation, count(DISTINCT r) AS total
+                ORDER BY relation
+                RETURN collect({relation: relation, total: total}) AS groups
+            }
+            CALL (n) {
+                MATCH (n)-[r {dataset: $dataset}]-(m:VNFootballClean {dataset: $dataset})
+                WHERE $relation IS NULL OR type(r) = $relation
+                WITH DISTINCT r, m
+                ORDER BY type(r), m.name, m.id, r.id
+                SKIP $offset LIMIT $limit
+                RETURN collect({node: properties(m), relation: type(r),
+                                relationship: properties(r), outgoing: startNode(r).id = $id}) AS neighbors
+            }
+            RETURN properties(n) AS node, groups, neighbors
+            """,
+            id=node_id,
+            relation=relation,
+            offset=offset,
+            limit=limit,
+        )
+        if not rows:
+            return None
+        row = rows[0]
+        neighbors = []
+        for neighbor in row["neighbors"]:
+            relationship = neighbor["relationship"]
+            direction = "outgoing" if neighbor["outgoing"] else "incoming"
+            if relationship.get("directed") is False:
+                direction = "undirected"
+            neighbors.append({
+                "node": compact_node(neighbor["node"]), "relation": neighbor["relation"],
+                "direction": direction, "relationship": compact_relationship(relationship),
+            })
+        total = sum(group["total"] for group in row["groups"] if relation is None or group["relation"] == relation)
+        return {
+            "node": compact_node(row["node"]), "relation_counts": row["groups"], "neighbors": neighbors,
+            "total": total, "next_offset": offset + len(neighbors) if offset + len(neighbors) < total else None,
+        }
+
     def _find(self, name):
         rows = self._read(
             """

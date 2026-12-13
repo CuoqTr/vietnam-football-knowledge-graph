@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from jsonschema import Draft202012Validator, FormatChecker
+from neo4j.exceptions import ServiceUnavailable
 
 from football_graph.chatbot import app as chatbot
 from football_graph.chatbot.evidence import BASELINE, CorpusUnavailable, EvidenceGraph, csv_rows
@@ -18,6 +19,10 @@ QUESTION = "Cầu thủ nào từng thi đấu cho cả CLB Huế và Thể Côn
 
 
 async def post_json(path, payload):
+    return await request_json("POST", path, payload)
+
+
+async def request_json(method, path, payload=None, query_string=b""):
     messages = []
     sent = False
 
@@ -26,7 +31,8 @@ async def post_json(path, payload):
         if sent:
             return {"type": "http.disconnect"}
         sent = True
-        return {"type": "http.request", "body": json.dumps(payload).encode("utf-8"), "more_body": False}
+        body = json.dumps(payload).encode("utf-8") if payload is not None else b""
+        return {"type": "http.request", "body": body, "more_body": False}
 
     async def send(message):
         messages.append(message)
@@ -34,8 +40,8 @@ async def post_json(path, payload):
     await chatbot.app(
         {
             "type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1",
-            "method": "POST", "scheme": "http", "path": path, "root_path": "",
-            "query_string": b"", "headers": [(b"content-type", b"application/json")],
+            "method": method, "scheme": "http", "path": path, "root_path": "",
+            "query_string": query_string, "headers": [(b"content-type", b"application/json")],
         },
         receive, send,
     )
@@ -176,6 +182,82 @@ class EvidenceApiTest(unittest.TestCase):
         self.assertEqual(body["evidence"], [])
         self.assertEqual(body["sources"], [])
         find_players.assert_called_once_with("CLB00038", "CLB00046", 1900)
+
+
+class NetworkOverviewApiTest(unittest.TestCase):
+    def test_overview_keeps_directed_and_undirected_neo4j_edges(self):
+        nodes = [{"id": "CLB00046", "name": "Hải Phòng", "entity_type": "Club"},
+                 {"id": "P00413", "name": "Trịnh Hoa Hùng", "entity_type": "Person"},
+                 {"id": "P00256", "name": "Nguyễn Trọng Huy", "entity_type": "Person"}]
+        edges = [{"id": "E1", "source": "P00413", "target": "CLB00046", "relation": "PLAYED_FOR", "directed": True},
+                 {"id": "E2", "source": "P00413", "target": "P00256", "relation": "TEAMMATE_AT_CLUB", "directed": False}]
+        with patch.object(chatbot.graph, "_read", return_value=[{"nodes": nodes, "edges": edges}]):
+            status, overview = asyncio.run(request_json("GET", "/api/network/overview"))
+        self.assertEqual(status, 200)
+        self.assertEqual(overview["dataset"], "vn_football_clean_20261109")
+        self.assertEqual(overview["edges"], edges)
+        self.assertEqual(overview["nodes"][0]["name"], "Hải Phòng")
+        self.assertIsInstance(overview["nodes"][0]["x"], float)
+        self.assertIsInstance(overview["nodes"][0]["pagerank"], float)
+
+    def test_overview_reports_unavailable_neo4j(self):
+        with patch.object(chatbot.graph, "_read", side_effect=ServiceUnavailable), self.assertLogs(chatbot.logger, "ERROR"):
+            status, _ = asyncio.run(request_json("GET", "/api/network/overview"))
+        self.assertEqual(status, 503)
+
+
+class NodeProfileApiTest(unittest.TestCase):
+    def get(self, node_id="CLB00046", path="/profile", query=b""):
+        return asyncio.run(request_json("GET", f"/api/network/nodes/{node_id}{path}", query_string=query))
+
+    def test_profile_returns_snapshot_metrics_and_filtered_relationship_page(self):
+        row = {
+            "node": {"id": "CLB00046", "name": "Hải Phòng", "entity_type": "Club"},
+            "groups": [{"relation": "HEAD_COACH_OF", "total": 2}, {"relation": "PLAYED_FOR", "total": 4}],
+            "neighbors": [{
+                "node": {"id": "P00413", "name": "Trịnh Hoa Hùng", "entity_type": "Person"},
+                "relation": "PLAYED_FOR", "outgoing": False,
+                "relationship": {"id": "E003253", "directed": True, "start_time": "2021", "end_time": "2023",
+                                 "evidence_url": "https://vi.wikipedia.org/w/index.php?oldid=71567088"},
+            }],
+        }
+        with patch.object(chatbot.graph, "_read", return_value=[row]) as read:
+            status, profile = self.get(query=b"relation=PLAYED_FOR&limit=1&offset=2")
+        self.assertEqual(status, 200)
+        self.assertEqual(read.call_args.kwargs, {"id": "CLB00046", "relation": "PLAYED_FOR", "offset": 2, "limit": 1})
+        self.assertEqual(profile["node"]["name"], "Hải Phòng")
+        self.assertEqual(profile["relation_counts"], row["groups"])
+        self.assertEqual(profile["total"], 4)
+        self.assertEqual(profile["next_offset"], 3)
+        self.assertEqual(profile["neighbors"][0]["direction"], "incoming")
+        self.assertEqual(profile["neighbors"][0]["relationship"], row["neighbors"][0]["relationship"])
+        self.assertIn("in_degree", profile["metrics"])
+        previous_status, previous_metrics = self.get(path="")
+        self.assertEqual(previous_status, 200)
+        self.assertEqual(set(previous_metrics), {"dataset", "total_nodes", "pagerank", "rank", "community", "kcore"})
+        self.assertEqual(profile["metrics"]["pagerank"], previous_metrics["pagerank"])
+
+    def test_profile_handles_node_without_metrics_or_neighbors(self):
+        row = {"node": {"id": "TESTNODE", "name": "Test", "entity_type": "Club"}, "groups": [], "neighbors": []}
+        with patch.object(chatbot.graph, "_read", return_value=[row]):
+            status, profile = self.get(node_id="TESTNODE")
+        self.assertEqual(status, 200)
+        self.assertIsNone(profile["metrics"])
+        self.assertEqual(profile["neighbors"], [])
+        self.assertIsNone(profile["next_offset"])
+
+    def test_profile_rejects_invalid_limit_and_returns_not_found(self):
+        with patch.object(chatbot.graph, "_read", return_value=[]) as read:
+            status, _ = self.get(query=b"limit=31")
+            self.assertEqual(status, 422)
+            read.assert_not_called()
+            status, _ = self.get(node_id="TESTNODE")
+        self.assertEqual(status, 404)
+
+    def test_profile_reports_unavailable_neo4j(self):
+        with patch.object(chatbot.graph, "_read", side_effect=ServiceUnavailable), self.assertLogs(chatbot.logger, "ERROR"):
+            status, _ = self.get()
+        self.assertEqual(status, 503)
 
 
 if __name__ == "__main__":

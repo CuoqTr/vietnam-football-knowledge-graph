@@ -26,10 +26,21 @@
 .ag-edge:hover, .ag-edge[aria-pressed="true"], .ag-selection a { color: var(--accent); }
 .ag-detail { min-width: 0; padding: 14px; border-radius: 9px; background: #10151f; overflow-wrap: anywhere; }
 .ag-caption { color: var(--muted); font-size: 12px; }
-.ag-detail dl { display: grid; grid-template-columns: 1fr auto; gap: 7px; margin-bottom: 0; }
+.ag-identity { margin-top: 6px; }
+.ag-identity p { margin: 0 0 4px; }
+.ag-profile-section { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+.ag-profile-section h5 { margin: 0 0 8px; font-size: 13px; }
+.ag-profile-section select { width: 100%; }
+.ag-detail dl { display: grid; grid-template-columns: 1fr auto; gap: 7px; margin: 0; }
 .ag-detail dt { color: #bdc8d6; }
 .ag-detail dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 .ag-detail blockquote { margin: 12px 0 6px; border-left: 2px solid #52695f; padding-left: 8px; white-space: pre-wrap; }
+.ag-neighbors { list-style: none; margin: 8px 0; padding: 0; max-height: 18rem; overflow: auto; }
+.ag-neighbors li { padding: 6px 2px; border-bottom: 1px solid var(--line); }
+.ag-neighbors p { margin: 2px 0; }
+.ag-neighbor, .ag-more { border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; color: inherit; background: #202633; font: inherit; cursor: pointer; }
+.ag-neighbor { text-align: left; }
+.ag-neighbor:hover, .ag-more:hover { border-color: var(--accent); }
 @media (max-width: 580px) {
   .answer-graph { margin-left: 0; padding: 12px; }
   .ag-body { grid-template-columns: minmax(0, 1fr); }

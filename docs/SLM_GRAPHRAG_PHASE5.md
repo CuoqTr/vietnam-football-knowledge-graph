@@ -4,7 +4,7 @@ Quy trình duyệt cùng dữ liệu, mô hình và báo cáo các giai đoạn 
 
 ## Chạy thử
 
-Mở [chatbot trên cổng 8000](http://127.0.0.1:8000/). Chế độ **Tự động** ưu tiên các kết quả đã đối chiếu nguồn. Với câu hỏi thời gian, khi corpus chưa đủ bằng chứng, chế độ này tra cứu tiếp hồ sơ Neo4j và ghi rõ các mốc chưa xác định. Chế độ **Chỉ dẫn chứng (1–3 hop)** yêu cầu bằng chứng cho từng cạnh.
+Mở [chatbot trên cổng 8000](http://127.0.0.1:8000/chat). Chế độ **Tự động** ưu tiên các kết quả đã đối chiếu nguồn. Với câu hỏi thời gian, khi corpus chưa đủ bằng chứng, chế độ này tra cứu tiếp hồ sơ Neo4j và ghi rõ các mốc chưa xác định. Chế độ **Chỉ dẫn chứng (1–3 hop)** yêu cầu bằng chứng cho từng cạnh.
 
 | Câu hỏi | Kết quả trong dữ liệu hiện tại |
 |---|---|

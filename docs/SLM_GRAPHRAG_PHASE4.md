@@ -8,7 +8,7 @@ Vector E5 768 chiều và full-text xếp hạng các đoạn. Cypher lấy đư
 
 ## Thử trên giao diện
 
-Mở [chatbot tích hợp](http://127.0.0.1:8000/) và bấm **Thử câu hỏi 2-hop có dẫn chứng**. Chế độ **Tự động** cho phép tiếp tục hỏi về cầu thủ, HLV và CLB sau câu mẫu. Với câu hỏi về hai CLB, chế độ này ưu tiên kết quả đã đối chiếu từng trường Infobox, rồi tìm trong các bản ghi Neo4j có nguồn Wikipedia của cả hai cạnh nếu corpus chưa có kết quả. Khi kiểm thử riêng dẫn chứng, chọn **Chỉ dẫn chứng (1–3 hop)** và dùng các câu sau.
+Mở [chatbot tích hợp](http://127.0.0.1:8000/chat) và bấm **Thử câu hỏi 2-hop có dẫn chứng**. Chế độ **Tự động** cho phép tiếp tục hỏi về cầu thủ, HLV và CLB sau câu mẫu. Với câu hỏi về hai CLB, chế độ này ưu tiên kết quả đã đối chiếu từng trường Infobox, rồi tìm trong các bản ghi Neo4j có nguồn Wikipedia của cả hai cạnh nếu corpus chưa có kết quả. Khi kiểm thử riêng dẫn chứng, chọn **Chỉ dẫn chứng (1–3 hop)** và dùng các câu sau.
 
 | Câu hỏi | Kết quả mong đợi |
 |---|---|

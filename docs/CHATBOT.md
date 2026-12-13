@@ -2,6 +2,10 @@
 
 Dùng [hướng dẫn chạy và duyệt SLM–GraphRAG](SLM_GRAPHRAG.md) để khởi động bản tích hợp trên cổng 8000, kiểm tra mô hình và chạy các ca nghiệm thu qua sáu giai đoạn.
 
+## Duyệt tổng quan mạng
+
+Trang chủ `/` tải nút và cạnh từ Neo4j. Tìm tên hoặc ID, lọc theo loại nút, loại quan hệ hay trạng thái dẫn chứng, rồi kéo hoặc thu phóng đồ thị. Chọn một nút để xem chân dung, chọn một đường nối để xem các cạnh gốc giữa hai nút. Nút **Mở chatbot** dẫn đến `/chat`.
+
 ## Các chế độ hỏi đáp
 
 - **Tự động** truy vấn dataset Neo4j `vn_football_clean_20261109` gồm 1.130 nút, 13.380 quan hệ. Hỗ trợ hồ sơ cầu thủ, HLV, CLB, đội tuyển, lịch sử thi đấu, CLB chung và đường nối hai thực thể tối đa bốn cạnh. Nếu tên mơ hồ, chatbot có thể đưa ra các nút để người dùng chọn.
@@ -25,8 +29,10 @@ Chọn một nút để xem điểm và hạng PageRank, mã cộng đồng Louv
 
 | API | Công dụng |
 |---|---|
-| `GET /` | Mở giao diện chatbot. |
+| `GET /` | Mở trang tổng quan mạng. |
+| `GET /chat` | Mở giao diện chatbot. |
 | `GET /api/health` | Kiểm tra Neo4j và số lượng nút, cạnh của dataset. |
+| `GET /api/network/overview` | Lấy nút, cạnh và tọa độ để hiển thị toàn mạng. |
 | `GET /api/network/nodes/{node_id}` | Tra các chỉ số mạng của nút trong snapshot. |
 | `POST /api/chat` | Hỏi đáp Tự động, trả dữ kiện và lựa chọn định danh khi có. |
 | `POST /api/v1/ask` | Hỏi đáp 1–3 hop có dẫn chứng theo [hợp đồng v1.0](../contracts/README.md). |

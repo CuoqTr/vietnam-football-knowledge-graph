@@ -1,4 +1,5 @@
 import csv
+import json
 import logging
 import os
 from contextlib import asynccontextmanager
@@ -8,7 +9,7 @@ from pathlib import Path
 from typing import Literal
 from uuid import uuid4
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse
@@ -100,6 +101,11 @@ def ask_with_evidence(question: EvidenceQuestion):
 
 @app.get("/")
 def home():
+    return FileResponse(STATIC_DIR / "network.html")
+
+
+@app.get("/chat")
+def chatbot_page():
     return FileResponse(STATIC_DIR / "index.html")
 
 
@@ -117,8 +123,40 @@ def snapshot_metrics():
             previous_score = score
         metrics[row["id"]] = {
             "pagerank": score, "rank": rank, "community": int(row["community"]), "kcore": int(row["kcore"]),
+            "degree": int(row["degree"]), "in_degree": int(row["in_degree"]), "out_degree": int(row["out_degree"]),
+            "betweenness": float(row["betweenness"]), "closeness": float(row["closeness"]),
         }
     return metrics
+
+
+@lru_cache(maxsize=1)
+def snapshot_layout():
+    path = STATIC_DIR.parents[1] / "clean_neo4j" / "vn_football_network.html"
+    try:
+        viewer = path.read_text(encoding="utf-8")
+        start = viewer.index("const data=") + len("const data=")
+        data, _ = json.JSONDecoder().raw_decode(viewer[start:])
+        return {node["id"]: {"x": node["x"], "y": node["y"]} for node in data["nodes"]}
+    except (OSError, ValueError, KeyError):
+        logger.warning("Saved network layout could not be read")
+        return {}
+
+
+@app.get("/api/network/overview")
+def network_overview():
+    try:
+        network = graph.network_overview()
+    except (DriverError, Neo4jError) as exc:
+        logger.exception("Neo4j network overview query failed")
+        raise HTTPException(status_code=503, detail="Network overview is unavailable.") from exc
+    metrics, layout = snapshot_metrics(), snapshot_layout()
+    nodes = []
+    for node in network["nodes"]:
+        node_id = node["id"]
+        scores = metrics.get(node_id, {})
+        nodes.append({**node, **layout.get(node_id, {}), "pagerank": scores.get("pagerank"),
+                      "community": scores.get("community")})
+    return {"dataset": DATASET, "nodes": nodes, "edges": network["edges"]}
 
 
 @app.get("/api/network/nodes/{node_id}")
@@ -126,7 +164,27 @@ def node_metrics(node_id: str):
     metrics = snapshot_metrics()
     if node_id not in metrics:
         raise HTTPException(status_code=404, detail="Node has no metrics in this snapshot.")
-    return {"dataset": DATASET, "total_nodes": len(metrics), **metrics[node_id]}
+    return {"dataset": DATASET, "total_nodes": len(metrics), **{
+        key: metrics[node_id][key] for key in ("pagerank", "rank", "community", "kcore")
+    }}
+
+
+@app.get("/api/network/nodes/{node_id}/profile")
+def node_profile(
+    node_id: str,
+    relation: str | None = Query(default=None, pattern=r"^[A-Z_]{1,64}$"),
+    offset: int = Query(default=0, ge=0, le=2_147_483_647),
+    limit: int = Query(default=12, ge=1, le=30),
+):
+    try:
+        profile = graph.node_profile(node_id, relation, offset, limit)
+    except (DriverError, Neo4jError) as exc:
+        logger.exception("Neo4j node profile query failed")
+        raise HTTPException(status_code=503, detail="Node profile is unavailable.") from exc
+    if profile is None:
+        raise HTTPException(status_code=404, detail="Node does not exist in this snapshot.")
+    metrics = snapshot_metrics()
+    return {"dataset": DATASET, "total_nodes": len(metrics), "metrics": metrics.get(node_id), **profile}
 
 
 @app.get("/api/health")
